@@ -2,9 +2,23 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.3.0** (23/12/2026)
+**Versión actual: 1.4.1** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.4.1 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Corregido**
+- En la vista por zonas, el laboratorio del aeropuerto salía en Puerto de Vice City. Ahora sale en Aeropuerto de Vice City.
+
+### 1.4.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Los 15 laboratorios de Tyrone («Limpia la arena de gato»), con su ubicación, en Retos → Operaciones y atracos y en la vista por zonas.
+- Código del laboratorio de Balsero (1999).
+- Zona nueva: Aeropuerto de Vice City.
 
 ### 1.3.0 · 23/12/2026
 Archivos: `index.html`, `sw.js`, `README.md` (nuevo)
