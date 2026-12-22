@@ -14,7 +14,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#06252b);--ink:light-dark(#0a2a30,#eef8f7);--soft:light-dark(#4a666b,#a3c3c5);--card:light-dark(#e6f5f4,#0c353c);--line:light-dark(#bcdcdb,#1d525a);--teal:light-dark(#08717a,#5fd3d2);--pink:light-dark(#c81e55,#ff86a5);--sun:#ffc83d}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:136px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Righteous,Figtree,sans-serif;font-weight:400;line-height:1.1;margin:0}
 h2{font-size:clamp(28px,5vw,40px)}h3{font-size:21px}
@@ -26,35 +26,40 @@ a{color:var(--teal);text-underline-offset:3px}p{margin:.5em 0;max-width:68ch}
 
 <style>
 header{background:#ff6f7d;color:#06252b;position:relative;overflow:hidden}
-header svg{display:block;width:100%;height:clamp(230px,38vw,370px)}
-header .t{position:absolute;inset:0 0 auto;padding-top:22px}
-h1{font-size:clamp(34px,7vw,56px)}
+header svg{display:block;width:100%;height:clamp(100px,15vw,165px)}
+header .t{position:absolute;inset:0 0 auto;padding-top:clamp(12px,2.4vw,30px)}header a{color:inherit;text-decoration:none}
+h1{font-size:clamp(26px,5.4vw,46px)}
 header p{margin:6px 0 0;font-weight:700}
 </style>
 <header>
-<svg viewBox="0 0 1200 370" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<svg viewBox="0 0 1200 310" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7f94"/><stop offset="1" stop-color="#ffc07a"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19a3a6"/><stop offset="1" stop-color="#08616b"/></linearGradient></defs>
-<path fill="url(#s)" d="M0 0h1200v370H0z"/><circle cx="600" cy="235" r="95" fill="#ffe08a"/>
+<path fill="url(#s)" d="M0 0h1200v370H0z"/><circle cx="740" cy="235" r="95" fill="#ffe08a"/>
 <path fill="#f0697f" d="M0 270v-60h60v-40h50v55h60v-80h44v60h60v45h70v-70h40v60h70v30h300v-40h50v-60h55v75h60v-95h48v70h70v-40h60v75h103v30z"/>
-<path fill="url(#w)" d="M0 268h1200v102H0z"/><path stroke="#ffe08a" stroke-width="5" stroke-linecap="round" d="M530 284h140M555 300h90M575 316h50"/>
-<g><path fill="#fff" d="M40 340V165h50v-28h44v-26h22v26h44v28h50v175z"/><path fill="#cfe9e6" d="M200 340V165h50v175z"/><path fill="#ff4f79" d="M40 178h210v9H40zM40 226h210v9H40zM40 274h210v9H40z"/><path fill="#08616b" d="M56 194h34v24H56zM104 194h34v24h-34zM152 194h34v24h-34zM56 242h34v24H56zM104 242h34v24h-34zM152 242h34v24h-34zM118 296h54v44h-54z"/><path fill="#ffc83d" d="M206 194h30v24h-30zM206 242h30v24h-30z"/></g>
+<path fill="url(#w)" d="M0 268h1200v102H0z"/><path stroke="#ffe08a" stroke-width="5" stroke-linecap="round" d="M670 284h140M695 300h90M715 316h50"/>
 <g><path fill="#7fd9d4" d="M930 340V190h70v-40h90v40h80v150z"/><path fill="#4fb9b8" d="M1090 340V190h80v150z"/><path fill="#fff" d="M1036 108h18v232h-18zM930 204h240v7H930zM930 254h240v7H930z"/><path fill="#08616b" d="M946 218h76v26h-76zM1068 218h86v26h-86zM946 268h76v26h-76z"/><path fill="#ffc83d" d="M1068 268h86v26h-86z"/></g>
 <path fill="#06363d" d="M0 338h1200v32H0z"/>
-<g fill="none" stroke="#06363d" stroke-linecap="round"><path stroke-width="11" d="M335 345c6-60 0-105 22-160M860 345c-4-50 4-90-16-134"/><path stroke-width="9" d="M357 185c-28-26-58-20-72 6M357 185c-14-34-42-42-62-32M357 185c10-34 40-42 62-26M357 185c30-18 58-6 66 20M357 185c14 10 24 30 20 48M844 211c-26-24-52-18-64 6M844 211c-10-30-34-38-54-28M844 211c10-30 36-36 56-22M844 211c26-16 50-4 58 18"/></g>
+<g fill="none" stroke="#06363d" stroke-linecap="round"><path stroke-width="11" d="M860 345c-4-50 4-90-16-134"/><path stroke-width="9" d="M844 211c-26-24-52-18-64 6M844 211c-10-30-34-38-54-28M844 211c10-30 36-36 56-22M844 211c26-16 50-4 58 18"/></g>
 </svg>
-<div class="t"><div class="wrap"><h1>Mi guía de GTA 6</h1><p>Del prólogo al 100 %, sin dejarte nada</p></div></div>
+<div class="t"><div class="wrap"><h1><a href="#inicio">Mi guía de GTA 6</a></h1><p id="sub">Del prólogo al 100 %</p></div></div>
 </header>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
-nav div{display:flex;overflow-x:auto;gap:4px;scrollbar-width:none}
-nav a{flex:none;color:inherit;text-decoration:none;font-weight:600;padding:12px 13px;min-height:46px;border-bottom:4px solid transparent}
-nav a[aria-current]{border-color:var(--sun)}
+nav{position:sticky;top:0;z-index:5;background:#0b3a42;color:#eef8f7}
+.nv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:1120px;margin:auto}
+.nv button{border:0;border-radius:0;background:none;color:inherit;min-height:56px;padding:6px 0;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:2px;border-bottom:4px solid transparent}
+.nv svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nv button.cur{border-color:var(--sun)}.nv button[aria-expanded=true]{background:var(--sun);color:#06252b}
+#mn{position:absolute;left:0;right:0;top:60px;background:var(--sun);box-shadow:0 14px 24px #0006}
+#mn div{max-width:1120px;margin:auto;padding:6px 8px 10px}
+#mn a{display:flex;align-items:center;color:#06252b;text-decoration:none;font-weight:600;font-size:17px;min-height:48px;padding:4px 14px;border-radius:10px}#mn a[aria-current]{background:#06252b;color:var(--sun)}
+[hidden]{display:none!important}nav input[type=search]{display:block;background:#fff;color:#06252b;border-color:#fff}nav input::placeholder{color:#4a666b}
+@media(min-width:700px){.nv button{flex-direction:row;justify-content:center;gap:8px;font-size:16px}#mn div{display:flex;flex-wrap:wrap;gap:4px}}
 main{padding-block:28px 72px;min-height:60vh}
 .bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--pink)}
 .big{font:400 clamp(64px,16vw,120px)/.95 Righteous,sans-serif;color:var(--pink)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;align-items:start}
-.next{background:var(--sun);color:#0a2a30;padding:20px;border-radius:16px}.next a{color:#0a2a30;font-weight:700}
+.next{background:var(--sun);color:#0a2a30;padding:20px;border-radius:16px}.next a{color:#0a2a30;font-weight:700}.next .f em{color:inherit!important}
 .sec{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}
 .sec a{background:var(--card);color:var(--ink);text-decoration:none;padding:16px;border-radius:14px}.sec b{display:block;font:400 20px Righteous,sans-serif}.sec span{color:var(--soft);font-size:15px}
 section{margin-top:36px}
@@ -64,11 +69,11 @@ li label,li .x{flex:1;cursor:pointer}li .x{cursor:auto}li b{font-weight:600}li s
 li>a{flex:none;font-size:15px;padding:4px 0}
 input[type=checkbox]{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--teal);border-radius:8px;display:grid;place-items:center;cursor:pointer}
 input[type=checkbox]:checked{background:var(--teal)}input[type=checkbox]:checked::after{content:"";width:7px;height:13px;border:solid var(--bg);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
-li.done b{text-decoration:line-through;color:var(--soft)}body.pend li.done{display:none}
+li.done b{text-decoration:line-through;color:var(--soft)}body.pend li.done{display:none}body.pend .zg:not(:has(li:not(.done))){display:none}section.zg{margin-top:26px}.zs{grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:10px}.zs a{padding:12px}.zs b{font-size:17px}
 .f{display:block;font-size:15px;margin-top:4px}.f em{font-style:normal;font-weight:700;color:var(--teal);margin-right:4px}.f.p em{color:var(--pink)}.warn .f em{color:inherit}
 li:has(>.ps){flex-wrap:wrap}.ps{flex-basis:100%;margin:0 0 0 40px}.ps ol{margin:0;padding-left:22px}ul.l .ps li{display:list-item;border:0;padding:4px 0}
 details details{border:1px solid var(--line);background:var(--bg)}
-li,.warn{scroll-margin-top:64px}ul.l li.here{background:var(--card);border-radius:12px;padding:12px;outline:3px solid var(--sun)}
+ul.l li.here{background:var(--card);border-radius:12px;padding:12px;outline:3px solid var(--sun)}
 .tag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px;background:var(--pink);color:var(--bg)}.tag.o{background:var(--line);color:var(--ink)}
 .warn{background:var(--pink);color:var(--bg);padding:18px 18px 8px;border-radius:16px;margin:18px 0}.warn a,.warn small{color:inherit!important}.warn li{border-color:color-mix(in srgb,var(--bg) 35%,transparent)}.warn input{border-color:var(--bg)}.warn input:checked{background:var(--bg)}.warn input:checked::after{border-color:var(--pink)}.warn li.done b{color:inherit}
 details{background:var(--card);border-radius:14px;padding:0 16px;margin-top:10px}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px;min-height:48px}summary span{float:right;color:var(--pink)}details[open]{padding-bottom:12px}
@@ -82,9 +87,9 @@ input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px
 .src{color:var(--soft);font-size:15px}footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--soft);font-size:15px}
 @media(max-width:520px){li.c{flex-wrap:wrap}li.c .x{flex-basis:100%}}
 </style>
-<nav aria-label="Secciones"><div class="wrap" id="nav"></div></nav>
-<main class="wrap" id="v"></main>
-<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra y Red Bull (diciembre de 2026); el detalle completo está en sus páginas. <span id="ver">Versión 1.0.0.</span></div></footer>
+<nav aria-label="Secciones"><div class="nv" id="nav"></div><div class="wrap" style="padding-block:6px 8px"><input type="search" id="q" placeholder="Buscar misión, zona, arma, código…" aria-label="Buscar en la guía" autocomplete="off"></div><div id="mn" hidden></div></nav>
+<main class="wrap" id="m"><div id="res" hidden></div><div id="v"></div></main>
+<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra y Red Bull (diciembre de 2026); el detalle completo está en sus páginas. <span id="ver">Versión 1.2.0.</span></div></footer>
 
 <script>
 {
@@ -1742,14 +1747,13 @@ const curCap=()=>{const i=CAPS.findIndex(c=>c.m.some(m=>!on(m.id)));return i<0?4
 /* ---------- VISTAS ---------- */
 const VI={
 inicio:['Inicio',()=>{const c=CAPS[curCap()],n=c.m.find(m=>!on(m.id)),isStop=n&&n.n===c.stop,left=c.pre.filter(p=>!on(p.id)).length;const p=pct();
-const S1=[['ruta','Ruta paso a paso',has(MIS)+has(SEC),MIS.length+SEC.length,'misiones y secundarias'],['coleccion','Coleccionables',has(SUB)+has(REV)+has(MJ)+has(ML)+has(BOT)+has(INT)+has(JAS)+has(REL)+has(LUC)+has(TAT)+has(LIS)+sum(KEN)+croT()+waiN()+has(MUR)+sum(AHO)+sum(FLA)+sum(OTR),SUB.length+REV.length+18+6+INT.length+JAS.length+REL.length+LUC.length+TAT.length+LIS.length+max(KEN)+max(CRO)+108+5+112+max(FLA)+max(OTR),'piezas'],['armas','Armas únicas',has(ARMAS),ARMAS.length,'armas'],['secretos','Huevos de Pascua',has(EGG)+has(ANI),EGG.length+ANI.length,'secretos'],['desafios','Desafíos',has(DESA),80,'desafíos'],['actividades','Actividades',sum(CAR)+has(DCA)+sum(TIR)+sum(DRO)+sum(CAN)+has(BIL)+has(GOL)+has(ARC)+sum(ACR),648,'pruebas'],['vehiculos','Vehículos y garajes',has(RAN)+has(GAR)+has(UNI)+has(WYM),RAN.length+GAR.length+UNI.length+WYM.length,'coches y garajes'],['atracos','Operaciones ilegales',has(OPS),40,'golpes'],['trofeos','Trofeos',has(TRF),TRF.length,'trofeos']];
+const S1=[['zonas','Por zonas',ZS.filter(z=>z.i.length&&zn(z)>=zt(z)).length,ZS.filter(z=>z.i.length).length,'zonas completas'],['ruta','Ruta paso a paso',has(MIS)+has(SEC),MIS.length+SEC.length,'misiones y secundarias'],['coleccion','Coleccionables',has(SUB)+has(REV)+has(MJ)+has(ML)+has(BOT)+has(INT)+has(JAS)+has(REL)+has(LUC)+has(TAT)+has(LIS)+sum(KEN)+croT()+waiN()+has(MUR)+sum(AHO)+sum(FLA)+sum(OTR),SUB.length+REV.length+18+6+INT.length+JAS.length+REL.length+LUC.length+TAT.length+LIS.length+max(KEN)+max(CRO)+108+5+112+max(FLA)+max(OTR),'piezas'],['armas','Armas únicas',has(ARMAS),ARMAS.length,'armas'],['secretos','Huevos de Pascua',has(EGG)+has(ANI),EGG.length+ANI.length,'secretos'],['desafios','Desafíos',has(DESA),80,'desafíos'],['actividades','Actividades',sum(CAR)+has(DCA)+sum(TIR)+sum(DRO)+sum(CAN)+has(BIL)+has(GOL)+has(ARC)+sum(ACR),648,'pruebas'],['vehiculos','Vehículos y garajes',has(RAN)+has(GAR)+has(UNI)+has(WYM),RAN.length+GAR.length+UNI.length+WYM.length,'coches y garajes'],['atracos','Operaciones ilegales',has(OPS),40,'golpes'],['trofeos','Trofeos',has(TRF),TRF.length,'trofeos']];
 return `<div class="two"><div><h2>Tu progreso</h2><div class="big">${nf(p)} %</div>${bar(p,100)}<p class="src">Media de los ${REQ.length} requisitos del 100 %. Es orientativa: la cifra oficial sale en el juego al acabar la historia.</p></div>
 <div class="next">${n?`<h3>Siguiente paso</h3><p>Capítulo ${c.n}: <b>${esc(n.n)}</b></p>${n.k?.length?fk(n):''}${isStop&&left?`<p><b>Para antes: te quedan ${left} cosas que hacer en este capítulo.</b></p>`:''}<p><a href="#ruta" data-jump="${isStop&&left?'antes':n.id}">Abrir la ruta</a> &nbsp; ${link(n.u,'Cómo se hace')}</p>`:'<h3>Historia completada</h3><p><a href="#cien">Mira qué te falta para el 100 %</a></p>'}</div></div>
 <section><h2>Secciones</h2><div class="sec">${S1.map(([h,t,d,x,w])=>`<a href="#${h}"><b>${t}</b>${bar(d,x)}<span>${nf(d)} de ${nf(x)} ${w}</span></a>`).join('')}</div></section>
 <section><h2>Para el mejor final, desde el principio</h2><ul class="l"><li><div class="x"><b>Mata lo menos posible</b><small>El perfil debe quedar en Profesional o Reincidente. Dispara a piernas o manos.</small></div></li><li><div class="x"><b>Cuida la relación de Jason y Lucía</b><small>Contesta a los mensajes y haz planes juntos. Al terminar el juego ya no cambia.</small></div></li><li><div class="x"><b>Ahorra 2.000.000 $ en la cuenta familiar</b><small>El límite sube por capítulos: 5.000, 95.000, 500.000 y 1.000.000 $ en los cuatro primeros.</small></div></li></ul><p class="src">${link(V+'finales','Finales en Vandal')} (con spoilers)</p></section>
 <section><h2>Cómo usarla sin perderte nada</h2><ul class="l"><li><div class="x"><b>Sigue la ruta en orden</b><small>Marca cada misión. Lo que solo se consigue en ella sale escrito debajo.</small></div></li><li><div class="x"><b>Párate en los bloques rosas</b><small>Están justo antes de la misión que cierra cada capítulo.</small></div></li><li><div class="x"><b>Deja los trucos para otra partida</b><small>Si los activas, dejas de conseguir trofeos.</small></div></li></ul></section>`}],
-ruta:['Ruta',()=>{const c=CAPS[cap];return `<h2>Ruta paso a paso</h2><div class="row">${CAPS.map((x,i)=>`<button class="chip" data-cap="${i}" ${i===cap?'aria-current="true"':''}>Capítulo ${x.n}</button>`).join('')}</div>
-<h3>Capítulo ${c.n}. ${c.t}</h3><p>${c.lose}</p>${tog()}
+ruta:['Ruta',()=>{const c=CAPS[cap];return `<h2>Capítulo ${c.n}. ${c.t}</h2><p>${c.lose}</p>${tog()}
 ${c.mid?`<div class="warn"><h3>Solo se consiguen en su momento</h3><p>No esperan al final del capítulo. Míralos antes de empezar.</p>${ck(c.mid)}</div>`:''}<div class="two"><div><h3>Historia</h3><ul class="l">${c.m.map(m=>(m.n===c.stop?`</ul><div class="warn" id="antes"><h3>Antes de seguir</h3><p>${c.stopt||`«${esc(m.n)}» cierra el capítulo. Haz esto primero:`}</p>${ck(c.pre)}</div><ul class="l">`:'')+li(m)).join('')}</ul></div>
 <div><h3>Secundarias y opcionales</h3>${c.wait?`<p class="src">${c.wait}</p>`:''}${c.s.length?ck(c.s):'<p>No hay secundarias propias registradas en este capítulo.</p>'}</div></div>
 <div class="row">${cap?`<button data-cap="${cap-1}">Capítulo anterior</button>`:''}${cap<4?`<button data-cap="${cap+1}">Capítulo siguiente</button>`:''}</div>`}],
@@ -1814,33 +1818,182 @@ vehiculos:['Vehículos',()=>`<h2>Vehículos y garajes</h2>${tog()}<div class="tw
 codigos:['Trucos y códigos',()=>`<h2>Cajas fuertes y contraseñas</h2><p>Los códigos de tiendas y bancos son aleatorios: amenaza al empleado o busca una nota.</p><ul class="l">${COD.map(([n,k])=>`<li><div class="x"><b>${esc(n)}</b></div><span class="k" style="letter-spacing:1px">${esc(k)}</span></li>`).join('')}</ul>
 <section><h2>Trucos</h2><div class="warn"><h3>Desactivan los trofeos</h3><p>Guarda antes o úsalos en una partida aparte.</p></div><p>Abre el móvil con la cruceta arriba, mantén L1 + R1 (PS5) o LB + RB (Xbox) y marca la secuencia. No funcionan durante una misión.</p><div class="two">${TRU.map(([t,a])=>`<div><h3>${t}</h3><ul class="l">${a.map(([n,k,r])=>`<li><div class="x"><b>${esc(n)}</b><div class="k" role="img" aria-label="${words(k)}">${arrows(k)}</div><small>Se desbloquea: ${esc(r)}</small></div></li>`).join('')}</ul></div>`).join('')}</div><p class="src">Los demás trucos siguen sin código confirmado. ${link(J+'trucos-gta-6-para-ps5-xbox-series-x-s-todos-codigos-secretos','3DJuegos')} y ${link(X+'trucos-gta-6-para-ps5-xbox-series','Vidaextra')} los van actualizando.</p></section>`],
 cien:['100 %',()=>`<h2>Requisitos del 100 %</h2><p>Los que ya marcas en otras secciones se cuentan solos. El resto, súmalos aquí.</p>${tog()}<ul class="l">${REQ.map(r=>r.auto?`<li class="${val(r)>=r.goal?'done':''}"><div class="x"><b>${esc(r.n)}</b><small>${nf(val(r))} de ${nf(r.goal)}${r.goal<r.max?` (hay ${nf(r.max)})`:''}</small>${bar(val(r),r.goal)}</div><a href="#${r.to}">Abrir</a></li>`:cli(r,r.goal)).join('')}</ul><p class="src">${link(J+'requisitos-para-conseguir-100-grand-theft-auto-6','Fuente: 3DJuegos')}</p>`],
-buscar:['Buscar',()=>`<h2>Buscar</h2><p><input type="search" id="q" placeholder="Misión, zona, arma, código…" aria-label="Buscar en la guía"></p><div id="res"></div>`],
 notas:['Notas',()=>`<h2>Mis notas</h2><p>Se guardan solas mientras escribes.</p><textarea id="notas" data-id="notas" aria-label="Mis notas">${esc(get('notas')||'')}</textarea><section><h2>Pasar mi progreso a otro sitio</h2><p>Copia tu progreso aquí, abre la guía en el otro sitio y pégalo en este mismo apartado. Si algo está en los dos, se queda lo más reciente.</p><div class="row"><button id="exp">Copiar mi progreso</button><button id="down">Guardar copia en un archivo</button><label class="chip" for="up" style="cursor:pointer">Cargar una copia</label><input type="file" id="up" accept=".json,application/json" style="position:absolute;width:1px;height:1px;opacity:0"></div><p><label for="imp">Pega aquí el progreso copiado</label></p><textarea id="imp" style="min-height:90px"></textarea><div class="row"><button id="impb">Importar progreso</button></div><p id="impm" role="status"></p></section><section><h2>Empezar de cero</h2><p>Borra todas las marcas y contadores. Las notas se quedan.</p><div class="row"><button id="rst">Borrar mi progreso</button></div></section>`]
 };
 const ALL=[...CAPS.flatMap(c=>[...c.m.map(i=>[i,'Capítulo '+c.n]),...(c.mid||[]).map(i=>[i,'Se pierde, cap. '+c.n]),...c.pre.map(i=>[i,'Antes de acabar el cap. '+c.n]),...c.s.map(i=>[i,'Secundaria, cap. '+c.n])]),
 ...CRO.flatMap(c=>(CS[c.id]||[]).map(i=>[i,'Cromo, '+c.n])),...[[SUB,'Submarino'],[REV,'Revista'],[MJ,'Meditación, Jason'],[ML,'Meditación, Lucía'],[BOT,'Botella'],[INT,'Intercambio de libros'],[REL,'Reloj'],[JAS,'Estilo de Jason'],[WK.flatMap(w=>w[2]),'WAiNK'],[MUR,'Mural de 1010'],[BRE,'Caza de Bret'],[DCA,'Desafío de carreras'],[OPS,'Operación ilegal'],[UNI,'Vehículo único'],[WYM,'Clásico de Wyman'],[TRF,'Trofeo'],[ARC,'Arcade'],[BIL,'Billar'],[GOL,'Minigolf'],[LUC,'Estilo de Lucía'],[TAT,'Tatuaje'],[LIS,'Lista de reproducción'],[ARMAS,'Arma única'],[EGG,'Huevo de Pascua'],[ANI,'Animal único'],[DESA,'Desafío'],[RAN,'Coche de Randy'],[GAR,'Garaje']].flatMap(([a,t])=>a.map(i=>[i,t]))];
 const CNT=[[KEN,'Tesoro'],[CRO.filter(c=>!CS[c.id]),'Cromos'],[AHO,'Arte de Ahol'],[CAR,'Carreras'],[TIR,'Tiro'],[CAN,'Canastas'],[DRO,'Drones'],[ACR,'Acrobacias'],[FLA,'Flamencos'],[OTR,'Colección']].flatMap(([a,t])=>a.map(i=>[i,t]));
+/* ---------- ZONAS: nombre|lugares que también cuentan (sin tildes, regex) ---------- */
+const ZON=[['Condado de Mariana',`Cayo Lento|casa de jason|dolphin drive|rusty anchor|torre de badger|cayo lento
+Cayo Corsario
+Cayo Abismo
+Cayo Lince
+Cayo Ganso
+Cayo Cimarrón
+Cayos Pámpano
+Cayos Riquezas|mile zero
+Cayos Descalzos
+Southwind
+Belpoint
+Capri
+Watson Bay
+Grassrivers|wetman|cottonmouth|valle del? pelican|motel manatee|parque de caravanas sunrise|cabanas de pesca|mill station|iaa
+Mariana Norte|big pine|plantacion de hierba industrial
+Bahía de Leónida`],
+['Condado de Kelly',`Port Gellhorn|galeria rodgers
+Gellhorn|motel starlet|bolera kingpin|motel la cascara|almacen june|brooks boatworks
+Ambrosía|farm fix|hog stars|escondite de moteros|materiales de construccion irons
+Frogswater|dino golf|thrillbilly
+Pantano de Buckskin|buckskin
+Cañón de Manifest|farmer scrumpy
+Emerald Springs|camp moonflower
+Punta Wild Hog|wild hog
+Isla Draper
+Bancos de arena
+Kelly Norte
+Kelly Sur`],
+['Condado de Vice-Dale',`Centro|new quay plaza
+Ocean Beach
+Washington Beach|washington bay
+Vice Beach|leaf links
+Crosstown|jack of hearts
+Bayside|vc heights
+Little Cuba|saber shipping
+La Perle|del rio boulevard|taller janjak
+Salton
+Balsero|leonida carrier
+Tequesta
+Southside|kamar devon
+Bahía de Peacock|peacock
+Rockridge
+Stockyard|sound4sound
+Decor District
+Islas de Rialto|rialto|vespucci|casanova
+Cayo Catalán|oceanario
+Cayo Gloriana|estadio aqua
+Isla Dalton
+Isla Waxman|chatfield
+Hamlet|nova auto|skeeter
+Vice-Dale Sur
+Vice-Dale Oeste
+Puerto de Vice City`],
+['Condado de Leonard',`Waning Sands
+Belville
+Isla Little Hardin|little hardin|sharktooth
+Parque Richard Barebone|richard barebone
+Leonard Norte|noroeste de leonard`],
+['Condado de Lummox',`Grayson
+Moreau
+Millport
+Monte Kalaga|kalaga|presa dawson
+Tallaloko
+Bonanza
+Islas Featherstone|featherstone
+Islas Frampton|frampton
+Islas Saint Attaway|saint attaway
+Lummox Suroeste`]];
 const nz=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const ZS=ZON.flatMap(([c,t])=>L(t).map(([n,...a])=>({id:slug(n),n,c,re:new RegExp([n==='Centro'?'^centro([:,.]|$)':nz(n),...a].join('|'),'g'),i:[],k:[]})));
+/* sitios que no se deducen del texto */
+const FIJ={};L(`egg-coche-de-spider-man|Cayo Lento
+egg-abduccion-alienigena|Gellhorn|Hamlet
+egg-tony-montana|Ocean Beach|Isla Waxman
+egg-bonnie-clyde|Bonanza|Moreau
+egg-doom|Port Gellhorn
+egg-saw|Moreau
+egg-coches-de-fast-furious|Grayson|Capri|Islas de Rialto|Ambrosía
+egg-terminator|Cayo Lento
+egg-jurassic-park|Frogswater|Millport
+egg-sombrero-de-arthur-morgan|Port Gellhorn
+egg-super-mario-bros|Moreau
+egg-mascaras-de-luchador|Hamlet
+egg-hulk-rojo|Frogswater
+egg-bunker-presidencial|Centro|Little Cuba|Isla Little Hardin|Grassrivers
+arm-type-9-de-la-marabunta-grande|Tallaloko
+arm-kz-59-de-la-polilla-negra|Watson Bay
+arm-556-de-kolt-associates|Gellhorn
+arm-1922-de-russo|Isla Little Hardin
+arm-1922-lavacerebros|Grassrivers
+arm-556-de-la-guerra-fria|Grassrivers
+arm-1922-de-martha|Moreau
+arm-h-l-38-de-lyle|Bonanza
+arm-w-10-little-friend|Ocean Beach
+arm-comshot-12-hellspawn|Port Gellhorn
+arm-ff-50-del-furtivo-de-la-isla|Moreau
+ran-ocelot-jugular|La Perle
+ran-coquette-d10|Isla Waxman
+ran-declasse-mamba-gt|Vice Beach
+ran-truffade-thrax|Isla Dalton
+uni-buccaneer-herbaceo|Tallaloko
+uni-youga-circles-of-hell|Port Gellhorn
+uni-coquette-telarana|Cayo Lento
+uni-manana-cereza|Isla Waxman
+uni-vamos-de-martha|Bonanza
+uni-dubsta-de-freddie|Leonard Norte
+uni-grotti-cheetah-de-1010|Salton
+uni-dinka-ahol-blista|Salton
+gar-diablo-roofing|Salton
+gar-domestic-timbers|Balsero
+lis-the-vault|Centro
+ken-urca-de-cinco-torres|Cayo Lento
+ken-nuestra-senora-lujuriosa|Cayo Lento
+ken-urca-de-santa-sierra|Cayo Lento
+ope-almacen-june|Gellhorn
+ope-materiales-de-construccion-irons|Ambrosía
+ope-laboratorio-de-ocean-beach|Ocean Beach
+we-monumento-de-blanco|Islas de Rialto`).forEach(([i,...z])=>FIJ[i]=ZS.filter(x=>z.includes(x.n)));
+const zonasDe=(n,d,id)=>{if(FIJ[id])return FIJ[id];const m=t=>{t=nz(t||'');const o=[];for(const z of ZS){const q=t.replace(z.re,' ');if(q!==t){o.push(z);t=q}}return o};
+const f=(d||'').indexOf(':');let o=f>0?m(d.slice(0,f)):[];if(!o.length)o=m(d);if(!o.length)o=m(n);return o};
+const TIP=['Cromos','WAiNK','Flamencos','Revistas y libros','Intercambios de libros','Submarinos','Meditaciones','Botellas','Tesoros','Relojes','Estilos de Jason','Estilos de Lucía','Tatuajes','Listas de reproducción','Murales de 1010','Armas únicas','Operaciones ilegales','Huevos de Pascua','Animales','Secundarias','Coches de Randy','Vehículos únicos','Garajes','Drones','Billar','Minigolf','Tiro','Carreras','Desafíos de carreras'];
+[...Object.entries(CS).map(([k,a])=>[a,'Cromos',CRO.find(c=>c.id===k).n]),[WK.flatMap(w=>w[2]),'WAiNK'],[FLA,'Flamencos'],[REV,'Revistas y libros'],[INT,'Intercambios de libros'],[SUB,'Submarinos'],[MJ,'Meditaciones','Jason'],[ML,'Meditaciones','Lucía'],[BOT.map(i=>({...i,z:'Cayos Descalzos'})),'Botellas'],[KEN,'Tesoros'],[REL,'Relojes'],[JAS,'Estilos de Jason'],[LUC,'Estilos de Lucía'],[TAT,'Tatuajes'],[LIS,'Listas de reproducción'],[MUR,'Murales de 1010'],[ARMAS,'Armas únicas'],[OPS,'Operaciones ilegales'],[EGG,'Huevos de Pascua'],[ANI,'Animales'],[SEC,'Secundarias'],[RAN,'Coches de Randy'],[UNI,'Vehículos únicos'],[GAR,'Garajes'],[DRO.map(i=>({...i,z:i.n})),'Drones'],[BIL,'Billar'],[GOL,'Minigolf'],[TIR,'Tiro'],[CAR,'Carreras'],[DCA,'Desafíos de carreras']]
+.forEach(([a,t,x])=>a.forEach(i=>zonasDe(i.n,i.z||(t==='Flamencos'?i.n:i.d),i.id).forEach(z=>z.i.push([i,t,x]))));
+COD.forEach(c=>zonasDe('',c[0]).forEach(z=>z.k.push(c)));
+const zn=z=>z.i.reduce((s,[i])=>s+(i.max?Math.min(get(i.id),i.max):+on(i.id)),0),zt=z=>z.i.reduce((s,[i])=>s+(i.max||1),0);
+let zona=null;
+VI.zonas=['Por zonas',()=>{if(!zona)return `<h2>Por zonas</h2><p>Elige dónde estás y verás todo lo que hay allí. Lo que marques aquí queda marcado en el resto de la guía.</p>${ZON.map(([c])=>`<section><h3>${c}</h3><div class="sec zs">${ZS.filter(z=>z.c===c&&z.i.length).map(z=>`<a href="#zona-${z.id}"><b>${z.n}</b>${bar(zn(z),zt(z))}<span>${zn(z)} de ${zt(z)}</span></a>`).join('')}</div></section>`).join('')}
+<section><p class="src">No sale aquí lo que no tiene un sitio concreto publicado o depende de una misión: arte de Ahol, acrobacias, canastas, los cromos sin documentar y los 39 flamencos de Vice-Dale.</p></section>`;
+const z=zona;return `<p><a href="#zonas">Todas las zonas</a></p><h2>${z.n}</h2>${bar(zn(z),zt(z))}<p class="src">${z.c}. <span data-live="${live.push(()=>zn(z))-1}">${zn(z)}</span> de ${zt(z)} hechos.</p>${tog()}${z.k.length?`<div class="next"><h3>Códigos de la zona</h3>${z.k.map(([n,k])=>`<p>${esc(n)}: <b>${esc(k)}</b></p>`).join('')}</div>`:''}
+${TIP.map(t=>{const a=z.i.filter(x=>x[1]===t);return a.length?`<section class="zg"><h3>${t}</h3><ul class="l">${a.map(([i,,x])=>i.max?cli(i):li(i,x?`<span class="tag o">${esc(x)}</span>`:'')).join('')}</ul></section>`:''}).join('')}`}];
 const find=q=>{const w=nz(q).split(/\s+/).filter(Boolean),ok=s=>w.every(x=>nz(s).includes(x)),R=document.getElementById('res');
-if(q.trim().length<2){R.innerHTML='<p class="src">Prueba con «Capri», «Kirk» o «búnker».</p>';return}
+
 const a=ALL.filter(([i,t])=>ok(i.n+' '+(i.d||'')+' '+(i.k||[]).join(' ')+' '+t)),c=CNT.filter(([i,t])=>ok(i.n+' '+(i.d||'')+' '+t)),k=COD.filter(([n])=>ok(n+' codigo'));
 R.innerHTML=a.length+c.length+k.length?`<p>${a.length+c.length+k.length} resultados</p><ul class="l">${k.map(([n,x])=>`<li><div class="x"><b>${esc(n)}</b></div><span class="k" style="letter-spacing:1px">${esc(x)}</span></li>`).join('')}${a.map(([i,t])=>li(i,`<span class="tag o">${t}</span>`)).join('')}${c.map(([i])=>cli(i)).join('')}</ul>`:'<p>No hay resultados. Prueba con otra palabra o con menos letras.</p>'};
 
 /* ---------- FUNCIONAMIENTO ---------- */
-const $v=document.getElementById('v');let cur='';
-const draw=()=>{live.length=0;$v.innerHTML=VI[cur][1]();if(cur==='buscar')find('');
-document.getElementById('nav').innerHTML=['inicio','ruta','buscar','coleccion','armas','secretos','atracos','actividades','desafios','vehiculos','codigos','trofeos','cien','consejos','notas'].map(k=>[k,VI[k]]).map(([k,[t]])=>`<a href="#${k}" ${k===cur?'aria-current="page"':''}>${t}</a>`).join('')};
-const go=first=>{const h=location.hash.slice(1),n=VI[h]?h:'inicio';if(n==='ruta'&&cur!=='ruta')cap=curCap();const was=cur;cur=n;draw();
-const a=document.querySelector('nav [aria-current]'),N=document.getElementById('nav');N.scrollLeft=a.offsetLeft-N.clientWidth/2+a.offsetWidth/2;
-const tg=jump&&n==='ruta'&&document.getElementById(jump);jump='';if(tg){const b=tg.closest('li')||tg;b.classList.add('here');b.scrollIntoView({block:'start'})}else if(first!==true&&was!==n){const y=document.querySelector('header').offsetHeight;scrollTo(0,n==='inicio'?0:y)}};
+const $=i=>document.getElementById(i),$v=$('v'),$m=$('m');let cur='';
+/* menú: casilla, icono, [ruta, texto] */
+const MENU=[['Inicio','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',[['inicio','Resumen'],['cien','Requisitos del 100 %'],['trofeos','Trofeos'],['notas','Mis notas']]],
+['Ruta','<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 000-7H9a3.5 3.5 0 010-7h6.5"/>',CAPS.map(c=>['capitulo-'+c.n,'Capítulo '+c.n+'. '+c.t])],
+['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['zonas','Por zonas'],['coleccion','Coleccionables'],['secretos','Huevos de Pascua y animales']]],
+['Retos','<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',[['atracos','Operaciones y atracos'],['actividades','Actividades'],['desafios','Desafíos']]],
+['Equipo','<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>',[['armas','Armas únicas'],['vehiculos','Vehículos y garajes'],['codigos','Trucos y códigos'],['consejos','Consejos']]]];
+let open=-1;
+const here=()=>cur==='ruta'?'capitulo-'+(cap+1):cur;
+const menu=()=>{$('nav').innerHTML=MENU.map(([t,i,o],k)=>`<button data-m="${k}" aria-expanded="${k===open}" aria-controls="mn" class="${o.some(x=>x[0]===here())?'cur':''}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg>${t}</button>`).join('');
+$('mn').hidden=open<0;$('mn').innerHTML=open<0?'':'<div>'+MENU[open][2].map(([u,t])=>`<a href="#${u}" ${u===here()?'aria-current="page"':''}>${esc(t)}</a>`).join('')+'</div>'};
+const sub=()=>$('sub').textContent='Capítulo '+(curCap()+1)+' · '+nf(pct())+' % completado';
+const draw=()=>{live.length=0;$v.innerHTML=VI[cur][1]();menu();sub()};
+/* repinta sin perder los grupos abiertos ni la posición */
+const redraw=()=>{const o=[...$v.querySelectorAll('details')].map(d=>d.open),y=scrollY;draw();$v.querySelectorAll('details').forEach((d,i)=>d.open=!!o[i]);scrollTo(0,y)};
+const top=()=>scrollTo(0,document.querySelector('header').offsetHeight);
+const search=q=>{const on=q.trim().length>1,was=!$('res').hidden;$('res').hidden=!on;$v.hidden=on;if(on){find(q);if(!was||scrollY>document.querySelector('header').offsetHeight)top()}else if(was){$('res').innerHTML='';redraw();top()}};
+const go=first=>{const h=location.hash.slice(1),m=h.match(/^capitulo-([1-5])$/),zz=ZS.find(z=>'zona-'+z.id===h),n=m?'ruta':zz?'zonas':VI[h]?h:'inicio',was=here()+(zona?.id||'');zona=zz||null;
+if(m)cap=m[1]-1;else if(n==='ruta')cap=curCap();cur=n;open=-1;$('q').value='';$('res').hidden=true;$('res').innerHTML='';$v.hidden=false;draw();
+const tg=jump&&n==='ruta'&&$(jump);jump='';if(tg){const b=tg.closest('li')||tg;b.classList.add('here');b.scrollIntoView({block:'start'})}else if(first!==true&&was!==here()+(zona?.id||''))n==='inicio'?scrollTo(0,0):top()};
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.m;open=open===k?-1:k;menu();$('nav').children[k].focus()});
+$('mn').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();go();top()}});
+document.addEventListener('click',e=>{if(open>=0&&!e.composedPath().some(n=>n.tagName==='NAV')){open=-1;menu()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&open>=0){const k=open;open=-1;menu();$('nav').children[k].focus()}});
+$('q').addEventListener('input',e=>{if(open>=0){open=-1;menu()}search(e.target.value)});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
 const lives=()=>document.querySelectorAll('[data-live]').forEach(e=>e.textContent=nf(live[e.dataset.live]()));
-const mark=e=>{const L=e.closest('li');if(L)L.classList.toggle('done',e.type==='checkbox'?e.checked:+e.value>=+L.dataset.goal);lives()};
+const mark=e=>{const L=e.closest('li');if(L)L.classList.toggle('done',e.type==='checkbox'?e.checked:+e.value>=+L.dataset.goal);lives();sub()};
 const num=(e,x)=>{const n=Math.max(0,Math.min(+e.max,Math.round(x)||0));e.value=n;set(e.dataset.id,n);mark(e)};
-$v.addEventListener('change',e=>{const d=e.target;if(d.type==='checkbox'){set(d.dataset.id,d.checked?1:0);mark(d)}else if(d.type==='number')num(d,+d.value)});
-$v.addEventListener('input',e=>{if(e.target.id==='q')find(e.target.value);if(e.target.id==='notas')set('notas',e.target.value)});
-$v.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j)jump=j.dataset.jump;const b=e.target.closest('button');if(!b)return;
+$m.addEventListener('change',e=>{const d=e.target;if(d.type==='checkbox'){set(d.dataset.id,d.checked?1:0);mark(d)}else if(d.type==='number')num(d,+d.value)});
+$m.addEventListener('input',e=>{if(e.target.id==='notas')set('notas',e.target.value)});
+$m.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j)jump=j.dataset.jump;const b=e.target.closest('button');if(!b)return;
 if(b.dataset.s){const i=b.parentNode.querySelector('input');num(i,+i.value+ +b.dataset.s)}
-if(b.dataset.cap){cap=+b.dataset.cap;draw();scrollTo(0,document.querySelector('header').offsetHeight)}
+if(b.dataset.cap)location.hash='capitulo-'+(+b.dataset.cap+1);
 if(b.id==='pend')b.setAttribute('aria-pressed',document.body.classList.toggle('pend'));
 const msg=t=>document.getElementById('impm').textContent=t;
 if(b.id==='exp')navigator.clipboard.writeText(exportar()).then(()=>msg('Progreso copiado.'),()=>{document.getElementById('imp').value=exportar();document.getElementById('imp').select();msg('No he podido copiarlo solo. Lo tienes seleccionado en el cuadro: cópialo a mano.')});
@@ -1855,7 +2008,7 @@ $v.addEventListener('change',async e=>{if(e.target.id==='up'&&e.target.files[0])
 const st=document.getElementById('st'),red=()=>st.textContent='Progreso guardado en este dispositivo'+(navigator.onLine?'':' (sin conexión)');
 red();addEventListener('online',red);addEventListener('offline',red);
 navigator.storage?.persist?.().catch(()=>{});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.0.0, lista para usar sin conexión.'}).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.2.0, lista para usar sin conexión.'}).catch(()=>{});
 }
 </script>
 </body></html>
