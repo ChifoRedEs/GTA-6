@@ -77,6 +77,8 @@ li.done b{text-decoration:line-through;color:var(--soft)}body.pend li.done{displ
 li:has(>.ps){flex-wrap:wrap}.ps{flex-basis:100%;margin:0 0 0 40px}.ps ol{margin:0;padding-left:22px}ul.l .ps li{display:list-item;border:0;padding:4px 0}
 details details{border:1px solid var(--line);background:var(--bg)}
 .fp{padding-left:24px;margin:8px 0}.fp li{padding:6px 0}.pdt{border:2px dashed var(--line);border-radius:12px;padding:12px 14px}a.bt{display:inline-block;padding:10px 14px;border:2px solid var(--teal);border-radius:12px;text-decoration:none;font-weight:600}
+.im{background:none;border:0;padding:4px 0;min-height:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.lk .im{color:var(--teal)}.warn .lk .im{color:inherit}
+#vis{border:0;padding:0;width:100%;max-width:900px;height:100%;max-height:100%;margin:auto;background:var(--bg);color:var(--ink)}#vis::backdrop{background:#06252bcc}#vis[open]{display:flex;flex-direction:column}#vis header{all:unset;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--soft)}#vis h2{margin:0;font-size:20px}#visc{overflow:auto;padding:16px;flex:1}#visc figure{margin:0 0 28px}#visc figcaption{font-weight:600;margin-bottom:8px}.zm{overflow:hidden;border-radius:10px;max-height:75vh;overflow:auto}.zm img{display:block;width:100%;height:auto;cursor:zoom-in}.zm.gr img{width:320%;max-width:none;cursor:zoom-out}.nim{padding:20px 16px;margin:0;border:1px dashed currentColor;border-radius:10px}
 .lk{flex:none;display:flex;flex-direction:column;align-items:flex-end;font-size:15px}.lk a{padding:4px 0}.lk .web{color:var(--soft);font-size:14px}.warn .lk .web{color:inherit}.x .lk{flex-direction:row;gap:16px}body.off .lk .web{display:none}
 ul.l li.here{background:var(--card);border-radius:12px;padding:12px;outline:3px solid var(--sun)}
 .tag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px;background:var(--pink);color:var(--bg)}.tag.o{background:var(--line);color:var(--ink)}
@@ -94,7 +96,8 @@ input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px
 </style>
 <nav aria-label="Secciones"><div class="nv" id="nav"></div><div class="wrap" style="padding-block:6px 8px"><input type="search" id="q" placeholder="Buscar misión, zona, arma, código…" aria-label="Buscar en la guía" autocomplete="off"></div><div id="mn" hidden></div></nav>
 <main class="wrap" id="m"><div id="res" hidden></div><div id="v"></div></main>
-<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.27.0.</span></div></footer>
+<dialog id="vis" aria-labelledby="visn"><header><h2 id="visn"></h2><button id="visx">Cerrar</button></header><div id="visc"></div></dialog>
+<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.29.0.</span></div></footer>
 
 <script>
 {
@@ -2561,7 +2564,7 @@ const OPS=OPE.flatMap(o=>o[1]);
 const BAN=mk('ban',`
 Fleeca de Cayo Lento|Cayo Lento. De 5.000 a 20.000 $
 Shorefront de Watson Bay|Watson Bay. De 5.000 a 20.000 $
-Gibson Brothers Bank|Condado de Mariana, zona sin publicar. De 10.000 a 30.000 $
+Gibson Brothers Bank|Capri. De 10.000 a 30.000 $
 Lombank de Peacock|Bahía de Peacock. De 5.000 a 20.000 $
 Fleeca de Peacock|Bahía de Peacock. De 5.000 a 20.000 $
 Shorefront del Centro|Centro. De 5.000 a 15.000 $
@@ -2571,7 +2574,7 @@ Fleeca de Washington Beach|Washington Beach. De 10.000 a 30.000 $
 Lombank de Ocean Beach|Ocean Beach. De 15.000 a 45.000 $
 Fleeca de Ocean Beach|Ocean Beach. De 5.000 a 15.000 $
 Shorefront de Ocean Beach|Ocean Beach. De 5.000 a 15.000 $
-Druthers State Bank|Condado de Leonard, zona sin publicar. De 15.000 a 45.000 $
+Druthers State Bank|Belville. De 15.000 a 45.000 $
 Shorefront de Ambrosía|Ambrosía. De 5.000 a 15.000 $`);
 const GRA=`
 Fleeca del aeropuerto|Aeropuerto de Vice City. De 100.000 a 150.000 $. Tiene una puerta de servicio al sur
@@ -2585,12 +2588,12 @@ Shorefront de Ocean Beach|Ocean Beach. De 95.000 a 140.000 $`;
 const BAG=mk('bag',GRA),BOV=mk('bov',GRA);
 const PRS=mk('prs',`
 Quick Buck de Hamlet|Hamlet. De 5.000 a 15.000 $
-Payline Loans 247|Vice-Dale, zona sin publicar. De 5.000 a 15.000 $
+Payline Loans 247|Hamlet. De 5.000 a 15.000 $
 Payday Loans de Southside|Southside. De 5.000 a 15.000 $
 Payday Loans de Little Cuba|Little Cuba. De 15.000 a 25.000 $, el que más paga. Trofeo oculto: repítelo solo con Lucía tras «Comprobación de crédito» y escapa a pie
 Payday Loans de Rockridge|Rockridge. De 5.000 a 15.000 $
 Quick Buck de La Perle|La Perle. De 5.000 a 15.000 $
-Cash Flow|Condado de Kelly, zona sin publicar. De 2.000 a 10.000 $`);
+Cash Flow|Port Gellhorn. De 2.000 a 10.000 $`);
 const EMP=mk('smg',`
 Timeless Peculiars|Watson Bay. De 4.500 a 12.000 $
 Hamlet Pawn|Hamlet. De 4.500 a 12.000 $
@@ -2735,8 +2738,7 @@ Moreau|Taco Bomb
 Millport|247
 Millport|Xero Food Mart
 Millport|Trotman's Supermarket
-Millport|Pollo Diablo
-Vice-Dale, zona sin confirmar|Licorería sin nombre`).map(([z,n])=>({id:'tie-'+slug(z+'-'+n),n,d:z,u:''}));
+Millport|Pollo Diablo`).map(([z,n])=>({id:'tie-'+slug(z+'-'+n),n,d:z,u:''}));
 const LAB=mk('lab',`
 Laboratorio inicial|La Perle: parque de caravanas. Ve de noche, con máscara y silenciador
 Decor District|Decor District: edificio azul oscuro de la esquina suroeste. Entra por el garaje de la esquina sudeste. Interroga al hombre y lee el ticket: dan pistas. Si huye, avisa a sus socios
@@ -4298,7 +4300,7 @@ const link=(u,t='Ver guía')=>u?`<a href="${esc(u)}" target="_blank" rel="noopen
 let enF=false;
 const WN=u=>/3djuegos/.test(u)?'3DJuegos':/vidaextra/.test(u)?'Vidaextra':/vandal/.test(u)?'Vandal':'Web';
 const orig=i=>{if(i.u)return i.u;const t=IDX[i.id]?.[1]||'',c=COMO.find(c=>t.startsWith(c[0]));return c&&c[1]?V+c[1]:''};
-const lk=i=>{if(typeof IDX!=='object'||!IDX[i.id]||enF)return '';const u=orig(i);return `<span class="lk"><a href="#ficha-${i.id}">Ficha</a>${u?`<a class="web" href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(i.n)} en ${WN(u)}">${WN(u)}</a>`:''}</span>`};
+const lk=i=>{if(typeof IDX!=='object'||!IDX[i.id]||enF)return '';const u=orig(i);return `<span class="lk"><a href="#ficha-${i.id}">Ficha</a>${u?`<a class="web" href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(i.n)} en ${WN(u)}">${WN(u)}</a>`:''}${imgs(i).length?`<button class="im" data-img="${i.id}" aria-label="Imagen de ${esc(i.n)}">Imagen</button>`:''}</span>`};
 const li=(i,tag='')=>`<li class="${on(i.id)?'done':''}"><input type="checkbox" id="${i.id}" data-id="${i.id}" ${on(i.id)?'checked':''}><label for="${i.id}"><b>${esc(i.n)}</b>${i.miss?'<span class="tag">Se pierde</span>':''}${tag}${i.d?`<small>${esc(i.d)}</small>`:''}${fk(i)}</label>${lk(i)}${typeof PAS==='object'&&PAS[i.id]&&!enF?`<details class="ps"><summary>Ver pasos</summary><ol>${PAS[i.id].map(p=>`<li>${esc(p)}</li>`).join('')}</ol></details>`:''}</li>`;
 const ck=(a,t)=>`<ul class="l">${a.map(i=>li(i,t)).join('')}</ul>`;
 const cli=(i,goal)=>{const v=get(i.id);return `<li class="c ${v>=(goal||i.max)?'done':''}" data-goal="${goal||i.max}"><div class="x"><b>${esc(i.n)}</b><small>${goal&&goal!==i.max?`Te piden ${nf(goal)} de ${nf(i.max)}`:`${nf(i.max)} en total`}${i.d?'. '+esc(i.d):''}</small>${lk(i)}</div><div class="cnt"><button data-s="-${i.step||1}" aria-label="Restar en ${esc(i.n)}">−</button><input type="number" inputmode="numeric" min="0" max="${i.max}" id="${i.id}" data-id="${i.id}" value="${v}" aria-label="${esc(i.n)}"><button data-s="${i.step||1}" aria-label="Sumar en ${esc(i.n)}">+</button></div></li>`};
@@ -4360,7 +4362,7 @@ ${det('Bancos pequeños',()=>has(BAN),14,ck(BAN),'Desde «Comprobación de créd
 ${det('Bancos grandes',()=>has(BAG),8,ck(BAG),'Se abren al final del capítulo 4, tras «Ahí es donde está el dinero...». Aquí marca el golpe a los mostradores y a la caja fuerte. Con los pequeños suman los 22.')}
 ${det('Cámaras acorazadas',()=>has(BOV),8,ck(BOV),'Están en esos mismos 8 bancos y se marcan aparte. Hacen falta las 8.',V+'robar-camaras-acorazadas')}
 ${det('Laboratorios de Tyrone',()=>has(LAB),15,ck(LAB),'Es la secundaria «Limpia la arena de gato», del capítulo 3. Se activa un tiempo después de «Ven, gatito, gatito». Pide pistas a Tyrone o busca humo y una tubería en la ventana. Destrúyelos disparando a los matraces y saca antes a los inconscientes. Al acabar se abre «Spin On This».',V+'misiones-de-tyrone')}
-${det('Tiendas a mano armada',()=>has(TIE),107,ck(TIE),'Necesitas 50. El juego cuenta 91 tiendas y esta lista tiene 107: no se sabe cuáles sobran. Haz unas cuantas más de 50 y comprueba el total en el mapa del juego.')}
+${det('Tiendas a mano armada',()=>has(TIE),TIE.length,ck(TIE),'Necesitas 50 distintas. El contador del juego llega a 91. Las guías han reunido 106 locales con caja registradora, y ninguna dice cuáles no cuentan. Guíate por el contador del mapa: Atracos, Atracos a tiendas.')}
 <section><h2>Cómo entrar en una cámara acorazada</h2><ul class="l"><li><div class="x"><b>Localiza un furgón blindado</b><small>Yasmani vende la ubicación por 10.000 $. También puedes esperarlo fuera del banco.</small></div></li><li><div class="x"><b>Síguelo de lejos</b><small>Si lo adelantas o te pegas, el conductor se salta el banco.</small></div></li><li><div class="x"><b>Espera a que el guardia del maletín entre</b><small>La cámara queda abierta un rato.</small></div></li><li><div class="x"><b>Primero mostradores y caja fuerte</b><small>Entrar en la cámara da cuatro estrellas al momento.</small></div></li><li><div class="x"><b>Ve en pareja</b><small>Cada uno lleva dos bolsas. Para el 100 %, recoge todo el dinero de la mesa central.</small></div></li></ul></section>
 <section><h2>Cómo atracar un banco</h2><ul class="l"><li><div class="x"><b>Prepárate</b><small>Desde «Comprobación de crédito». Lleva pistola ganzúa, inhibidor de tinta y ropa de gimnasio.</small></div></li><li><div class="x"><b>Mira antes de actuar</b><small>Guardias, puertas traseras y ruta de huida.</small></div></li><li><div class="x"><b>Primero los guardias, sin disparar</b><small>Después, el personal y el dinero de los mostradores.</small></div></li><li><div class="x"><b>Caja fuerte</b><small>Saca la combinación al cajero o búscala en una nota.</small></div></li><li><div class="x"><b>Huye y cámbiate de ropa en un callejón</b><small>El dinero está marcado: véndelo a Yasmani.</small></div></li></ul><p class="src">${link(V+'robar-bancos','Guía de bancos')} · ${link(V+'operaciones-ilegales','Operaciones con mapas')} · Las ventas de joyas, narcóticos y billetes están en <a href="#cien">100 %</a>. Listas de bancos y tiendas: ${link('https://vifieldguide.com/guides/robberies/','VI Field Guide')}, ${link('https://allgtaworld.com/guides/gta-6-smash-and-grab','AllGTAWorld')} y ${link('https://vicetally.com/completion/gta-6-stick-ups/','Vice Tally')}.</p></section>`],
 trofeos:['Trofeos',()=>`<h2>Trofeos</h2><p>Son 54, además del platino. Ya se sabe cómo sacar todos los ocultos. Con los trucos activados no se consiguen.</p>${tog()}${TRO.map(([t,a])=>det(t,()=>has(a),a.length,ck(a))).join('')}<p class="src">${link(J+'todos-logros-trofeos-gta-6-como-conseguirlos','Fuente: 3DJuegos')}</p>`],
@@ -4605,6 +4607,7 @@ enF=true;const cab=i.max?cc([i]):ck([i]);enF=false;
 const d=[i.d,...(i.k||[])].filter(Boolean);
 return `<p><button id="volver">Volver</button></p><h2>${esc(i.n)}</h2><p><span class="tag o" style="margin:0">${esc(t)}</span>${i.miss?'<span class="tag">Se pierde</span>':''}</p>${cab}
 ${PAS[i.id]?`<section><h3>Paso a paso</h3><ol class="fp">${PAS[i.id].map(p=>`<li>${esc(p)}</li>`).join('')}</ol></section>`:''}
+${imgs(i).length?`<p><button data-img="${i.id}">Ver imagen</button></p>`:''}
 ${co?`<section><h3>Cómo se hace</h3><p>${esc(co[2])}</p></section>`:''}
 ${z.length?`<section><h3>Zona</h3><p>${z.map(z=>`<a href="#zona-${z.id}">${esc(z.n)}</a>`).join(' · ')}</p></section>`:''}
 ${rel.length?`<section><h3>También en esta parte</h3><ul class="l">${rel.map(([j,s])=>`<li><div class="x"><b>${esc(j.n)}</b><small>${esc(s)}</small></div><a href="#ficha-${j.id}">Ficha</a></li>`).join('')}</ul></section>`:''}
@@ -4643,7 +4646,7 @@ const $=i=>document.getElementById(i),$v=$('v'),$m=$('m');let cur='';
 /* menú: casilla, icono, [ruta, texto] */
 const MENU=[['Inicio','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',[['inicio','Resumen'],['cien','Requisitos del 100 %'],['finales','Finales'],['trofeos','Trofeos'],['estado','Estado de las fichas'],['notas','Mis notas']]],
 ['Ruta','<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 000-7H9a3.5 3.5 0 010-7h6.5"/>',CAPS.map(c=>['capitulo-'+c.n,'Capítulo '+c.n+'. '+c.t])],
-['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['zonas','Por zonas'],['coleccion','Coleccionables'],['enciclopedia','Vehículos, armas y animales'],['encuentros','Encuentros con personajes'],['secretos','Huevos de Pascua y animales únicos']]],
+['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['zonas','Por zonas'],['mapas','Mapas'],['coleccion','Coleccionables'],['enciclopedia','Vehículos, armas y animales'],['encuentros','Encuentros con personajes'],['secretos','Huevos de Pascua y animales únicos']]],
 ['Retos','<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',[['atracos','Operaciones y atracos'],['actividades','Actividades'],['desafios','Desafíos']]],
 ['Equipo','<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>',[['armas','Armas únicas'],['vehiculos','Vehículos y garajes'],['codigos','Trucos y códigos'],['consejos','Consejos']]]];
 let open=-1;
@@ -4657,6 +4660,541 @@ const redraw=()=>{const o=[...$v.querySelectorAll('details')].map(d=>d.open),y=s
 const top=()=>scrollTo(0,document.querySelector('header').offsetHeight);
 const search=q=>{const on=q.trim().length>1,was=!$('res').hidden;$('res').hidden=!on;$v.hidden=on;if(on){find(q);if(!was||scrollY>document.querySelector('header').offsetHeight)top()}else if(was){$('res').innerHTML='';redraw();top()}};
 let ant='',pos=null;
+/* ---------- IMÁGENES: se cargan de su web y quedan guardadas al verlas. Si existe mapas/NOMBRE, se usa esa ---------- */
+const IMV={};`fla-i-2|M11-2026/24/2026112412274252_2|F11-2026/24/2026112412274252_1
+fla-i-1|M11-2026/24/2026112412274252_4|F11-2026/24/2026112412274252_3
+fla-i-15|M11-2026/24/2026112412274252_6|F11-2026/24/2026112412274252_5
+fla-i-5|M11-2026/26/202611261333282_2|F11-2026/26/202611261333282_1
+fla-i-3|M11-2026/26/202611261333282_4|F11-2026/26/202611261333282_3
+fla-i-4|F11-2026/26/202611261333282_5
+fla-i-11|M11-2026/26/202611261332392_2|F11-2026/26/202611261332392_1
+fla-i-10|M11-2026/26/202611261332392_4|F11-2026/26/202611261332392_3
+fla-i-9|M11-2026/26/202611261332392_6|F11-2026/26/202611261332392_5
+fla-i-8|M11-2026/26/202611261332392_8|F11-2026/26/202611261332392_7
+fla-i-7|M11-2026/26/202611261332392_10|F11-2026/26/202611261332392_9
+fla-i-6|M11-2026/26/202611261332392_12|F11-2026/26/202611261332392_11
+fla-i-12|M12-2026/1/20261211249644_2|F12-2026/1/20261211249644_1
+fla-i-13|M12-2026/1/20261211249644_4|F12-2026/1/20261211249644_3
+fla-i-14|F12-2026/1/20261211249644_5
+fla-i-16|M12-2026/1/20261211249644_7|F12-2026/1/20261211249644_6
+fla-i-17|M12-2026/1/20261211249644_9|F12-2026/1/20261211249644_8
+fla-i-19|M12-2026/1/20261211249644_11|F12-2026/1/20261211249644_10
+fla-i-20|M12-2026/1/20261211249644_13|F12-2026/1/20261211249644_12
+fla-i-21|M12-2026/1/20261211249644_15|F12-2026/1/20261211249644_14
+fla-i-18|M12-2026/3/20261239353218_2|F12-2026/3/20261239353218_1
+fla-i-30|M11-2026/30/202611309243436_2|F11-2026/30/202611309243436_1
+fla-i-31|M11-2026/30/202611309243436_2|F11-2026/30/202611309243436_1
+fla-i-27|M11-2026/30/202611309243436_4|F11-2026/30/202611309243436_3
+fla-i-28|M11-2026/30/202611309243436_4|F11-2026/30/202611309243436_3
+fla-i-29|M11-2026/30/202611309243436_4|F11-2026/30/202611309243436_3
+fla-i-26|M11-2026/30/202611309243436_6|F11-2026/30/202611309243436_5
+fla-i-25|M11-2026/30/202611309243436_8|F11-2026/30/202611309243436_7
+fla-i-24|M11-2026/30/202611309243436_10|F11-2026/30/202611309243436_9
+fla-i-23|M11-2026/30/202611309243436_12|F11-2026/30/202611309243436_11
+fla-i-22|M11-2026/30/202611309243436_14|F11-2026/30/202611309243436_13
+fla-i-32|M12-2026/2/202612213545375_2|F12-2026/2/202612213545375_1
+fla-i-33|M12-2026/2/202612213545375_4|F12-2026/2/202612213545375_3
+fla-i-34|M12-2026/2/202612213545375_6|F12-2026/2/202612213545375_5
+fla-i-35|M12-2026/2/202612213545375_8|F12-2026/2/202612213545375_7
+fla-i-36|M12-2026/2/202612213545375_10|F12-2026/2/202612213545375_9
+fla-i-37|M12-2026/2/202612213545375_12|F12-2026/2/202612213545375_11
+fla-i-38|M12-2026/9/202612910381049_2|F12-2026/9/202612910381049_1
+fla-i-39|M12-2026/9/202612910381049_4|F12-2026/9/202612910381049_3
+fla-i-40|M12-2026/9/202612910381049_6|F12-2026/9/202612910381049_5
+fla-i-41|M12-2026/9/202612910381049_8|F12-2026/9/202612910381049_7
+fla-i-42|M12-2026/9/202612910381049_10|F12-2026/9/202612910381049_9
+fla-i-43|M12-2026/9/202612910381049_12|F12-2026/9/202612910381049_11
+fla-i-44|M12-2026/9/202612910381049_14|F12-2026/9/202612910381049_13
+fla-i-45|M12-2026/9/202612910381049_16|F12-2026/9/202612910381049_15
+fla-i-46|M12-2026/9/20261291040224_2|F12-2026/9/20261291040224_1
+fla-i-47|M12-2026/9/20261291040224_4|F12-2026/9/20261291040224_3
+fla-i-48|M12-2026/9/20261291040224_6|F12-2026/9/20261291040224_5
+fla-i-49|M12-2026/9/20261291040224_8|F12-2026/9/20261291040224_7
+fla-i-50|M12-2026/9/202612910414385_2|F12-2026/9/202612910414385_1
+fla-i-51|M12-2026/9/202612910414385_4|F12-2026/9/202612910414385_3
+fla-i-52|M12-2026/9/202612910414385_6|F12-2026/9/202612910414385_5
+fla-i-53|M12-2026/9/202612910414385_8|F12-2026/9/202612910414385_7
+fla-i-54|M12-2026/9/202612910414385_10|F12-2026/9/202612910414385_9
+fla-i-55|M12-2026/9/202612910414385_12|F12-2026/9/202612910414385_11
+fla-i-56|M12-2026/9/202612910414385_14|F12-2026/9/202612910414385_13
+fla-i-57|M12-2026/11/2026121110355016_2|F12-2026/11/2026121110355016_1
+fla-i-58|M12-2026/11/2026121110355016_4|F12-2026/11/2026121110355016_3
+fla-i-59|M12-2026/11/2026121110355016_6|F12-2026/11/2026121110355016_5
+fla-i-60|M12-2026/11/2026121110355016_8|F12-2026/11/2026121110355016_7
+fla-i-61|M12-2026/14/2026121410531329_2|F12-2026/14/2026121410531329_1
+fla-i-62|M12-2026/14/2026121410531329_4|F12-2026/14/2026121410531329_3
+fla-i-63|M12-2026/14/2026121410531329_6|F12-2026/14/2026121410531329_5
+fla-i-64|M12-2026/14/2026121410531329_8|F12-2026/14/2026121410531329_7
+fla-i-65|M12-2026/14/2026121410531329_10|F12-2026/14/2026121410531329_9
+fla-i-66|M12-2026/14/2026121410531329_12|F12-2026/14/2026121410531329_11
+fla-i-67|M12-2026/14/2026121410531329_14|F12-2026/14/2026121410531329_13
+fla-i-68|M12-2026/22/2026122215573845_2|F12-2026/22/2026122215573845_1
+fla-i-69|M12-2026/22/2026122215573845_2|F12-2026/22/2026122215573845_1
+fla-i-70|M12-2026/22/2026122215573845_4|F12-2026/22/2026122215573845_3
+fla-i-71|M12-2026/22/2026122215573845_6|F12-2026/22/2026122215573845_5
+fla-i-72|M12-2026/22/2026122215573845_8|F12-2026/22/2026122215573845_7
+fla-i-73|M12-2026/22/2026122215573845_10|F12-2026/22/2026122215573845_9
+fla-i-74|M12-2026/22/2026122215573845_12|F12-2026/22/2026122215573845_11
+fla-i-75|M12-2026/22/2026122215591869_2|F12-2026/22/2026122215591869_1
+fla-i-76|M12-2026/22/2026122215591869_4|F12-2026/22/2026122215591869_3
+fla-i-77|M12-2026/22/2026122215591869_6|F12-2026/22/2026122215591869_5
+fla-i-78|M12-2026/22/2026122215591869_8|F12-2026/22/2026122215591869_7
+fla-i-79|M12-2026/22/2026122215591869_10|F12-2026/22/2026122215591869_9
+fla-i-80|M12-2026/22/2026122215591869_12|F12-2026/22/2026122215591869_11
+fla-i-81|M12-2026/22/20261222161957_2|F12-2026/22/20261222161957_1
+fla-i-82|M12-2026/22/20261222161957_4|F12-2026/22/20261222161957_3
+fla-i-83|M12-2026/22/20261222161957_6|F12-2026/22/20261222161957_5
+fla-i-84|M12-2026/22/20261222161957_8|F12-2026/22/20261222161957_7
+fla-i-85|M12-2026/22/20261222161957_10|F12-2026/22/20261222161957_9
+fla-i-86|M12-2026/23/202612238283929_2|F12-2026/23/202612238283929_1
+fla-i-87|M12-2026/23/202612238283929_4|F12-2026/23/202612238283929_3
+fla-i-88|M12-2026/23/202612238283929_6|F12-2026/23/202612238283929_5
+fla-i-89|M12-2026/23/202612238283929_8|F12-2026/23/202612238283929_7
+fla-i-90|M12-2026/23/202612238283929_10|F12-2026/23/202612238283929_9
+fla-i-91|M12-2026/23/202612238283929_12|F12-2026/23/202612238283929_11
+fla-i-92|M12-2026/23/202612238301510_2|F12-2026/23/202612238301510_1
+fla-i-93|M12-2026/23/202612238301510_4|F12-2026/23/202612238301510_3
+fla-i-94|M12-2026/23/202612238301510_6|F12-2026/23/202612238301510_5
+fla-i-95|M12-2026/23/202612238301510_8|F12-2026/23/202612238301510_7
+fla-i-96|M12-2026/4/202612414372198_2|F12-2026/4/202612414372198_1
+fla-i-97|M12-2026/4/202612414372198_4|F12-2026/4/202612414372198_3
+fla-i-98|M12-2026/4/202612414372198_4|F12-2026/4/202612414372198_3
+fla-i-99|M12-2026/4/202612414372198_6|F12-2026/4/202612414372198_5
+fla-i-100|M12-2026/4/202612414372198_8|F12-2026/4/202612414372198_7
+fla-i-101|M12-2026/4/202612414372198_10|F12-2026/4/202612414372198_9
+fla-i-102|M12-2026/4/202612414372198_12|F12-2026/4/202612414372198_11
+fla-i-103|M12-2026/4/202612414372198_12|F12-2026/4/202612414372198_11
+fla-i-104|M12-2026/7/20261279171355_2|F12-2026/7/20261279171355_1
+fla-i-105|F12-2026/7/20261279171355_3
+fla-i-106|M12-2026/7/20261279171355_5|F12-2026/7/20261279171355_4
+fla-i-107|M12-2026/7/20261279171355_7|F12-2026/7/20261279171355_6
+fla-i-108|M12-2026/7/20261279171355_9|F12-2026/7/20261279171355_8
+fla-i-109|M12-2026/9/202612910463656_2|F12-2026/9/202612910463656_1
+fla-i-110|M12-2026/9/202612910463656_2|F12-2026/9/202612910463656_1
+fla-i-111|F12-2026/9/202612910463656_3
+fla-i-112|F12-2026/9/202612910463656_4
+fla-i-113|F12-2026/9/202612910463656_4
+fla-i-114|M12-2026/9/202612910463656_6|F12-2026/9/202612910463656_5
+fla-i-115|M12-2026/9/202612910463656_8|F12-2026/9/202612910463656_7
+fla-i-116|M12-2026/9/202612910482788_2|F12-2026/9/202612910482788_1
+fla-i-117|M12-2026/9/202612910482788_4|F12-2026/9/202612910482788_3
+fla-i-118|M12-2026/9/202612910482788_6|F12-2026/9/202612910482788_5
+fla-i-119|M12-2026/11/2026121110364619_2|F12-2026/11/2026121110364619_1
+fla-i-120|M12-2026/14/2026121410505859_2|F12-2026/14/2026121410505859_1
+fla-i-121|M12-2026/14/2026121410505859_4|F12-2026/14/2026121410505859_3
+fla-i-122|M12-2026/14/2026121410505859_6|F12-2026/14/2026121410505859_5
+fla-i-123|M12-2026/14/2026121410505859_8|F12-2026/14/2026121410505859_7
+fla-i-124|M12-2026/14/2026121410505859_10|F12-2026/14/2026121410505859_9
+fla-i-125|M12-2026/14/2026121410505859_10|F12-2026/14/2026121410505859_9
+aho-i-colchon-168|M12-2026/3/202612312501490_2|F12-2026/3/202612312501490_1
+aho-i-colchon-318|M12-2026/3/202612312501490_4|F12-2026/3/202612312501490_3
+aho-i-neumaticos-311|M12-2026/3/202612312501490_6|F12-2026/3/202612312501490_5
+aho-i-neumaticos-262|M12-2026/3/202612312501490_8|F12-2026/3/202612312501490_7
+aho-i-rueda-379|M12-2026/3/202612312501490_10|F12-2026/3/202612312501490_9
+aho-i-cono-12|M12-2026/4/202612415341630_2|F12-2026/4/202612415341630_1
+aho-i-rueda-498|M12-2026/4/202612415341630_4|F12-2026/4/202612415341630_3
+aho-i-rueda-468|M12-2026/4/202612415341630_6|F12-2026/4/202612415341630_5
+aho-i-contenedor-415|M12-2026/4/202612415341630_8|F12-2026/4/202612415341630_7
+aho-i-colchon-292|M12-2026/4/202612415341630_10|F12-2026/4/202612415341630_9
+aho-i-sillon-215|M12-2026/4/202612415341630_12|F12-2026/4/202612415341630_11
+aho-i-colchon-252|M12-2026/7/20261271426557_2|F12-2026/7/20261271426557_1
+aho-i-colchon-433|M12-2026/7/20261271426557_4|F12-2026/7/20261271426557_3
+aho-i-colchon-72|M12-2026/7/20261271426557_6|F12-2026/7/20261271426557_5
+aho-i-colchon-133|M12-2026/7/20261271426557_8|F12-2026/7/20261271426557_7
+aho-i-neumaticos-140|M12-2026/7/20261271426557_10|F12-2026/7/20261271426557_9
+aho-i-neumaticos-44|M12-2026/7/20261271426557_12|F12-2026/7/20261271426557_11
+aho-i-colchon-181|M12-2026/11/2026121111392818_2|F12-2026/11/2026121111392818_1
+aho-i-neumaticos-186|M12-2026/11/2026121111392818_4|F12-2026/11/2026121111392818_3
+aho-i-neumaticos-51|M12-2026/11/2026121111392818_6|F12-2026/11/2026121111392818_5
+aho-i-neumaticos-460|M12-2026/11/2026121111392818_8|F12-2026/11/2026121111392818_7
+aho-i-colchon-62|M12-2026/22/20261222168273_2|F12-2026/22/20261222168273_1
+aho-i-colchon-74|M12-2026/22/20261222168273_4|F12-2026/22/20261222168273_3
+aho-i-neumaticos-188|M12-2026/22/20261222168273_6|F12-2026/22/20261222168273_5
+aho-i-sillon-11|M12-2026/22/20261222168273_8|F12-2026/22/20261222168273_7
+aho-i-rueda-114|M12-2026/11/202612111140556_2|F12-2026/11/202612111140556_1
+aho-i-rueda-216|M12-2026/11/202612111140556_4|F12-2026/11/202612111140556_3
+aho-i-rueda-429|M12-2026/11/202612111140556_6|F12-2026/11/202612111140556_5
+aho-i-rueda-296|M12-2026/11/202612111140556_8|F12-2026/11/202612111140556_7
+aho-i-rueda-78|M12-2026/11/202612111140556_10|F12-2026/11/202612111140556_9
+aho-i-rueda-71|M12-2026/11/202612111140556_12|F12-2026/11/202612111140556_11
+aho-i-nevera-49|M12-2026/7/202612714283222_2|F12-2026/7/202612714283222_1
+aho-i-nevera-207|M12-2026/7/202612714283222_4|F12-2026/7/202612714283222_3
+aho-i-nevera-187|M12-2026/7/202612714283222_6|F12-2026/7/202612714283222_5
+aho-i-nevera-199|M12-2026/7/202612714283222_8|F12-2026/7/202612714283222_7
+aho-i-nevera-442|M12-2026/11/2026121111423426_2|F12-2026/11/2026121111423426_1
+aho-i-nevera-136|M12-2026/11/2026121111423426_4|F12-2026/11/2026121111423426_3
+aho-i-sillon-487|M12-2026/11/2026121111423426_6|F12-2026/11/2026121111423426_5
+aho-i-televisor-367|M12-2026/11/2026121111423426_8|F12-2026/11/2026121111423426_7
+aho-i-sillon-489|M12-2026/3/202612312521738_2|F12-2026/3/202612312521738_1
+aho-i-sillon-295|M12-2026/3/202612312521738_4|F12-2026/3/202612312521738_3
+aho-i-televisor-355|M12-2026/3/202612312521738_6|F12-2026/3/202612312521738_5
+aho-i-televisor-317|M12-2026/3/202612312521738_8|F12-2026/3/202612312521738_7
+aho-i-contenedor-73|M12-2026/3/202612312521738_10|F12-2026/3/202612312521738_9
+aho-i-contenedor-453|M12-2026/3/202612312521738_12|F12-2026/3/202612312521738_11
+aho-i-contenedor-451|M12-2026/3/202612312521738_14|F12-2026/3/202612312521738_13
+aho-i-contenedor-97|M12-2026/3/202612312521738_16|F12-2026/3/202612312521738_15
+aho-i-televisor-422|M12-2026/7/202612714295086_2|F12-2026/7/202612714295086_1
+aho-i-contenedor-54|M12-2026/7/202612714295086_4|F12-2026/7/202612714295086_3
+aho-i-cono-163|M12-2026/7/202612714295086_6|F12-2026/7/202612714295086_5
+aho-i-cono-293|M12-2026/7/202612714295086_8|F12-2026/7/202612714295086_7
+aho-i-cono-395|M12-2026/7/202612714295086_10|F12-2026/7/202612714295086_9
+aho-i-televisor-170|M12-2026/22/202612221695615_2|F12-2026/22/202612221695615_1
+aho-i-televisor-458|M12-2026/22/202612221695615_4|F12-2026/22/202612221695615_3
+aho-i-contenedor-23|M12-2026/22/202612221695615_6|F12-2026/22/202612221695615_5
+aho-i-contenedor-290|M12-2026/22/202612221695615_8|F12-2026/22/202612221695615_7
+aho-i-contenedor-259|M12-2026/22/202612221695615_10|F12-2026/22/202612221695615_9
+aho-i-contenedor-338|M12-2026/11/202612111144357_2|F12-2026/11/202612111144357_1
+aho-i-contenedor-410|M12-2026/11/202612111144357_4|F12-2026/11/202612111144357_3
+aho-i-cono-399|M12-2026/11/202612111144357_6|F12-2026/11/202612111144357_5
+aho-i-cono-246|M12-2026/11/202612111144357_8|F12-2026/11/202612111144357_7
+aho-i-cono-183|M12-2026/11/202612111144357_10|F12-2026/11/202612111144357_9
+aho-i-cono-435|M12-2026/11/202612111144357_12|F12-2026/11/202612111144357_11
+aho-i-cono-344|M12-2026/22/2026122216115265_2|F12-2026/22/2026122216115265_1
+aho-i-cono-162|M12-2026/22/2026122216115265_4|F12-2026/22/2026122216115265_3
+aho-i-cono-29|M12-2026/3/202612312544628_2|F12-2026/3/202612312544628_1
+aho-i-cono-492|M12-2026/3/202612312544628_4|F12-2026/3/202612312544628_3
+aho-i-cono-200|M12-2026/3/202612312544628_6|F12-2026/3/202612312544628_5
+aho-i-cubos-314|M12-2026/3/202612312544628_8|F12-2026/3/202612312544628_7
+aho-i-pale-307|M12-2026/3/202612312544628_10|F12-2026/3/202612312544628_9
+aho-i-pale-353|M12-2026/3/202612312544628_12|F12-2026/3/202612312544628_11
+aho-i-pale-346|M12-2026/3/202612312544628_14|F12-2026/3/202612312544628_13
+aho-i-silla-135|M12-2026/3/202612312544628_16|F12-2026/3/202612312544628_15
+aho-i-silla-169|M12-2026/3/202612312544628_18|F12-2026/3/202612312544628_17
+aho-i-cubos-171|M12-2026/7/20261271431256_2|F12-2026/7/20261271431256_1
+aho-i-cubos-304|M12-2026/7/20261271431256_4|F12-2026/7/20261271431256_3
+aho-i-cubos-394|M12-2026/7/20261271431256_6|F12-2026/7/20261271431256_5
+aho-i-cubos-129|M12-2026/7/20261271431256_8|F12-2026/7/20261271431256_7
+aho-i-pale-108|M12-2026/7/20261271431256_10|F12-2026/7/20261271431256_9
+aho-i-pale-432|M12-2026/7/20261271431256_12|F12-2026/7/20261271431256_11
+aho-i-pale-154|M12-2026/7/20261271431256_14|F12-2026/7/20261271431256_13
+aho-i-pale-50|M12-2026/7/20261271431256_16|F12-2026/7/20261271431256_15
+aho-i-cubos-212|M12-2026/11/2026121111454753_2|F12-2026/11/2026121111454753_1
+aho-i-silla-436|M12-2026/11/2026121111454753_4|F12-2026/11/2026121111454753_3
+aho-i-silla-98|M12-2026/11/2026121111454753_6|F12-2026/11/2026121111454753_5
+aho-i-silla-337|M12-2026/11/2026121111454753_8|F12-2026/11/2026121111454753_7
+aho-i-cubos-195|M12-2026/22/202612221613515_2|F12-2026/22/202612221613515_1
+aho-i-pale-434|M12-2026/22/202612221613515_4|F12-2026/22/202612221613515_3
+aho-i-silla-145|M12-2026/22/202612221613515_6|F12-2026/22/202612221613515_5
+aho-i-silla-286|M12-2026/7/20261271433475_2|F12-2026/7/20261271433475_1
+aho-i-silla-370|M12-2026/7/20261271433475_4|F12-2026/7/20261271433475_3
+ope-tapadera-de-animales-exoticos|M11-2026/20/2026112014334944_4
+ope-parque-de-caravanas-sunrise|M11-2026/28/202611280332597_1|M11-2026/28/202611280332597_2~Puntos de interés
+ope-cabanas-de-pesca|M11-2026/28/202611280332597_3
+ope-motel-manatee|M11-2026/28/202611280332597_4
+ope-bolera-kingpin|M11-2026/28/20261128149390_1|M11-2026/28/20261128149390_2~Objetos de valor
+ope-almacen-june|M11-2026/28/20261128149390_3
+ope-motel-la-cascara|M11-2026/28/20261128149390_4|M11-2026/28/20261128149390_7~Dominator Piromanía|F11-2026/28/20261128149390_5~Sala de las drogas|F11-2026/28/20261128149390_6~Caja fuerte
+ope-brooks-boatworks|M11-2026/28/202611281059067_1|M11-2026/28/202611281059067_2~Caracara Contrabandista|M11-2026/28/202611281059067_3~Puntos de interés
+ope-narcopiso-de-los-kolt|M11-2026/28/202611281059067_4
+ope-desguace-nova-auto|M12-2026/10/2026121012594224_1|M12-2026/10/2026121012594224_2|M12-2026/10/2026121012594224_3~Puntos de interés|M12-2026/10/2026121012594224_4~Entrada
+ope-plantacion-de-hierba-de-los-m7|M12-2026/10/2026121012253476_1|M12-2026/10/2026121012253476_2|M12-2026/10/2026121012253476_3~Puntos de interés
+ope-almacen-de-palmer-fishing|M12-2026/10/2026121016372345_1|M12-2026/10/2026121016372345_2|M12-2026/10/2026121016372345_3~Puntos de interés
+ope-piso-franco-de-watson-bay|M12-2026/10/2026121016372345_4|M12-2026/10/2026121016372345_5
+ope-laboratorio-de-farm-fix|M11-2026/28/2026112812384110_1
+ope-materiales-de-construccion-irons|M11-2026/28/2026112812384110_2
+ope-escondite-de-moteros|M11-2026/28/2026112812384110_3
+ope-taller-hog-stars|M11-2026/28/2026112812384110_4
+ope-narcopiso-de-la-perle|M12-2026/10/2026121023102329_1|M12-2026/10/2026121023102329_3~Puntos de interés
+ope-taller-janjak|M12-2026/18/202612181623339_1|M12-2026/18/202612181623339_2
+ope-comercio-ilegal-de-zapatillas|M12-2026/18/202612181623339_3|M12-2026/18/202612181623339_4
+ope-apartamentos-parlor|M12-2026/18/202612181623339_5|M12-2026/18/202612181623339_6|M12-2026/18/202612181623339_7~Puerta lateral|F12-2026/18/202612181623339_8~Objetos de valor
+ope-estudio-sound4sound|M12-2026/10/2026121017303521_1|M12-2026/10/2026121017303521_2|M12-2026/10/2026121017303521_3~Coche y caja fuerte
+ope-centro-comunitario-kamar-devon|M12-2026/18/2026121817304732_3|M12-2026/18/2026121817304732_4|F12-2026/18/2026121817304732_5~Objetos de valor
+ope-narcopiso-de-southside|M12-2026/18/2026121817304732_6|M12-2026/18/2026121817304732_7
+ope-tienda-de-mercancia-ilegal|M12-2026/18/2026121817304732_1|M12-2026/18/2026121817304732_2
+ope-deposito-de-saber-shipping|M12-2026/18/202612181913136_1|M12-2026/18/202612181913136_2|M12-2026/18/202612181913136_3~Ventana de acceso
+ope-instalaciones-de-saber-shipping|M12-2026/18/202612181913136_4|M12-2026/18/202612181913136_5|F12-2026/18/202612181913136_6~Objetos de valor
+ope-casa-guardia|M12-2026/18/202612181913136_7|M12-2026/18/202612181913136_8
+ope-slator-towing-inc|M12-2026/9/20261291232580_2|M12-2026/9/20261291232580_3
+ope-mansion-de-vespucci|M12-2026/9/20261291232580_4|M12-2026/9/20261291232580_5|F12-2026/9/20261291232580_6~Guardias|F12-2026/9/20261291232580_7~Fusil y caja fuerte
+ope-tapadera-de-hierba|M12-2026/9/20261291232580_1
+ope-plantacion-de-hierba-industrial|M12-2026/8/202612823125959_1|M12-2026/8/202612823125959_2~Puntos de interés|M12-2026/8/202612823125959_5~Vatra Chronic|F12-2026/8/202612823125959_3~Oficina|F12-2026/8/202612823125959_4~Guardias|F12-2026/8/202612823125959_6~Sandking Cultivo
+ope-almacen-de-leonida-carrier|M12-2026/9/20261291541622_1|M12-2026/9/20261291541622_2|M12-2026/9/20261291541622_3~Objetos de valor
+ope-gasolinera-tapadera-de-meta|M12-2026/2/202612222161727_1
+ope-almacenaje-y-logistica-chatfield|M12-2026/9/202612915101922_1|M12-2026/9/202612915101922_2|M12-2026/9/202612915101922_3~Por dónde saltar
+ope-estacion-de-radar-mill-station|M11-2026/28/2026112816572523_1|M11-2026/28/2026112816572523_2~Puerta|M11-2026/28/2026112816572523_3~Medicamento experimental
+ope-cobertizo-de-carter-mining|M12-2026/10/202612100112477_1|M12-2026/10/202612100112477_2|F12-2026/10/202612100112477_3~Escalera|F12-2026/10/202612100112477_4~Bote
+ope-granja-walker|M12-2026/9/2026129235372_1|M12-2026/9/2026129235372_2|M12-2026/9/2026129235372_3~Por dónde saltar|F12-2026/9/2026129235372_4~Caja fuerte
+ope-importacion-de-puros|M12-2026/9/202612916245528_1|M12-2026/9/202612916245528_2
+ope-laboratorio-de-ocean-beach|M12-2026/9/202612916421550_1|M12-2026/9/202612916421550_2
+sub-nuestra-senora-del-ocio|M11-2026/26/2026112611521035_2|F11-2026/26/2026112611521035_1
+ken-nuestra-senora-del-ocio|M11-2026/26/2026112611521035_2|F11-2026/26/2026112611521035_1
+sub-yate-hundido|M11-2026/26/2026112611521035_4|F11-2026/26/2026112611521035_3
+sub-velero-naufragado-02|M11-2026/26/2026112611521035_6|F11-2026/26/2026112611521035_5
+sub-velero-naufragado-01|M11-2026/26/2026112611521035_8|F11-2026/26/2026112611521035_7
+sub-caza-hundido|M11-2026/26/2026112611521035_10|F11-2026/26/2026112611521035_9
+sub-helicoptero-hundido|M11-2026/26/2026112611521035_12|F11-2026/26/2026112611521035_11
+sub-naufragio-antiguo|M11-2026/30/202611309463045_2|F11-2026/30/202611309463045_1
+sub-barco-pesquero-sumergido|M11-2026/30/202611309463045_4|F11-2026/30/202611309463045_3
+sub-avion-de-pasajeros-hundido|M11-2026/30/202611309463045_6|F11-2026/30/202611309463045_5
+sub-instalacion-de-burg-5|M11-2026/30/202611309463045_8|F11-2026/30/202611309463045_7
+sub-submarino-naufragado|M11-2026/30/202611309463045_10|F11-2026/30/202611309463045_9
+sub-urca-de-santa-sierra|M11-2026/30/202611309463045_12|F11-2026/30/202611309463045_11
+ken-urca-de-santa-sierra|M11-2026/30/202611309463045_12|F11-2026/30/202611309463045_11
+sub-pesquero-hundido|M11-2026/30/202611309463045_14|F11-2026/30/202611309463045_13
+sub-nuestra-senora-de-la-noche|M11-2026/30/202611309481536_2|F11-2026/30/202611309481536_1
+ken-nuestra-senora-de-la-noche|M11-2026/30/202611309481536_2|F11-2026/30/202611309481536_1
+sub-urca-de-cinco-torres|M11-2026/30/202611309481536_4|F11-2026/30/202611309481536_3
+ken-urca-de-cinco-torres|M11-2026/30/202611309481536_4|F11-2026/30/202611309481536_3
+sub-nuestra-senora-lujuriosa|M11-2026/30/202611309481536_6|F11-2026/30/202611309481536_5
+ken-nuestra-senora-lujuriosa|M11-2026/30/202611309481536_6|F11-2026/30/202611309481536_5
+sub-nuestra-senora-de-la-etica-laxa|M11-2026/30/202611309481536_8|F11-2026/30/202611309481536_7
+ken-nuestra-senora-de-la-etica-laxa|M11-2026/30/202611309481536_8|F11-2026/30/202611309481536_7
+sub-jet-privado-derribado|M11-2026/30/202611309481536_10|F11-2026/30/202611309481536_9
+sub-granja-de-corales|M11-2026/30/20261130949315_2|F11-2026/30/20261130949315_1
+sub-galeon-naufragado|M11-2026/30/20261130949315_4|F11-2026/30/20261130949315_3
+sub-esqueleto-del-estrecho-de-capri|M11-2026/30/20261130949315_6|F11-2026/30/20261130949315_5
+sub-esqueleto-de-cayo-lince-02|M11-2026/30/20261130949315_8|F11-2026/30/20261130949315_7
+sub-hotel-subacuatico|M12-2026/7/20261271221550_2|F12-2026/7/20261271221550_1
+sub-arrecife-del-tranvia|M12-2026/7/20261271221550_4|F12-2026/7/20261271221550_3
+sub-instalaciones-de-burg-4|M12-2026/7/20261271221550_6|F12-2026/7/20261271221550_5
+sub-instalaciones-de-burg-1|M12-2026/7/20261271221550_8|F12-2026/7/20261271221550_7
+sub-esqueleto-de-cayo-lince-01|M12-2026/7/20261271221550_10|F12-2026/7/20261271221550_9
+sub-huesos-acuaticos|M12-2026/7/20261271221550_12|F12-2026/7/20261271221550_11
+sub-circulo-de-selfis|M12-2026/7/20261271221550_14|F12-2026/7/20261271221550_13
+sub-instalaciones-de-burg-3|M12-2026/7/20261271221550_16|F12-2026/7/20261271221550_15
+sub-escultura-de-kraken|M12-2026/4/202612414481631_2|F12-2026/4/202612414481631_1
+sub-instalaciones-de-burg-2|M12-2026/4/202612414481631_4|F12-2026/4/202612414481631_3
+medj-rocas|M11-2026/22/2026112217252415_3|F11-2026/22/2026112217252415_2
+medl-rocas|M11-2026/22/2026112217252415_3|F11-2026/22/2026112217252415_2
+medj-costa|M11-2026/30/202611309334572_2|F11-2026/30/202611309334572_1
+medl-costa|M11-2026/30/202611309334572_2|F11-2026/30/202611309334572_1
+medj-arena-suave|M11-2026/30/202611309334572_4|F11-2026/30/202611309334572_3
+medl-arena-suave|M11-2026/30/202611309334572_4|F11-2026/30/202611309334572_3
+medj-pantano|M11-2026/25/202611259151090_2|F11-2026/25/202611259151090_1
+medl-pantano|M11-2026/25/202611259151090_2|F11-2026/25/202611259151090_1
+medj-piedras-erosionadas|M11-2026/25/202611259151090_4|F11-2026/25/202611259151090_3
+medl-piedras-erosionadas|M11-2026/25/202611259151090_4|F11-2026/25/202611259151090_3
+medj-noria|M11-2026/27/2026112714142225_2|F11-2026/27/2026112714142225_1
+medl-noria|M11-2026/27/2026112714142225_2|F11-2026/27/2026112714142225_1
+medj-risco-pronunciado|M12-2026/3/2026123938795_2|F12-2026/3/2026123938795_1
+medl-risco-pronunciado|M12-2026/3/2026123938795_2|F12-2026/3/2026123938795_1
+medj-cascada|M12-2026/3/2026123938795_4|F12-2026/3/2026123938795_3
+medl-cascada|M12-2026/3/2026123938795_4|F12-2026/3/2026123938795_3
+medj-ascension|M12-2026/4/2026124100028_2|F12-2026/4/2026124100028_1
+medl-ascension|M12-2026/4/2026124100028_2|F12-2026/4/2026124100028_1
+rev-diseno-letal|M11-2026/19/2026111917343896_2|F11-2026/19/2026111917343896_1
+rev-orca-una-bestia-diferente|F11-2026/19/2026111917343896_3
+rev-cenizas-de-gloria|F11-2026/19/2026111917343896_4
+rev-morder-el-anzuelo-n-54|F11-2026/19/2026111917343896_5
+rev-body-copy-n-79|F11-2026/19/2026111917343896_6
+rev-dr-placebo-1|M11-2026/20/20261120915157_2|F11-2026/20/20261120915157_1
+rev-trigger-happy-n-99|M11-2026/21/2026112117451769_2|F11-2026/21/2026112117451769_1
+rev-luces-camara-accion-afirmativa|M11-2026/26/2026112612502683_2|F11-2026/26/2026112612502683_1
+rev-hasta-el-fondo-en-la-profundidad-del-espacio|M11-2026/26/2026112612502683_4|F11-2026/26/2026112612502683_3
+rev-disparos-lejanos|M11-2026/26/2026112612502683_6|F11-2026/26/2026112612502683_5
+rev-los-pojohnson-1|M11-2026/26/2026112612502683_8|F11-2026/26/2026112612502683_7
+rev-cuarto-aluminio-n-329|F11-2026/26/2026112612502683_9
+rev-bombazo-n-2342|M11-2026/23/202611231013563_2|F11-2026/23/202611231013563_1
+rev-ley-y-litigios-en-leonida|M11-2026/23/202611231013563_4|F11-2026/23/202611231013563_3
+rev-una-pandilla-muy-especial-1|M11-2026/23/202611231013563_6|F11-2026/23/202611231013563_5
+rev-ayudame-a-ayudarte-a-ayudarme|M11-2026/24/2026112410181423_2|F11-2026/24/2026112410181423_1
+rev-los-ninos-de-wizard-wang|M11-2026/24/2026112410181423_4|F11-2026/24/2026112410181423_3
+rev-peche-n-69|M11-2026/30/202611301083347_2|F11-2026/30/202611301083347_1
+rev-11-59-n-137|M11-2026/30/202611301083347_4|F11-2026/30/202611301083347_3
+rev-la-pasion-a-c|M11-2026/30/202611301083347_6|F11-2026/30/202611301083347_5
+rev-dos-capullos-en-el-matorral|F11-2026/30/202611301083347_7
+rev-high-rollerz-n-37|M11-2026/30/202611301083347_9|F11-2026/30/202611301083347_8
+rev-el-vaquero-y-su-anhelo-por-morir-joven|M11-2026/27/202611271473641_2|F11-2026/27/202611271473641_1
+rev-ratface-1|M12-2026/7/202612710222931_2|F12-2026/7/202612710222931_1
+rev-traccion-dura-n-193|M12-2026/7/202612710222931_4|F12-2026/7/202612710222931_3
+rev-perspectiva-masculina-n-36|M12-2026/7/202612710222931_6|F12-2026/7/202612710222931_5
+rev-dotado-n-27|M12-2026/4/202612414292458_2|F12-2026/4/202612414292458_1
+rel-cayo-lento-ark-royal-quantum|M12-2026/3/202612310234496_4|F12-2026/3/202612310234496_3
+rel-cayo-lento-laurent-alcazar|M12-2026/3/202612310234496_2|F12-2026/3/202612310234496_1
+rel-watson-bay-ark-royal-quantum|M12-2026/1/202612110375016_2|F12-2026/1/202612110375016_1
+rel-cayo-lince-octane-elite|M11-2026/30/202611309141573_4|F11-2026/30/202611309141573_3
+rel-belpoint-ark-royal-ashore|M11-2026/30/202611309141573_2|F11-2026/30/202611309141573_1
+rel-capri-ark-royal-ashore-chrono|M12-2026/2/202612214491592_4|F12-2026/2/202612214491592_3
+rel-capri-laurent-argonaut|M12-2026/2/202612214491592_6|F12-2026/2/202612214491592_5
+rel-capri-ark-royal-ashore|M12-2026/2/202612214491592_8|F12-2026/2/202612214491592_7
+rel-capri-ambassador|M12-2026/2/202612214491592_10|F12-2026/2/202612214491592_9
+rel-washington-beach-ark-royal-ashore-chrono|M12-2026/2/202612214491592_2|F12-2026/2/202612214491592_1
+rel-port-gellhorn-octane-orca|M11-2026/26/202611261155755_4|F11-2026/26/202611261155755_3
+rel-cayo-catalan-laurent-argonaut|M11-2026/26/202611261155755_2|F11-2026/26/202611261155755_1
+rel-southside-ark-royal-ashore|M12-2026/7/20261271072583_6|F12-2026/7/20261271072583_5
+rel-southside-laurent-argonaut|M12-2026/7/20261271072583_8|F12-2026/7/20261271072583_7
+rel-balsero-submerge|M12-2026/7/20261271072583_2|F12-2026/7/20261271072583_1
+rel-balsero-ark-royal-ashore|M12-2026/7/20261271072583_4|F12-2026/7/20261271072583_3
+rel-little-cuba-haute-grandeur|M12-2026/4/202612414425760_4|F12-2026/4/202612414425760_3
+rel-little-cuba-ambassador|M12-2026/4/202612414425760_6|F12-2026/4/202612414425760_5
+rel-waning-sands-ark-royal-ashore|M12-2026/4/202612414425760_2|F12-2026/4/202612414425760_1
+rel-rockridge-laurent-argonaut|M12-2026/10/2026121013354090_2|F12-2026/10/2026121013354090_1
+rel-balsero-octane-midas|M12-2026/10/2026121013354090_4|F12-2026/10/2026121013354090_3
+rel-puerto-de-vice-city-ambassador-turquesa|M12-2026/23/202612231141618_2|F12-2026/23/202612231172199_5
+rel-ocean-beach-haute-grandeur-verde|M12-2026/23/202612231172199_4|F12-2026/23/202612231172199_3
+rel-tallaloko-ambassador-sprunk|M12-2026/23/202612231172199_2|F12-2026/23/202612231172199_1
+rel-islas-de-rialto-ambassador-dorado|M12-2026/22/2026122216372343_2|F12-2026/22/2026122216372343_1
+rel-islas-de-rialto-ark-royal-ashore-chrono-rosa|M12-2026/22/2026122216372343_4|F12-2026/22/2026122216372343_3
+rel-leaf-links-ark-royal-quantum-azul|M12-2026/22/2026122216372343_6|F12-2026/22/2026122216372343_5
+rel-islas-de-rialto-octane-kaleidoscope|M12-2026/9/202612910314928_2|F12-2026/9/202612910314928_1
+rel-ocean-beach-submerge-ratface|M12-2026/11/2026121110172834_2|F12-2026/11/2026121110172834_1
+arm-nipper-38-punto-bajo|M12-2026/14/2026121423282297_4|M12-2026/14/2026121423282297_5|F12-2026/14/2026121423282297_3
+arm-nipper-38-zodiac|F12-2026/14/2026121423282297_6
+arm-kalinga-50-de-gil|F12-2026/14/2026121423282297_7
+arm-es9-medio-kilometro|F12-2026/14/2026121423282297_8
+arm-k17-mcd-de-colocados|M12-2026/14/2026121423282297_10|F12-2026/14/2026121423282297_9
+arm-k17-de-los-san4san|F12-2026/14/2026121423282297_11
+arm-1922-de-russo|F12-2026/14/2026121423282297_12
+arm-1922-de-martha|F12-2026/14/2026121423282297_13
+arm-1922-lavacerebros|F12-2026/14/2026121423282297_14
+arm-1922-de-monty|F12-2026/14/2026121423282297_15
+arm-h-l-38-de-donnie|F12-2026/14/2026121423282297_16
+arm-h-l-38-de-lyle|F12-2026/14/2026121423282297_17
+arm-h-l-38-ride-free|F12-2026/14/2026121423282297_18
+arm-akulus-de-los-kingfishers|F12-2026/14/2026121423282297_19
+arm-vf5c-peleon|F12-2026/14/2026121423282297_20
+arm-vatra-chronic|F12-2026/14/2026121423282297_21
+arm-vatra-de-kolt-associates|F12-2026/14/2026121423282297_22
+arm-type-9-de-la-marabunta-grande|F12-2026/14/2026121423282297_23
+arm-w-10-de-roxy|F12-2026/14/2026121423282297_24
+arm-w-10-de-bae-luxe|F12-2026/14/2026121423282297_25
+arm-w-10-de-tyrone|F12-2026/14/2026121423282297_26
+arm-w-10-cromo|F12-2026/14/2026121423282297_27
+arm-kvga-12-de-los-final-chapter|F12-2026/14/2026121423282297_28
+arm-comshot-12-hellspawn|F12-2026/14/2026121423282297_29
+arm-shortstraw-de-los-final-chapter|F12-2026/14/2026121423282297_30
+arm-moreland-850-de-la-bolera|F12-2026/14/2026121423282297_31
+arm-super400-hostil|F12-2026/14/2026121423282297_32
+arm-verro-puno|F12-2026/14/2026121423282297_33
+arm-kz-59-de-la-marabunta-grande|F12-2026/14/2026121423282297_34
+arm-kz-59-de-pete|M12-2026/7/202612717543161_1|F12-2026/14/2026121423282297_35
+arm-kz-59-de-la-polilla-negra|F12-2026/14/2026121423282297_36
+arm-heathen-de-pez-gordo|F12-2026/14/2026121423282297_37
+arm-556-de-la-guerra-fria|F12-2026/14/2026121423282297_38
+arm-556-chatarra|F12-2026/14/2026121423282297_39
+arm-556-de-kolt-associates|F12-2026/14/2026121423282297_40
+arm-556-grx|F12-2026/14/2026121423282297_41
+arm-vf-g1-de-la-polilla-negra|F12-2026/14/2026121423282297_42
+arm-laird-350-del-sr-matorral|F12-2026/14/2026121423282297_43
+arm-laird-350-de-cazador|M12-2026/14/2026121423282297_45|F12-2026/14/2026121423282297_44
+arm-laird-350-de-los-kingfishers|F12-2026/14/2026121423282297_46
+arm-sm-69-de-killtelligence|F12-2026/14/2026121423282297_47
+arm-ff-50-del-furtivo-de-la-isla|F12-2026/14/2026121423282297_48
+arm-w-22-de-los-kingfishers|F12-2026/14/2026121423282297_49
+arm-bate-cracosaurio|F12-2026/14/2026121423282297_50
+arm-es9-de-duval|F12-2026/14/2026121423282297_51
+arm-k17-de-caminos|F12-2026/14/2026121423282297_52
+stv-dolce-vita-rsx|F12-2026/9/202612917543291_6
+uni-emerus-purple-drank|F12-2026/9/202612917543291_1
+uni-emerus-rubi-real|F12-2026/9/202612917543291_2
+uni-sultan-de-moses|F12-2026/9/202612917543291_3
+stv-vice-vinyl-coquette|F12-2026/9/202612917543291_7
+uni-elegy-de-yago|F12-2026/9/202612917543291_4
+stv-seaspray-emerus|F12-2026/9/202612917543291_8
+uni-sanchez-bandolero|F12-2026/9/202612917543291_9
+uni-dominator-buggy-de-wyman|F12-2026/9/202612917543291_5
+uni-phoenix-masacre|F12-2026/9/202612917543291_10
+uni-gauntlet-soga-del-diablo|F12-2026/9/202612917543291_11
+uni-dominator-piromania|F12-2026/9/202612917543291_12
+stv-raul-s-coquette-classic|F12-2026/9/202612917543291_14
+uni-sandking-cultivo|F12-2026/9/202612917543291_15
+uni-kamacho-traficante-de-armas|F12-2026/9/202612917543291_16
+uni-caracara-contrabandista|F12-2026/9/202612917543291_17
+uni-hustler-de-traccion-dura|F12-2026/9/202612917543291_18
+uni-avarus-monarca|F12-2026/9/202612917543291_19
+uni-zombie-bobber-fuego|F12-2026/9/202612917543291_20
+uni-dubsta-de-freddie|F12-2026/9/202612917543291_21
+uni-windsor-abuelita-sexy|F12-2026/9/202612917543291_22
+uni-caracara-justicia-y-verdad|F12-2026/9/202612917543291_23
+stv-cellerica-caddy|F12-2026/9/202612917543291_24
+uni-chavos-diy|F12-2026/9/202612917543291_25
+stv-audacity-sanchez|F12-2026/9/202612917543291_26
+uni-sandking-de-audacity|F12-2026/9/202612917543291_27
+uni-youga-circles-of-hell|F12-2026/9/202612917543291_28
+stv-splattered-vitello|F12-2026/9/202612917543291_29
+uni-zombie-bobber-malibu|F12-2026/9/202612917543291_30
+uni-windsor-bourbon|F12-2026/10/2026121017303521_4
+uni-toros-efecto-carbon|F12-2026/10/2026121023102329_4
+uni-manana-teniente|F12-2026/10/2026121012594224_5
+uni-buccaneer-herbaceo|F12-2026/10/202612101228098_1
+uni-kamacho-de-la-polilla-negra|F12-2026/10/2026121016372345_6
+stv-kyle-s-mallard|F12-2026/9/202612917543291_13`.split('\n').forEach(l=>{const [i,...a]=l.split('|');IMV[i]=a.map(x=>{const [u,n]=x.slice(1).split('~');return {t:(x[0]==='M'?'Mapa':'Foto del sitio')+(n?': '+n:''),u:'https://media.vandal.net/i/640x360/'+u+'.jpg'}})});
+const TMG=[],TM={};`@Flamencos
+Los 125|cocaine-flamingos-kaart-alle-9f68dc52
+Mariana: 1 a 37|cocaine-flamingos-kaart-mariana-af16afa1|z
+Capri y Belpoint: 22 a 37|cocaine-flamingos-kaart-mariana-detail1-bbdf005a|z
+Watson Bay y Grassrivers: 13 a 21|cocaine-flamingos-kaart-mariana-detail2-d3302f1e|z
+Vice-Dale: 38 a 76|cocaine-flamingos-kaart-vice-dale-4dcbe270|z
+Rockridge, Crosstown y La Perle: 62 a 71|cocaine-flamingos-kaart-vice-dale-detail1-793a5bf9|z
+Hamlet, Southside y Peacock: 40 a 47 y 51|cocaine-flamingos-kaart-vice-dale-detail2-795fe608|z
+Kelly: 77 a 95|cocaine-flamingos-kaart-kelly-f20ba608|z
+Leonard: 96 a 108|cocaine-flamingos-kaart-leonard-599b8556|z
+Lummox: 109 a 125|cocaine-flamingos-kaart-lummox-f2e28962|z
+Featherstone, Bonanza y Moreau|cocaine-flamingos-kaart-lummox-detail1-8d585dfb|z
+@Saltos acrobáticos
+Los 130|stunt-jumps-kaart-alle-04c6b962
+Mariana: 1 a 17|stunt-jumps-kaart-mariana-c6ab8239|z
+Vice-Dale: 18 a 72|stunt-jumps-kaart-vice-dale-83bd94ef|z
+Vice City y Vice Beach: 37 a 70|stunt-jumps-kaart-vice-dale-detail-a554a180|z
+Leonard: 73 a 85|stunt-jumps-kaart-leonard-c7af0f7d|z
+Kelly: 86 a 114|stunt-jumps-kaart-kelly-ad44efc3|z
+Lummox: 115 a 130|stunt-jumps-kaart-lummox-18d589fc|z
+@WAiNK
+Todos menos los Anticisterna|waink-locations-kaart-alle-7a9d78c8
+Puntos de interés: 31|waink-locations-kaart-landmarks-2c2524ce
+Curiosidades: 35|waink-locations-kaart-curiosities-9af9680a
+Esculturas: 23|waink-locations-kaart-sculptures-973bcbe4
+Vallas de Peewees: 4|waink-locations-kaart-peewees-1f2fb0f1
+Anticisterna: 15, en Vice Beach y Washington Beach|no-flusher-kaart-99eb9856|z
+Murales de 1010: 5, en Vice City|waink-locations-kaart-murals-aba74981|z
+@Cromos
+Vice City Flamingos|collectible-cards-kaart-vice-city-flamingos-0f4543d1
+Vice City Narcos|collectible-cards-kaart-vice-city-narcos-3b8302a4
+Vice City Manatees|collectible-cards-kaart-vice-city-manatees-eb9b71ad
+Vice City Club de Fútbol|collectible-cards-kaart-vice-city-club-de-futbol-36bc08d2
+Liberty City Swingers|collectible-cards-kaart-liberty-city-swingers-3722eac8
+Liberty City Penetrators|collectible-cards-kaart-liberty-city-penetrators-f5acb096
+Liberty City Wrath|collectible-cards-kaart-liberty-city-wrath-79ab2b5c
+Los Santos Corkers|collectible-cards-kaart-los-santos-corkers-88a3d249
+Los Santos Panic|collectible-cards-kaart-los-santos-panic-a2832b7b
+Los Santos Pounders|collectible-cards-kaart-los-santos-pounders-489ce71f
+Lucha libre clandestina|collectible-cards-kaart-backyard-wrestling-55ee875f
+America's Next Top Hooker|collectible-cards-kaart-americas-next-top-hooker-144f11a4
+Bailarines del Delights|collectible-cards-kaart-delights-dancers-e5faaf6b
+Bailarinas del Jack of Hearts|collectible-cards-kaart-jack-of-hearts-dancers-6da9e1d3
+Bailarinas del NINE1NINE|collectible-cards-kaart-nine1nine-dancers-263dbc92
+Leyendas de Ratface|collectible-cards-kaart-the-legends-of-ratface-adc3af1e
+Right Wing|collectible-cards-kaart-right-wing-americas-hero-bf22eb01
+Universo ED Comics|collectible-cards-kaart-ed-comics-universe-b0134ccc
+@Submarinos y tesoros
+Descubrimientos submarinos: 33|shipwrecks-kaart-underwater-99df8025
+Mar al sur de Cayo Lento: 6 a 22|shipwrecks-kaart-underwater-detail-45a21773|z
+Zonas de Kenton: 7|shipwrecks-kaart-kenton-05c8eee5|z
+@Revistas y libros
+Revistas, libros y cómics: 23 con sitio|magazines-kaart-magazines-7a36dd59
+Intercambios de libros: 7|magazines-kaart-book-swaps-01596cb1
+@Meditaciones
+Los 9 sitios|meditation-spots-kaart-cb41308e
+@Canastas de baloncesto
+Las 100|basketball-hoops-kaart-alle-535f5e10
+Mariana: 1 a 18|basketball-hoops-kaart-mariana-dba00c4c|z
+Vice-Dale: 19 a 67|basketball-hoops-kaart-vice-dale-cede9796|z
+Leonard: 68 a 81|basketball-hoops-kaart-leonard-bd8ef735|z
+Kelly: 82 a 95|basketball-hoops-kaart-kelly-e678a64f|z
+Lummox: 96 a 100|basketball-hoops-kaart-lummox-2fae03d4|z`.split('\n').forEach(l=>{if(l[0]==='@'){TMG.push([l.slice(1),[]]);return}const [n,f,z]=l.split('|'),o={t:n,u:'https://gtaplaybook.com/wp-content/uploads/2026/12/gtap-frame-beeld-'+f+'.webp',z:!!z};TMG[TMG.length-1][1].push(o);TM[f.replace(/-[0-9a-f]{8}$/,'').replace(/-kaart/,'').replace('collectible-cards-','cr-').replace('waink-locations-','wk-')]=o});
+const CRM=['vice-city-flamingos','vice-city-narcos','vice-city-manatees','vice-city-club-de-futbol','liberty-city-swingers','liberty-city-penetrators','liberty-city-wrath','los-santos-corkers','los-santos-panic','los-santos-pounders','backyard-wrestling','americas-next-top-hooker','delights-dancers','jack-of-hearts-dancers','nine1nine-dancers','the-legends-of-ratface','right-wing-americas-hero','ed-comics-universe'];
+const CO={Mariana:'mariana',Kelly:'kelly','Vice-Dale':'vice-dale',Leonard:'leonard',Lummox:'lummox'};
+const temas=(i,t)=>{let k=[];const n=parseInt(i.n),e=(a,b)=>n>=a&&n<=b;
+if(t.startsWith('Cromo, ')){const x=CRO.findIndex(c=>c.n===t.slice(7));k=['cr-'+CRM[x]]}
+else if(t==='Flamencos'){const c=e(1,37)?'mariana':e(38,76)?'vice-dale':e(77,95)?'kelly':e(96,108)?'leonard':'lummox',f='cocaine-flamingos-';k=[e(22,37)&&'mariana-detail1',e(13,21)&&'mariana-detail2',e(62,71)&&'vice-dale-detail1',(e(40,47)||n===51)&&'vice-dale-detail2',c,'alle'].filter(Boolean).map(x=>f+x)}
+else if(t==='Canastas'){const c={m:'mariana',v:'vice-dale',r:'leonard',k:'kelly',x:'lummox'}[i.id.slice(6,7)];k=['basketball-hoops-'+c,'basketball-hoops-alle']}
+else if(t.startsWith('Saltos en ')){const c=CO[t.slice(10)];k=[c==='vice-dale'&&'stunt-jumps-vice-dale-detail','stunt-jumps-'+c,'stunt-jumps-alle'].filter(Boolean)}
+else if(t==='WAiNK')k=[{wp:'wk-landmarks',wc:'wk-curiosities',we:'wk-sculptures',wa:'no-flusher',wv:'wk-peewees'}[i.id.slice(0,2)],i.id.startsWith('wa')?'':'wk-alle'].filter(Boolean);
+else if(t==='Mural de 1010')k=['wk-murals'];else if(t==='Submarino')k=['shipwrecks-underwater-detail','shipwrecks-underwater'];else if(t==='Tesoro')k=['shipwrecks-kenton'];
+else if(t==='Revista')k=['magazines-magazines'];else if(t.startsWith('Intercambio'))k=['magazines-book-swaps'];else if(t.startsWith('Meditación'))k=['meditation-spots'];
+return k.map(x=>TM[x]).filter(Boolean)};
+const imgs=i=>{const x=IDX[i.id];if(!x)return [];const t=x[1],a=[...(IMV[i.id]||[])];
+if(/^(Arma única|Vehículo único)/.test(t)){const o=OPS.find(o=>(i.d||'').startsWith(o.n));if(o)a.unshift(...(IMV[o.id]||[]).filter(m=>m.t.startsWith('Mapa')))}
+return a.concat(temas(i,t).map(m=>({t:'Mapa del tema: '+m.t,u:m.u})))};
+const dg=$('vis'),abre=(n,a)=>{$('visn').textContent=n;$('visc').innerHTML=a.map(m=>`<figure><figcaption>${esc(m.t)}</figcaption><div class="zm"><img src="mapas/${m.u.split('/').pop()}" data-r="${m.u}" alt="${esc(n+'. '+m.t)}"></div><p class="src"><a href="${m.u}" target="_blank" rel="noopener">Abrir la imagen</a></p></figure>`).join('');$('visc').scrollTop=0;if(!dg.open){dg.showModal();history.pushState({vis:1},'')}};
+$('visc').addEventListener('error',e=>{const m=e.target;if(m.dataset.r){const r=m.dataset.r;delete m.dataset.r;m.src=r}else{const d=m.parentNode;d.classList.remove('gr');d.innerHTML='<p class="nim">Esta imagen no se puede mostrar aquí. '+(navigator.onLine?'Prueba con «Abrir la imagen».':'Ábrela una vez con internet y se quedará guardada.')+'</p>'}},true);
+$('visc').addEventListener('click',e=>{const m=e.target;if(m.tagName!=='IMG')return;const z=m.parentNode,r=m.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;if(z.classList.toggle('gr')){z.scrollLeft=fx*m.offsetWidth-z.clientWidth/2;z.scrollTop=fy*m.offsetHeight-z.clientHeight/2}});
+dg.addEventListener('close',()=>{$('visc').innerHTML='';if(history.state&&history.state.vis)history.back()});addEventListener('popstate',()=>{if(dg.open)dg.close()});
+$('visx').addEventListener('click',()=>dg.close());
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-img],[data-tm],#gmap');if(!b)return;if(b.dataset.img){const i=IDX[b.dataset.img][0];abre(i.n,imgs(i))}else if(b.dataset.tm){const [g,k]=b.dataset.tm.split('-');abre(TMG[g][0],k===undefined?TMG[g][1]:[TMG[g][1][k]])}
+else{const a=TMG.flatMap(g=>g[1]);let n=0,m=0;b.disabled=true;for(const x of a){try{await fetch(x.u,{mode:'no-cors'});n++}catch(_){m++}b.textContent='Guardando: '+(n+m)+' de '+a.length}b.textContent=m?`Guardados ${n} de ${a.length}. Reintentar`:'Mapas guardados';b.disabled=false}});
+VI.mapas=['Mapas',()=>`<h2>Mapas</h2><p>Cada mapa tiene marcados todos los puntos de un tema. Toca la imagen para ampliarla y arrastra para moverte.</p><p>Al abrir un mapa se queda guardado en este dispositivo.</p><p><button id="gmap">Guardar todos los mapas para verlos sin conexión</button></p>${TMG.map(([n,a],g)=>`<section><h3>${n}</h3><ul class="l">${a.map((m,k)=>`<li><div class="x"><b>${esc(m.t)}</b><small>${m.z?'Zona ampliada':'Leonida entera'}</small></div><span class="lk"><button class="im" data-tm="${g}-${k}">Imagen</button></span></li>`).join('')}</ul></section>`).join('')}<p class="src">De armas, coches, bancos y tiendas no hay un mapa fijo con todos los puntos. Para esos, usa el ${link('https://www.gtabase.com/es/gta-6/mapa/','mapa interactivo de GTABase')}. Imágenes: GTA Playbook y Vandal, sobre el mapa de Rockstar Games.</p>`];
 const go=first=>{const h=location.hash.slice(1),fi=h.startsWith('ficha-')&&IDX[h.slice(6)],vu=pos&&pos.h===h?pos:null;
 if(fi&&!ant.startsWith('ficha-'))pos={h:ant,y:scrollY,q:$('q').value,o:[...$v.querySelectorAll('details')].map(d=>d.open)};else if(!fi)pos=null;ant=h;ficha=fi||null;const m=h.match(/^capitulo-([1-5])$/),zz=ZS.find(z=>'zona-'+z.id===h),n=fi?'ficha':m?'ruta':zz?'zonas':VI[h]&&h!=='ficha'?h:'inicio',was=here()+(zona?.id||'');zona=zz||null;
 if(m)cap=m[1]-1;else if(n==='ruta')cap=curCap();cur=n;open=-1;$('q').value='';$('res').hidden=true;$('res').innerHTML='';$v.hidden=false;draw();
@@ -4692,7 +5230,7 @@ $v.addEventListener('change',async e=>{if(e.target.id==='up'&&e.target.files[0])
 const st=document.getElementById('st'),red=()=>st.textContent='Progreso guardado en este dispositivo'+(navigator.onLine?'':' (sin conexión)');
 red();addEventListener('online',red);addEventListener('offline',red);
 navigator.storage?.persist?.().catch(()=>{});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.27.0, lista para usar sin conexión.'}).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.29.0, lista para usar sin conexión.'}).catch(()=>{});
 }
 </script>
 </body></html>

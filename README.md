@@ -2,9 +2,31 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.27.0** (23/12/2026)
+**Versión actual: 1.29.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.29.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Enlace «Imagen» debajo de «Ficha» y del enlace a la web, en todo lo que tiene mapa o foto. También hay un botón en la ficha.
+- Sección «Mapas», en Explorar: 55 mapas por tema, 30 de ellos con Leonida entera.
+- Las imágenes se amplían al tocarlas.
+- Botón para guardar todos los mapas por tema y verlos sin conexión. Las demás imágenes se guardan al abrirlas.
+- Carpeta opcional `mapas/`: si una imagen está ahí con su nombre original, la app usa esa en vez de la de la web.
+
+**Pendiente**
+- Bancos, tiendas, coches especiales, acrobacias aéreas y parte de las armas no tienen imagen.
+
+### 1.28.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Zona de los cuatro locales que no la tenían: Gibson Brothers Bank (Capri), Druthers State Bank (Belville), Payline Loans 247 (Hamlet) y Cash Flow (Port Gellhorn).
+
+**Corregido**
+- Tiendas: quitada la licorería sin nombre ni sitio, y explicado por qué la lista no coincide con el contador del juego.
 
 ### 1.27.0 · 23/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
@@ -411,13 +433,12 @@ Archivos: todos
 - Golpe del cártel: Vandal dice que si quedan unos 50 segundos al abrir la cámara es que algo ha fallado; otras guías dan 50 o 55 segundos como lo normal. La app sigue a estas últimas.
 - Golpe imperfecto: 100.000 $ según GameSpot y VGC, y hasta 130.000 $ según Vandal.
 - Laboratorios de Tyrone: 15 según Vandal y 20 en el mapa de gta6map.io.
-- Tiendas: el juego cuenta 91 y la lista tiene 107. No se sabe cuáles sobran.
+- Tiendas: el contador del juego llega a 91 y la lista tiene 106. Otras guías dan entre 105 y 109. Ninguna dice cuáles no cuentan.
 - Trucos: 44 de los 61 códigos salen de una sola web (tracker.gg). Los otros 17 los dan varias.
 - Trucos: algunos requisitos cambian según la guía, como el de 250.000 $ o el de concentración ilimitada.
 - Cajeros de Yasmani: 1.000 a 1.500 $ cada uno según Vandal; 30.000 a 40.000 $ en total según otra guía.
 - Garaje McClane: una guía dice que solo sale si rechazas el trato de Méndez.
 - Garaje Scuttlebutt Drive: una guía lo nombra sin dar datos. No está en la lista.
-- Zona exacta sin publicar: Gibson Brothers Bank, Druthers State Bank, Payline Loans 247 y Cash Flow.
 
 ## Cómo actualizar la app
 
