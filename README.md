@@ -2,9 +2,20 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.30.0** (23/12/2026)
+**Versión actual: 1.31.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.31.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Las imágenes se guardan dentro de la app, en el dispositivo, y se ven sin conexión.
+- Mapas: «Elegir imágenes o ZIP» carga muchas a la vez y las coloca por su nombre de archivo.
+- «Poner imagen» y «Quitar» en cada imagen. Vale cualquier foto o captura.
+
+**Quitado**
+- El botón «Guardar todos los mapas», que dependía de que la otra web dejara mostrarlos.
 
 ### 1.30.0 · 23/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
