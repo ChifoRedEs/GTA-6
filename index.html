@@ -89,7 +89,7 @@ input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px
 </style>
 <nav aria-label="Secciones"><div class="nv" id="nav"></div><div class="wrap" style="padding-block:6px 8px"><input type="search" id="q" placeholder="Buscar misión, zona, arma, código…" aria-label="Buscar en la guía" autocomplete="off"></div><div id="mn" hidden></div></nav>
 <main class="wrap" id="m"><div id="res" hidden></div><div id="v"></div></main>
-<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026); el detalle completo está en sus páginas. <span id="ver">Versión 1.4.1.</span></div></footer>
+<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026); el detalle completo está en sus páginas. <span id="ver">Versión 1.8.0.</span></div></footer>
 
 <script>
 {
@@ -243,6 +243,7 @@ Completa el ahorro familiar|Al 100 % da un 20 % de descuento en garajes. Con 500
 Consigue la pistola ganzúa|Abre cerraduras sin que salte la alarma. La da Yasmani por los atracos a joyerías|trabajos-de-joyerias-de-yasmani
 Avanza las misiones de Yago y Papa AudaCity|Las de Yago se pierden, según su página, y con ellas 9 carreras. Las de AudaCity, por si acaso|misiones-de-yago
 Completa las 4 misiones de Dodos Rising|Su página avisa de que se pierden al acabar el capítulo 3|misiones-de-dodos-rising
+Practica la cámara con Nicole|En el escondite de Raúl, tras «Palabra de seguridad». Hasta que salga limpia varias veces seguidas|palabra-de-seguridad
 Haz un guardado manual y no lo sobrescribas|Te permite repetir el golpe si no sale perfecto|el-golpe-del-cartel`),
 mid:mk('q3',`
 Salva las tres cajas de armas|En «Propiedad de la empresa». Guarda antes y repite si pierdes alguna: sin las tres no puedes hacer el golpe perfecto|propiedad-de-la-empresa
@@ -409,7 +410,7 @@ const DAT={
 'm3-cooties':['Arma|Bate de Bae-Luxe'],
 'm3-costes-explosivos':['Clave|Necesitas las tres cajas de «Propiedad de la empresa» para poner todas las cargas','Consejo|No robes el helicóptero: lleva localizador','Objeto|Paracaídas en la esquina de la última azotea'],
 'm3-la-vivienda-en-leonida-sur':['Consejo|A cámara lenta, dispara a Viper en la mano de la pistola. En otro sitio, repites'],
-'m3-el-golpe-del-cartel':['!Dinero|Golpe perfecto: saca todos los bloques centrales, más de 9 millones, y no muere nadie','Decisión|Si no sacas todo, muere Nicole y en el capítulo 4 se abre «¡Mal conductor!», que puede darte un Impaler único','Consejo|Tienes 11 minutos. En la cámara no toques los pernos ni el cable','Consejo|Dispara a la mano de quien saque un arma'],
+'m3-el-golpe-del-cartel':['!Dinero|Golpe perfecto: saca los 10 bloques centrales, de un millón cada uno. No muere nadie y cobras 150.000 $','Decisión|Si no sacas todo, muere Nicole, cobras entre 100.000 y 130.000 $ y en el capítulo 4 se abre «¡Mal conductor!», que puede darte un Impaler único','Consejo|Tienes 11 minutos. En la cámara no toques los pernos ni el cable','Consejo|Dispara a la mano de quien saque un arma'],
 'm3-clonando-llaves-haciendome-de-oro':['Vehículo|Granforma Zorusso, primero de la lista de Randy'],
 'm3-palabra-de-seguridad':['!Arma|Kalinga .50 de Gil, en la caja fuerte de prácticas','Consejo|La práctica se repite en el escondite de Raúl'],
 'm3-el-eslabon-perdido':['!Arma|1922 de Monty: cógela al dejarlo inconsciente'],
@@ -1246,6 +1247,23 @@ Super Mario Bros.|Gorras para Jason y Lucía|gorras-de-super-mario-bros
 Máscaras de luchador|Participando en un combate de lucha libre|lucha-libre-y-mascara
 Hulk Rojo|En la última misión de Kyle. Vandal lo cita, pero no explica cómo sale|misiones-de-kyle`);
 const PAS={
+'m1-con-los-pies-en-la-tierra':['Limpia la lancha con Cal y ve al hidroavión','Vuela a la bahía del Lince, al noroeste de Mariana. Busca el brillo del barco con concentración','Para amerizar, baja pronto y con poca inclinación, corta gas antes de lo que parece y frena al tocar el agua','Si llegas mal colocado, da otra vuelta','Recoge la carga y sal disparando','Haz las tres entregas, en los marcadores rosas: en las dos primeras amerizas y en la tercera basta con pasar por encima','Vuelve a casa y guarda la droga en la lavadora del cobertizo'],
+'m1-terreno-pantanoso':['Lleva la camioneta sin golpes y sigue a Brian de cerca en el campamento','Dispara a la rodilla al tirador del helicóptero y súbete tú','Desde el aire, limpia a los hombres de tierra. Dispara a la camioneta roja cuando lo diga Brian','En el agua, ponte pegado al hidrodeslizador antes de saltar: desde lejos no funciona','Pulsa rápido el botón para ganar la pelea a bordo'],
+'m1-hora-del-alta':['Sube a la segunda planta y sigue la línea rosa hasta la habitación 203','Al empezar los disparos, cúbrete y abate primero a los dos de la derecha','Con la silla de ruedas, usa concentración y ve siempre a por el más cercano. La escopeta te empuja hacia atrás: vuelve a apuntar tras cada disparo','Pasado el policía caído, dispara a los tres de la puerta y gira enseguida al pasillo oscuro de la izquierda','Si Jason cae, arrástrate hasta el arma más próxima','En la ambulancia, dispara a las ruedas del coche más cercano a las puertas y luego al siguiente'],
+'m2-hora-de-salida':['Compra curación para Jason y guarda a mano en otra ranura: al tocar la puerta del baño no hay vuelta atrás','Coge la escopeta de la cama','Despeja un poco el aparcamiento y corre a cubrirte en una puerta abierta','Avanza hasta la cafetería, a la derecha. Usa granadas contra los grupos','Con Lucía, no dejes de disparar hasta que Jason llegue al coche. Después, abate al motorista y coge su moto','Sigue el rastro de Jason sin chocar, ponte a la altura del coche y pulsa el botón que salga','Desde el coche, dispara a las ruedas de la policía','Si Lucía muere y Jason deja de salir como objetivo, reinicia la misión entera'],
+'m3-fardo-a-fardo':['Aparca fuera de la zona roja, o la grúa se llevará el coche','En los Apartamentos Venture, pregunta por Raymond al hombre del ascensor','Cuando entre la policía, acaba con la primera oleada y coge la bolsa roja','Cruza el pasillo puerta por puerta y dispara desde los marcos. Guarda la curación para la huida','La tercera planta no tiene luz: usa un arma larga con linterna','Busca a Raymond y sal por la ventana con él','Pon la camioneta bajo la ventana y huye al Jack of Hearts. Habrá helicóptero y controles'],
+'m4-aventuras-de-canguro':['Habla con el vigilante de la garita antes de entrar en Starfish Island','Lleva a Andrés y pide Cazafortunas en la barra','En el tiroteo, coge armas de los caídos y ve por la puerta de la derecha de las escaleras. No des a los clientes','En el techo del coche, usa la ametralladora y vigila la salud de Jason','Sigue a Paulo hasta la azotea y mete a Andrés en el helicóptero','Apunta al rotor de cola de los helicópteros. Los cohetes, solo cuando el cuadrado se ponga rojo'],
+'m4-monitoreo':['Ve a la sexta planta del parking y entra en la furgoneta de Karim','Sigue a Nate y Francisco con el dron y mantén la barra de distancia en verde','Lleva el dron al callejón y sigue el deportivo rojo. En la primera parada no hay que hacer nada','En el apartamento, coloca los seis dispositivos con movimientos cortos. Si el aviso se pone amarillo, quítate de su vista antes de seguir','Para el del dormitorio, espera a que el hombre cruce el baño y pasa por detrás','Si os descubren al final, vuela directo a la furgoneta, al sur del edificio'],
+'m4-cabezas-de-cartel':['Mesas VIP: Donatello Lambrini, los de la sudadera de Righteous Slaughter y KD','Cuando haya que echar a alguien, echa a los de la sudadera','Con Lucía, pulsa rápido para soltarte','Con Jason, contra el del puño americano, esquiva y responde justo después de cada golpe suyo','Más avanzada la pelea, coge el cuchillo de la barra','Al acabar la escena, golpea a DWNPLY enseguida para quitarle la pistola'],
+'m4-robo-en-el-aivc':['Haz antes todos los preparativos y «Cabezas de cartel». Guarda a mano','Lucía: sigue a Janice y noquéala en el baño','Jason: tienes unos cinco minutos en los tejados. Quítale el fusil con silenciador al primer francotirador y limpia el camino hasta la caja de cables','Ningún guardia puede ver a un compañero caído','Cámara: examina la botella varias veces, noquea al encargado cuando avise Kordell y abre rápido las puertas','Noquea a Omar y escóndelo en el contenedor marcado sin que te vean','En el tiroteo, avanza por la derecha, entre los contenedores','Pon el camión a la derecha del avión, junto al tren de aterrizaje, para que salte Lucía','En la segunda persecución, usa concentración contra el que tira objetos','En la pelea de la furgoneta, coge la LMG 6 de Francisco','Cuando vuelva Omar, hiérelo o noquéalo: da el bonus Profesional'],
+'m4-ocaso':['En el barco, ve al dormitorio y abre la puerta del baño','Avanza por el muelle de cobertura en cobertura. No sigas si aún disparan muchos','Derriba el helicóptero en cuanto aparezca','En el barco, ve a por las lanchas y los otros helicópteros','Ahorra balas: cuando se acaben, pasas a Lucía'],
+'m5-operacion-bestia-gloriosa':['Lucía: pon la primera carga donde brillan las luces verdes, la segunda sin que te vea la Guardia Costera y la tercera arriba de la escalera','Jason: limpia la cubierta y sigue a Rocco y al perro. Repite: abatir, poner carga y seguir','Lucía: neutraliza al trabajador antes de levantar el puente, rompe los controles y baja','Pon explosivos bajo el bote, sigue a Vinny por el túnel y quita los pernos de la reja','Guardia Costera: cuidado con el soldado escondido ante la puerta de la oficina. Mira cada esquina','En la huida, primero los helicópteros y el del lanzamisiles','Engancha el cabrestante, vuela las cargas y usa el lanzagranadas','Baja a la calle en ascensor para cerrar la misión'],
+'m5-custodia-preventiva':['Guarda a mano en una ranura aparte antes de ver a Abe: aquí se decide el final','Lleva munición, chaleco y curación al máximo','Jason: suéltate de las esposas, corre y conduce a la comisaría','Comisaría: bloquea la puerta a la izquierda de Fitzroy, sube y busca un arma','Coge armas largas y chaleco en la armería y dispara desde los huecos de la fachada. No salgas','Baja por el boquete, rodea los vehículos por la izquierda y cubre a Fitzroy hasta el almacén','Cuando cambies de personaje, busca cobertura antes de disparar','Méndez: cúbrete en cada ráfaga, dispárale entre una y otra y acaba con sus refuerzos','Al terminar sale la decisión sobre Méndez. Dispara en cuanto puedas: si te quedas esperando, vas a un final malo'],
+'m3-propiedad-de-la-empresa':['Guarda a mano en una ranura aparte antes de empezar','Reúnete con Brian en el Skeeters, al sur de Hamlet, y llévalo a la pista de aterrizaje','Carga las cajas con Pete. Cuando llegue la policía, retrocede con él hasta el hangar: basta con huir, no hace falta acabar con todos','Junto a la puerta del hangar tienes un fusil y curación','Jason: despega pronto. Al final, aterriza en el campo de colores de la derecha, pasado el río','Lucía: dispara a los coches que os persiguen antes de que se acerquen al camión','Mira el resultado: tiene que salir «Toda la mercancía a salvo». Si no, carga la partida y repite'],
+'m3-palabra-de-seguridad':['Lleva la caja fuerte de Gil al escondite de Raúl y ábrela con Nicole','Coge la Kalinga .50 de Gil que hay dentro','Vuelve a practicar hasta que te salga limpio: son los mismos tres minijuegos del golpe','Si te cuesta, activa en los ajustes la opción de simplificar minijuegos. El del gancho no cambia'],
+'m3-el-eslabon-perdido':['Al dejar inconsciente a Monty, coge su 1922 en la sala anterior','No lo sueltes al caimán hasta que haya dado las tres informaciones y salga el aviso de interrogatorio completo'],
+'m3-costes-explosivos':['Comprueba que tienes tres mochilas. Si hay menos, perdiste cajas en «Propiedad de la empresa»','Conduce la furgoneta sin choques ni infracciones y, al llegar, elige «Pedir ayuda»: tu pareja lleva una mochila','Torre 1: ascensor junto al cajero de la fachada sur del edificio del helipuerto. Salta a la antena de al lado y pon la carga','Torre 2: cambia de personaje. Entra por la piscina, sube en ascensor y usa la escalera de mano de la azotea','Torre 3: edificio en obras. Entra por la puerta trasera del callejón sur y ve al ascensor','Ponte la máscara y noquea al obrero cuando te siga, o avisará a la policía','Pon la tercera carga y baja con el paracaídas de la esquina de la azotea'],
+'m3-el-golpe-del-cartel':['Guarda a mano en una ranura aparte: la misión no se puede repetir de otra forma','Vuela las tres torres. El reloj debe empezar cerca de los 11 minutos; si marca bastante menos, falta una','Vestíbulo: espera la señal de Karim y noquea al guardia marcado. Antes de la señal, no','Amenaza a los rehenes, en rosa, y júntalos en el centro. Mira también el despacho y no mates a ninguno','Un hombre infiltrado sacará un arma, siempre el mismo. Espera a que lo haga y dispárale en la mano o noquéalo','Lucía: amenaza a Lex hasta que salga «Alarma desactivada». Solo entonces, noquéalo','Jason: limpia el vestíbulo, coge el ascensor y corre a la azotea a por la terminal de seguridad. No pierdas tiempo con los rezagados','Cámara, taladro: aprieta los dos gatillos poco a poco y no dejes que se caliente','Cámara, gancho: sigue el cable sin tocar ni el cable ni las paredes y engancha cuando salga el aviso','Si va bien, Nicole dice que está perfecto y suena un toque metálico. Si no lo oyes, recarga el punto de control','Cámara, cierre: mantén los gatillos y pulsa los botones que salgan','Tendrás unos 50 o 55 segundos. Coge los 10 bloques del centro, en círculo. Si quedan menos de 40, algo falló','No toques billetes sueltos ni cajas de seguridad hasta tener los 10','Lleva las tres bolsas a la furgoneta de Felipe. Si aparece él, ha salido perfecto'],
 'egg-coches-de-fast-furious':['Gauntlet de tracción dura: Grayson, casa de Sid Thompson, junto a la bahía de San Malo. Registrarlo cuesta unos 20.000 $','Declasse Vamos: Capri, garaje cerrado en la calle sin salida del noroeste. Sal por el hueco de la derecha: los coches de delante tienen alarma','Maibatsu Penumbra: isla Vespucci, garaje de Neptune Circle. Si no está, vuelve más tarde. Espera dentro a que pare la alarma','Gauntlet Aparición: granero rojo al noroeste de Ambrosía, cerca de Thrillbilly','Annis Elegy: al azar por Vice City. Versión Drifter junto al circuito de Gellhorn; versión Píxel en Capri, en un contenedor amarillo, con la herramienta de corte (desde el capítulo 3)','Gauntlet Soga del Diablo: taller Hog Stars de Ambrosía. Entra corriendo, arranca y huye'],
 'egg-el-bigfoot':['Ve a las marismas entre Hamlet y el lago Cottonmouth. Cuidado con los caimanes','Cuando oigas un rugido, usa concentración y localiza el origen','Acércate a la figura y sigue su rastro cuando huya','Al final hay una efigie en un árbol: mírala de cerca (L2 en PS5) hasta que salte la escena'],
 'egg-terminator':['Sube a la torre de Badger, en Cayo Lento, y coge el francotirador de la barandilla','Apunta a peatones que vayan solos. Es él si te mira y se pasa el pulgar por el cuello','Dispárale a la cabeza con concentración antes de que llegue','Cuando te alcance, usa tu arma más potente de cerca. Mata de un puñetazo','Acabas con 2.000 $ y tres estrellas de búsqueda'],
@@ -1536,7 +1554,7 @@ Vuelos bajo puentes en Kelly|51
 Vuelos bajo puentes en Mariana|35
 Vuelos bajo puentes en Leonard|32
 Vuelos bajo puentes en Lummox|17
-Vuelos a cuchillo|40|Vice-Dale: Centro 14, Tequesta 8, Washington Beach 6, Peacock 6, Ocean Beach 3 y Bayside 3
+Vuelos a cuchillo|40|Todos en Vice City
 Saltos base|25|Vice-Dale 22, monte Kalaga 2 y Cañón de Manifest 1`);
 const O=t=>mk('ope',t);
 const OPE=[['Kingfishers',O(`
@@ -1785,6 +1803,1054 @@ Salton|Salton: bloque de pisos al sudeste del aeropuerto. Entra por la ventana r
 Little Cuba|Little Cuba: al sur de Salón Pérez, edificio central de tres azules. Hay dinero en una rejilla del dormitorio
 Tequesta|Tequesta: motel al oeste del gimnasio de Vice Seven, bloque este. Dispara a la rodilla de la mujer antes de que lo vuele todo
 Aeropuerto|Aeropuerto de Vice City: caravanas del extremo suroeste. No dispares al hombre de dentro`);
+const ACS={
+'acr-saltos-en-mariana':mk('sal',`
+Mile Zero Air Station South|Mile Zero: carretera al sur de la base, sobre la valla de espino
+Mile Zero Air Station Southeast|Mile Zero: carretera al sudeste de la base, sobre la valla
+Saltrock Bridge West|Cayo Abismo: tramo oeste del puente abandonado hacia Mile Zero
+Saltrock Bridge East|Cayo Abismo: tramo este del puente abandonado hacia Mile Zero
+Key Lento Bridge West|Cayo Abismo, Cayo Lento: tramo oeste del puente abandonado
+Key Lento Bridge East|Cayo Abismo, Cayo Lento: tramo este del puente abandonado
+Schlott Construction Key Lento|Cayo Lento: contenedor verde en una obra de pisos, en el centro
+Ocean Sound Road|Cayo Corsario: contenedor verde al final de la obra de la costa sur
+Southpoint Airfield|Condado de Mariana: montículo al sur del aeródromo, sobre el agua
+Longneck Trail|Grassrivers: puente roto del río que llega al lago Cottonmouth
+US Route 82 Construction|Grassrivers, Mariana Norte: obra de la US-82, al final del camino de tierra
+Goliath Global Quarry Railroad|Mariana Norte: sur de la cantera Breakwater, colina junto a las vías
+Goliath Global Quarry Storage|Mariana Norte: centro de la cantera Breakwater, montón de rocas junto a la carretera
+Goliath Global Quarry Heap|Mariana Norte: centro de la cantera Breakwater, chapas en la pared del acantilado
+Goliath Global Quarry Lakeside|Mariana Norte: oeste de la cantera Breakwater, montón de arena junto al muro de ladrillo
+Goliath Global Quarry Conveyor|Mariana Norte: cantera Breakwater, montículo frente a la nave de Goliath Global
+Nehrling River|Mariana Norte: orilla de la cantera, sobre el río Nehrling`),
+'acr-saltos-en-vice-dale':mk('sal',`
+Peregrine Bay Coastal|Vice-Dale Sur: camino de la obra al sur de la central T.H.
+Hamlet Backyard|Hamlet: patio de una casa vieja en Vine St
+Anderson Murphy Construction|Hamlet: orilla junto a la obra, en el límite con Vice-Dale Sur
+Apollo Aggregates Quarry|Vice-Dale Sur: rampa de la cantera, entre el edificio y el agua
+Gator Plaza Parking|Southside: borde de la azotea del parking de Gator Plaza
+Peacock Estate|Peacock Estates: orilla de la obra, en una calle sin salida
+Skorpen Brothers Recycling|Vice City: colina entre SW 3rd Ave y la planta de agua, sobre el río
+Cargo Road Construction|Aeropuerto de Vice City: sudeste, obra junto a Cargo Rd, sobre el arroyo
+Go Postal|Aeropuerto de Vice City: sudoeste, rampa a cuadros junto a la pista
+West Vice-Dale County Broken Bridge|Vice-Dale Oeste: puente roto y cerrado, en el límite con Kelly Sur
+Schlott Construction West Vice-Dale County|Vice-Dale Oeste, Buckskin: borde de la obra de Schlott, sobre el río
+Interstate 404|Vice-Dale Oeste: montón de grava junto a la I-404, al nordeste del aeropuerto
+West Vice-Dale County Landfill|Vice-Dale Oeste: montículo en el centro del vertedero
+VCIA North Central Gate|Aeropuerto de Vice City: norte de la pista, rampa a cuadros junto al hangar VCAR
+VCIA Gator Parking|Aeropuerto de Vice City: azotea del parking Gator, hacia el parking Manatee
+VCIA Concourse|Aeropuerto de Vice City: nivel superior, montículo tras los conos junto a la terminal
+Banner Hotel & Spa Parking|Aeropuerto de Vice City: este, tabla en lo alto del parking del Banner
+DTH Depot Parking|Aeropuerto de Vice City: sudeste, final del parking en la azotea de DTH
+VCIA Storage Facility|Aeropuerto de Vice City: este, obra junto a los trasteros, sobre El Joven Blvd
+Vice City Parking Department Salton|Salton: tabla en la esquina de la última planta del parking
+Vice City Parking Department Tequesta|Tequesta, Bahía de Peacock: última planta del parking, frente a LomBank
+Tequesta MVP Park|Tequesta: muro roto en la última planta del parking, frente a las oficinas Sahara
+Tequesta Park In|Tequesta: azotea del parking junto al Saint Malo II
+SW 4th Avenue Construction|Vice City: final de SW 4th Ave, en la obra bajo el puente del tren
+Vice City Parking Department Downtown|Centro: sur, esquina de la quinta planta, bajo el puente de la I-97
+Valdemar on the River Parking North|Little Cuba: última planta del parking, borde norte
+Valdemar on the River Parking South|Little Cuba: última planta del parking, borde este
+Downtown MVP Park|Centro: hueco en la última planta del parking, al final de SE 2nd St
+Shoreline Park Amphitheater|Centro: colina tras el anfiteatro, a través del cartel de Black Hole
+Mariner's Highway|Puerto de Vice City: puente en obras, bajo Mariner's Highway
+Port Vice City Plus Parking|Puerto de Vice City: borde de la tercera planta del parking
+Dalton Island Sculpture Park|Isla Dalton: final de la escultura Big Entrance, en el centro
+Ocean Beach Marina|Vice Beach: sur, rampa entre el parque y el puerto deportivo
+Harrison Harbor Parking|Ocean Beach: montículo en una esquina de la última planta
+Vice Beach Police Headquarters|Ocean Beach: esquina de la última planta del parking, junto a la comisaría
+Cruda Y Asi|Ocean Beach: borde del parking, encima de Cruda y Asi
+Sixth & Harper Parking|Ocean Beach: última planta del parking, sobre Indigo St
+Ocean Beach Plus Parking|Ocean Beach: a través del cristal de la última planta, en Indigo St
+Ocean Beach MVP Park South|Ocean Beach: esquina de la azotea del parking, junto al hotel Bohemia
+Vice City Parking Department Ocean Beach|Ocean Beach: azotea del parking con tiendas, sobre Grape St
+Vice Beach Park In|Vice Beach: última planta del parking de City Picnic Market, en Thompson Ave
+7777 Ocean Beach Parking|Ocean Beach: norte, tabla en la penúltima planta, junto a Urban Edge Tower
+Nolan Center Parking|Vice Beach: tabla en la esquina de la última planta del Nolan Center
+Ocean Beach MVP Park North|Vice Beach: azotea del parking unido al Glasshouse
+Hoopla Construction|Washington Beach: montículo al final de la calle, entre el hotel y el rascacielos
+Dolly and Darrel Zimmermann Parking|Isla Penmarch: montículo en el parking frente al hospital St. Vitus
+Opulence Construction|Vice City: montón de arena junto al canal, tras la obra de Opulence
+Interstate 97 West|La Perle: lateral de la rampa entre la I-97 y la US-10
+Interstate 97 East|La Perle: lateral de la curva entre la I-97 y la US-10
+Mastodon U.S.A|Vice City: norte, esquina de la cementera, a través del cartel hacia la I-97
+Blackwell Sandrock|Bayside: edificio a medio construir, dentro de la obra
+La Perle Parking Lot|La Perle: oeste, última planta del parking, contra el contenedor azul
+Vice-Dale Police Parking|Crosstown: azotea del parking junto a la policía, sobre las vías
+Apollo Aggregates South|Balsero: junto al muelle de carga, debajo de la fábrica Apollo
+Leone Street|Balsero: norte, lateral de Leone St, sobre el río`),
+'acr-saltos-en-leonard':mk('sal',`
+Lake Leonida Lock South|Lago Leónida: sur, edificio con rampa al borde del canal
+Waste Transfer Services Lake|Leonard Sur: esquina del camino del lago, sobre el río
+Waste Transfer Services Pond|Leonard Sur: colina junto a la charca, detrás de la excavadora
+Waste Transfer Services North|Leonard Sur: montículo grande al norte del vertedero
+Waste Transfer Services South|Leonard Sur: montículo grande al sur del vertedero
+Lake Bonner Construction East|Waning Sands: montículo bajo el puente de la I-97, sobre el agua
+Lake Bonner Construction West|Waning Sands: cruce en T, detrás de las casas de Mamey Cir
+Thundergolf|Waning Sands: obra junto a Thundergolf
+Lake Leonida Lock East|Lago Leónida: este, edificio con rampa al borde del canal
+Richard Barebone Overpass South|Parque Richard Barebone: montículo en mitad de la I-97, junto al puente nuevo
+Richard Barebone Overpass North|Parque Richard Barebone: tierra junto al puente en obras de la I-97
+The Free State of Henry Perculay|Leonard Norte: gran saliente de tierra sobre la granja
+Kalaga River|Leonard Norte: montículo junto a Tallaloko Lake Rd, cerca de la I-297`),
+'acr-saltos-en-kelly':mk('sal',`
+The Hog House|Kelly Sur: chapa en el campo junto al bar Hog House, en la US-183
+Gellhorn Pylons|Kelly Sur: camino de tierra entre dos torres eléctricas, al norte
+Gellhorn International Raceway|Gellhorn: montículo al sur del circuito, junto a la I-404
+Gellhorn Hilltop|Gellhorn: final de la pista de quads, al este de Port Gellhorn
+Gellhorn Campsite|Gellhorn: rampa de madera en el acantilado, sobre el camping de la CR 62
+Abandoned Radio Station|Punta Wild Hog: colina junto a la emisora abandonada y un árbol seco
+Axiom House|Isla Draper: entrada del parking de Axiom House
+Draper Island|Isla Draper: contenedor verde sobre la basura, junto a la SR-45
+Gellhorn Drive-In Theatre|Port Gellhorn: lateral del bar del autocine abandonado
+Prairie Court|Port Gellhorn: techo caído al final de Prairie Ct
+Port Gellhorn Center of Praise & Purpose|Port Gellhorn: este, montículo junto a la obra de la US-183
+Gellhorn Roadworks West|Port Gellhorn: montículo central sobre la carretera en obras, al norte de la US-183
+Gellhorn Roadworks East|Port Gellhorn: este, montículo grande junto a la obra de la US-183
+Starlet Motel Construction|Gellhorn: montón de rocas en la obra frente al motel Starlet
+Howe Dairy|Emerald Springs: nordeste, montón de tierra de la granja lechera
+County Route 62 Roadworks|Emerald Springs: norte, montículo junto a la CR 62, sobre el río
+Kelly River|Ambrosía, Frogswater: colina al final de Magnolia Rd
+South Ambrosia Broken Bridge|Ambrosía, Emerald Springs: puente roto de la US-35, sobre el río
+South Ambrosia Water Treatment|Ambrosía: oeste, montículo junto al sembrado, cerca de Birch St
+Saputka River|Frogswater: montículo al final del campo, sobre la SR-32
+Manifest Canyon Trail East|Cañón de Manifest: sur, montículo junto al sendero, cerca de la US-70
+Manifest Canyon Trail West|Cañón de Manifest: sur, montículo en la curva de la US-70, sobre la autovía
+North Kelly County Railroad|Kelly Norte: montículo en el arcén, hacia las vías
+North Kelly County Ledge|Kelly Norte: sudoeste, tierra al final de la carretera, sobre un barranco
+Mud Club Pond|Kelly Norte: dentro del Thrillbilly Mud Club, entre las pistas, sobre la charca
+Manifest Canyon|Cañón de Manifest: sendero sobre el mirador, por encima de Moonstone Hwy
+Lake Leonida Lock Northwest|Lago Leónida: noroeste, colina junto al canal y la rampa para barcos
+Lake Leonida Lock West|Lago Leónida: oeste, edificio con rampa al borde del canal
+Lake Leonida Lock Southwest|Lago Leónida: sudoeste, edificio con rampa al borde del canal`),
+'acr-saltos-en-lummox':mk('sal',`
+Mount Kalaga Lookout Point|Monte Kalaga: este, roca inclinada junto al mirador
+Kalaga Roadside|Millport: oeste, final del camino al norte de Forest Mill Rd
+Millport Harbor|Millport: este, contenedor verde sobre la basura, junto al puerto maderero
+Mount Kalaga Visitor Center|Monte Kalaga: ladera junto a Forest Mill Rd, camino del centro de visitantes
+West Kalaga Logging|Monte Kalaga: bajada de Forest Mill Rd, sobre el barranco
+Kalaga Pond|Monte Kalaga: colina de tierra junto al sendero
+Kalaga Ramp|Monte Kalaga: norte, rampa de madera cuesta abajo
+Kalaga Ridge|Monte Kalaga: oeste, final del camino junto a las ruinas
+Grayson Rail Tunnel|Grayson: colina junto a Rockledge Rd, en el límite con Lummox Suroeste
+Dock Coal Company Freeway|Moreau: sur, pasarela caída en Dock Coal, cerca de la US-628
+Moreau Coal Mound|Moreau: este, montón de carbón junto a las vías
+US Route 628|Moreau, Monte Kalaga: tierra en Rockledge Rd, antes de la US-628
+Moreau Broken Bridge|Monte Kalaga: norte, final de la vía, por el puente roto sobre la US-628
+North Moreau Broken Bridge|Moreau: norte, puente roto de la carretera de la costa
+Bonanza Harbor|Bonanza: junto a la carretera del puerto, sobre el agua
+Macalister Gold Mine|Moreau: izquierda del sendero que sube desde Rockledge Rd`),
+'acr-vuelos-bajo-puentes-en-mariana':mk('pue',`
+Saltrock Bridge|Mile Zero, Cayo Abismo: puente sobre el mar
+Permit Causeway|Mile Zero, Cayo Abismo: segundo puente sobre el mar
+Keylime Causeway|Cayo Abismo, Cayo Lento: puente sobre el mar
+Old Fort Road Bridge|Cayos Descalzos, Grassrivers: puente de Longneck Trail
+Lento Causeway|Cayo Lento, Hamlet: sobre la bahía Gambit
+North Key Lento|Cayo Lento, Cayo Corsario: sobre la bahía Gambit
+South Isla Maldia|Cayo Corsario, Cayos Descalzos: sobre la bahía Peregrine
+Isla Maldia|Cayo Corsario: une el norte y el sur, sobre la bahía Peregrine
+North Isla Maldia|Cayo Corsario: puente en mar abierto entre el norte y el sur
+Atlee River|Hamlet: río Pelican, hacia Gullet Marsh
+Bluegrass South|Mariana Norte, Vice-Dale Sur: río Pelican
+Fuzzard Drain Canal Railroad West|Mariana Norte: puente del tren sobre el canal, hacia Bluegrass
+Bluegrass North|Mariana Norte: puente del canal, hacia Bluegrass
+Seabell Avenue|Mariana Norte, Aeropuerto de Vice City: canal junto a la cantera Breakwater
+North Mariana County Railroad Southeast|Mariana Norte: SW 3rd Avenue sobre las vías
+North Mariana County Railroad Southwest|Mariana Norte: Seabell Avenue sobre las vías
+North Mariana County Overpass|Mariana Norte, Grassrivers: US-82 sobre Seabell Avenue
+East Big Pine|Watson Bay, Grassrivers: río Pelican
+East Watson Bay|Watson Bay: río Pelican, hacia Gullet Marsh
+Watson Bay|Watson Bay: río Pelican, hacia el parque de caravanas Paradise
+Gavin's Creek East|Watson Bay: Buckeye Road sobre el arroyo Gavin
+North Watson Bay|Watson Bay: puente del río hacia los pastos
+Gavin's Creek West|Watson Bay: segundo puente del arroyo Gavin
+Bobcat Key South|Cayo Lince, Watson Bay: puente entre ambos
+Bobcat Key Central|Cayo Lince: Loggerhead Road, en el centro del cayo
+SND Station Footbridge|Grassrivers, Mariana Norte: pasarela sobre la US-82
+Goliath Global Quarry|Mariana Norte: puente del tren, dentro de la cantera Breakwater
+Caprice City Canal|Mariana Norte, Vice-Dale Oeste: canal junto a la cantera Breakwater
+Breakwater Quarry|Mariana Norte: Union Road sobre un camino de la cantera
+North Mariana County Railroad West|Mariana Norte: Union Road sobre las vías
+Bobcat Key North|Cayo Lince, Mariana Norte: puente entre ambos
+Nehrling River West|Capri: US-82 sobre el río Nehrling
+Nehrling River Railroad|Capri: puente del tren sobre el río Nehrling
+Nehrling River East|Capri: Pigeon Plum Road sobre el río Nehrling
+Capri Island|Capri: puente de Vela Rota Drive`),
+'acr-vuelos-bajo-puentes-en-vice-dale':mk('pue',`
+Muspachee River East|Buckskin, Vice-Dale Oeste: río Muspachee
+Cargo Road|Vice-Dale Oeste: I-404 sobre Cargo Road
+West Vice-Dale County Northeast|Vice-Dale Oeste: puente sobre una salida de la I-404
+West Vice-Dale County South|Vice-Dale Oeste: segunda salida de la I-404, muy cerca
+West Vice-Dale County North|Vice-Dale Oeste: tercera salida del mismo nudo
+Salton Overpass|Salton: I-404 sobre la US-35
+Tisha-Wocka Flea Market Bridge|Balsero: US-35 sobre el río
+Balsero Overpass West|Balsero: enlace US-10 a US-35 sobre Omega Parkway
+Balsero Overpass Central|Balsero: siguiente tramo del mismo enlace
+Tisha-Wocka Flea Market West|Balsero: US-35 sobre Omega Parkway, tramo oeste
+Tisha-Wocka Flea Market Central|Balsero: US-35 sobre Omega Parkway, tramo central
+Tisha-Wocka Flea Market East|Balsero: US-35 sobre Omega Parkway, tramo este
+Balsero Overpass North|Balsero: enlace US-10 a US-35, sobre la US-35
+Leonida Auto World|Balsero: SR-25 sobre el río
+Omega Parkway|Balsero: Omega Parkway sobre el río
+S-17 Canal Swing Bridge|Vice City: puente giratorio de NW 27th Street, sobre el canal
+Leonida Power And Light|Balsero: US-10 sobre el canal
+Leonida Canal Southeast|Balsero: SR-25 sobre el canal
+Leonida Canal Southwest|Emerald Springs: Cargo Road sobre el canal
+Balsero Overpass East|Balsero: US-10 sobre la SR-25
+Ron Gas – Balsero|Balsero: SR-25 sobre el canal, junto a la gasolinera Ron
+Fleeca Field Stadium|Balsero, Rockridge: canal junto al estadio
+Vice River North|Balsero, Rockridge: puente del canal
+Vice River South|Salton, Little Cuba: puente del canal
+West Royale Street|Salton, Little Cuba: West Royale Street sobre el canal
+Fuzzard Drain Canal Railroad East|Aeropuerto de Vice City: puente del tren sobre el canal, hacia Bluegrass
+Southside West|Southside: canal, hacia Bluegrass
+Bluegrass Railroad Bridge|Bluegrass: norte, tren sobre Farmers Walk
+Fuzzard Drain Canal|Bluegrass: canal, en el centro del barrio
+Pelican River|Hamlet, Grassrivers: río Pelican
+Hamlet Overpass|Hamlet: puente sobre Palmetto Avenue
+Bright Maw Pass|Hamlet, Vice-Dale Sur: río Pelican
+Emory Avenue|Hamlet, Vice-Dale Sur: segundo puente del río Pelican
+South Vice-Dale County Overpass|Vice-Dale Sur: US-82 sobre Calderone Avenue
+Catalan Key West|Cayo Catalán, Bahía de Peacock: puente entre ambos
+Tequesta Bridge|Tequesta: puente hacia Tequesta Retreat
+Downtown Southeast|Centro, Tequesta: puente del canal
+Downtown Southwest|Centro, Tequesta: segundo puente del canal
+Port VC Bridge|Centro, Puerto de Vice City: puente entre ambos
+Gloriana Key North|Puerto de Vice City, Cayo Gloriana: puente entre ambos
+Catalan Key East|Cayo Catalán, Cayo Gloriana: puente entre ambos
+Gloriana Key West|Cayo Catalán, Cayo Gloriana: puente en mar abierto
+Catalan Key South|Cayo Catalán, Cayo Corsario: puente en mar abierto
+Waxman Island East|Isla Waxman, Ocean Beach: tramo este de la calzada
+Starfish Island|Isla Waxman: puente hacia Starfish Island
+Macalister Causeway|Centro, Isla Waxman: tramo oeste de la calzada
+Rivo Bridge|Bayside: puente desde la isla Catalán
+Casanova Island Bridge|Isla Casanova: puente hacia la isla Oldby
+Ajax Gym/Lawton Theater|Isla Penmarch: puente hacia la isla Oldby
+Vineyard Drive West|Isla Penmarch: puente hacia la isla Washington
+Oleander Boulevard|Isla Oldby: puente hacia la isla Washington
+Washington Beach Footbridge|Washington Beach: pasarela sobre el canal, hacia la isla Oldby
+Bonita Court Footbridge|Washington Beach: pasarela hacia la isla Washington
+Vineyard Drive East|Washington Beach: puente del canal
+Mariposa Avenue|Washington Beach: puente desde la isla Washington
+Washington Beach West|Bayside: puente desde la isla Penmarch
+Oleander Bridge|Leaf Links: puente desde la isla Washington
+Atlantic Avenue|Washington Beach: puente desde la isla Atlantic
+Flamingo Parkway South|Washington Beach: puente desde la isla Flamingo
+Flamingo Parkway North|Vinewood Beach: puente desde la isla Flamingo
+Tidal Avenue|Isla Flamingo: puente desde la isla Atlantic
+Delamore Bridge|Leaf Links: puente hacia la isla Atlantic
+Atlantic Causeway|Belville: puente desde la isla Atlantic
+Catalan Boulevard|Decor District, Belville: puente del canal
+Del Rio Boulevard|La Perle, Belville: puente del canal
+S-17 Canal Drawbridge Central|La Perle: puente levadizo hacia Leonard Sur
+S-17 Canal Drawbridge South|La Perle, Balsero: puente levadizo`),
+'acr-vuelos-bajo-puentes-en-leonard':mk('pue',`
+S-17 Canal Drawbridge North|La Perle, Belville: puente levadizo
+Belville Canal East|Belville: canal, hacia Leonard Sur
+Caledonia Boulevard|Condado de Leonard: Caledonia Boulevard sobre el canal
+Belville Town Overpass|Belville: SR-120 sobre las vías
+Belville East Overpass|Belville: I-97 sobre la CR 62
+Belville East Railroad|Belville: tren sobre la CR 62
+Belville North Railroad|Belville: tren sobre la US-70
+Tybee Channel Mouth East|Belville, Waning Sands: desembocadura del canal Tybee
+Tybee Channel South|Belville, Waning Sands: canal Tybee, carretera del sur
+Evergreen Mall Bridge|Belville, Waning Sands: canal Tybee, junto al Evergreen Mall
+Tybee Channel Railroad South|Belville, Waning Sands: canal Tybee, puente sur del tren
+West Mall Drive|Belville, Waning Sands: West Mall Drive, junto al centro comercial
+Tybee Channel Central|Belville, Waning Sands: canal Tybee, carretera del centro
+Waning Sands Central|Waning Sands: I-97 sobre la US-70
+Leith River South|Waning Sands: río Leith, puente sur, hacia Vinewood Beach
+Leith River Central|Waning Sands: río Leith, puente central
+Leith River North|Waning Sands: río Leith, puente norte
+Waning Sands Overpass|Waning Sands: I-97 sobre Flamingo Parkway
+Waning Sands Railroad|Waning Sands: tren sobre Flamingo Parkway
+Richard Barebone Overpass West|Parque Richard Barebone: I-97 sobre Pitcher Road, tramo oeste
+Richard Barebone Overpass East|Parque Richard Barebone: I-97 sobre Pitcher Road, tramo este
+North Leonard County Overpass|Leonard Norte: I-297 sobre la US-628
+North Leonard County Railway|Leonard Norte: I-297 sobre las vías
+Tybee Channel North|Belville, Waning Sands: canal Tybee, carretera del norte
+Tybee Channel Railroad North|Belville, Waning Sands: canal Tybee, puente norte del tren
+Belville Canal North|Belville, Ambrosía: SR-27 sobre el canal
+Belville Canal Railroad|Belville, Ambrosía: tren sobre el canal
+Belville Canal South|Belville, Ambrosía: US-70 sobre el canal
+County Route 62|Belville: CR 62 sobre el canal, hacia Leonard Sur
+Ambrosia East Railroad South|Leonard Sur: tren sobre la CR 62
+South Leonard County Railroad North|Leonard Sur: tren sobre un camino local
+South Leonard County Railroad South|Leonard Sur: tren sobre la SR-25`),
+'acr-vuelos-bajo-puentes-en-kelly':mk('pue',`
+North Leonard County Overpass North|Kelly Norte, Leonard Norte: I-297, en el límite
+Kalaga River|Kelly Norte: Tallaloko Lake Road sobre el río
+Kalaga River Railroad|Kelly Norte: tren sobre el río
+Kalaga River Mouth|Kelly Norte: SR-27 en la desembocadura
+North Kelly County Overpass East|Kelly Norte: US-35 sobre la SR-27
+Saputka River Mouth|Ambrosía: US-35 sobre el río Saputka
+North Frogswater Railroad|Frogswater: norte, tren sobre un valle
+Saputka River Railroad East|Frogswater: tren sobre el río Saputka
+North Kelly County Overpass West|Kelly Norte: cruce de la I-297 con Moonstone Highway
+Allied Crystal Pipeline|Ambrosía: SR-27 sobre el canal
+Ambrosia East Railroad North|Ambrosía: tren sobre la SR-25
+Kelly River Railroad West|Ambrosía, Emerald Springs: tren sobre el río Kelly
+Kelly River Railroad East|Ambrosía, Emerald Springs: segundo puente del tren, muy cerca
+Leonida Canal North|Ambrosía: US-70 sobre el canal
+Leonida Canal|Emerald Springs: CR 62 sobre el canal
+Leonida Canal South|Emerald Springs: canal, hacia Leonard Sur
+Leonida Canal Railroad|Emerald Springs, Balsero: tren sobre el canal
+Buckskin Swamp Southeast|Buckskin: Cargo Road sobre el río
+Buckskin Swamp Southwest|Buckskin: Omega Parkway sobre el río
+Buckskin Swamp Channels|Buckskin: Emerald Springs Drive sobre el río Emerald
+North Gellhorn Overpass|Port Gellhorn: US-183 sobre la CR 62
+Kelly River South|Condado de Kelly: SR-32 sobre el río Kelly
+Graffiti Bridge|Gellhorn, Frogswater: río Kelly
+Kelly River North|Condado de Kelly: segundo puente de la SR-32 sobre el río Kelly
+Saputka River Railroad|Frogswater, Gellhorn: tren sobre el río Saputka
+Saputka River East|Cañón de Manifest: US-70 sobre el río Saputka
+Providence Canyon Railroad|Cañón de Manifest: tren sobre un valle
+Draper Island East|Isla Draper, Cañón de Manifest: puente sobre la bahía
+Saputka River|Condado de Kelly: Moonstone Highway sobre el río Saputka
+Saputka River West|Condado de Kelly: SR-45 sobre el río Saputka
+Saputka River Railroad West|Isla Draper: tren sobre el río Saputka
+Saputka River Railroad North|Cañón de Manifest: tren sobre el río Saputka
+Draper Island Bridge|Isla Draper, Port Gellhorn: tren sobre la bahía
+Draper Island South|Isla Draper, Port Gellhorn: carretera sobre la bahía
+Gowing Railroad Bridge|Isla Draper: segundo puente del tren sobre la bahía
+Raceway Overpass East|Gellhorn: CR 62 sobre el circuito
+Gellhorn International Raceway|Gellhorn: entrada del circuito
+Raceway Paddock Bridge|Gellhorn: circuito, paso hacia los boxes
+Raceway Parking|Gellhorn: circuito, paso hacia el aparcamiento
+Gellhorn Rally X|Gellhorn: circuito, sobre la pista de tierra
+Raceway Stands|Gellhorn: circuito, entre las dos mitades de la grada
+Xero Billboard|Gellhorn: circuito, entre dos vías de servicio
+Chepalle Billboard|Gellhorn: circuito, lado del pueblo
+South Kelly County Overpass|Kelly Sur: US-183 sobre la I-404
+Raceway Overpass South|Gellhorn: I-404 sobre el circuito
+Raceway Overpass Central|Gellhorn: puente sobre la I-404, hacia el circuito
+Raceway Overpass North|Gellhorn: vía de servicio sobre la I-404
+Muspachee River West|Kelly Sur, Vice-Dale Oeste: río Muspachee
+Terrapin Road|Mariana Norte, Vice-Dale Oeste: Terrapin Road sobre el río
+Emerald Bridge|Capri, Kelly Sur: puente del río
+Capri Bay Railroad|Capri, Kelly Sur: puente del tren, junto al anterior`),
+'acr-vuelos-bajo-puentes-en-lummox':mk('pue',`
+West Kalaga Overpass West|Monte Kalaga: US-628 en el cruce con la SR-73
+West Kalaga Overpass South|Monte Kalaga: enlace entre Forest Mill y Rockledge
+West Kalaga Overpass North|Monte Kalaga: segundo puente del mismo enlace
+West Moreau Railroad South|Moreau: sobre el enlace entre Forest Mill y Rockledge
+West Moreau Railroad North|Moreau: tren sobre el río
+West Moreau Overpass|Moreau: Rockledge Road sobre las vías
+Macalister Gold Mine|Moreau: US-628, junto a la mina de oro
+Kalaga Reservoir|Monte Kalaga: Forest Mill Road sobre el embalse
+South Kalaga Overpass|Monte Kalaga: Forest Mill Road sobre Tallaloko Lake Road
+Kalaga River South|Lummox Este: carretera de la colina sobre el río
+North Kalaga Bridge|Monte Kalaga: tren sobre una carretera secundaria
+Macalister River Central|Condado de Lummox: Sassafras Road sobre el río Macalister
+Macalister River North|Condado de Lummox: US-628 sobre el río Macalister
+Interstate 297 Overpass|Condado de Lummox: Tidewater Drive sobre la US-628
+East Lummox County Overpass|Lummox Este: US-628 sobre Tidewater Drive
+Tallaloko River|Tallaloko: Bear Hollow Drive sobre el río
+Millport Overpass|Millport: puente del río Tallaloko`),
+'acr-vuelos-a-cuchillo':mk('cuc',`
+Aida Towers|Bayside: sur, entre sus dos torres
+Archipelago Apartments|Bayside: sur, entre las dos torres del norte
+Tidemark|Bayside: entre el Tidemark y los pisos de al lado
+Arcadia Towers Apartments|Centro: entre sus dos torres
+BAM1 Condominiums|Centro: entre Rico Huxley Hotels y BAM1
+Derwent Towers|Centro: entre Derwent Towers y el hotel Flora
+Flora Hotel|Centro: por el hueco del hotel, encima del logotipo
+Nauticus Condominiums|Centro: entre Derwent Towers y Nauticus, sobre NE 6th St
+Leonida Point Apartments|Centro: entre el edificio de BuckMe y Leonida Point, sobre East Royale St
+LNB HQ|Centro: entre las torres LNB y Megamundo
+Moon|Centro: entre Heath Tower y Moon, sobre SW 2nd St
+PJ Butlin Baron|Centro: entre las dos Hobbs Milford Towers
+Rico Huxley Hotels|Centro: entre Pike Financial Center y Rico Huxley, sobre SE 2nd Ave
+Shorefront HQ|Centro: entre ShoreFront y Pike Financial Center, sobre Catalan Blvd
+The Clarissa Hotel East|Centro: entre la torre sur del Clarissa y ShoreFront
+The Clarissa Hotel North|Centro: entre las torres sudeste y nordeste del Clarissa
+The Clarissa Hotel South|Centro: entre las torres sudeste y sudoeste del Clarissa
+Aurum Condominiums|Tequesta: por la abertura central del edificio
+Dock of the Bay Condominiums|Tequesta: este, entre los dos edificios de la orilla
+Grand Majestic Aparthotel|Tequesta: sur, entre el Grand Majestic e International Online Unlimited
+Neo Paloma Apartments|Tequesta: entre Neo Paloma y Temple Parks Offices
+One Stracathro Tower|Tequesta: entre One Stracathro y Penny Haus, sobre Yucatan Ct
+Tequesta on the Water Apartments|Tequesta: entre las dos torres, sobre la obra
+Tequesta Tides Hotel & Spa North|Tequesta: entre la torre central y la norte
+Tequesta Tides Hotel & Spa South|Tequesta: entre la torre central y la sur
+Peacock Bay Luxury Condominiums East|Bahía de Peacock: entre las dos torres del este
+Peacock Bay Luxury Condominiums North|Bahía de Peacock: entre las dos torres del norte
+Peacock Bay Luxury Condominiums South|Bahía de Peacock: entre las dos torres del sur
+The Fitz-Gerald|Bahía de Peacock: entre sus dos torres
+The Fitz-Gerald North|Bahía de Peacock: entre el Fitz-Gerald y la torre norte de Peacock Bay Luxury, sobre South Vice Ave
+The Fitz-Gerald South|Bahía de Peacock: entre la torre sur del Fitz-Gerald y el bloque central de Peacock Bay Luxury
+Brandy Carmine|Washington Beach: entre sus dos torres
+Jia Luxury Condos|Vice Beach: entre Jia y The Zaffre, sobre la carretera
+Lampedusa|Vice Beach: norte, entre sus dos edificios
+Maison Estaque|Vice Beach: norte, entre Maison Estaque y Crimson Palms
+Positano Towers|Vice Beach: entre sus dos edificios
+The Wash Haus|Vice Beach: entre Maison Estaque y The Wash Haus
+The Zaffre|Vice Beach: entre sus dos torres
+Harrison Harbor|Ocean Beach: oeste, entre sus dos torres
+The Amalfi|Ocean Beach: entre el Amalfi y el edificio de al lado, sobre un callejón`),
+'acr-saltos-base':mk('bas',`
+Bluegrass Antenna Mast|Bluegrass: lo alto de la antena, cerca de Hamlet
+Eternity Apartments|Vice City: borde del helipuerto de la azotea
+The Borough Condominiums|Vice City: borde del helipuerto de la azotea
+Sahara Tower|Tequesta: helipuerto de la azotea más baja
+Fenestra Plaza|Tequesta: pasarela superior, junto al helipuerto
+Tequesta Tides Hotel & Spa South|Tequesta: edificio sur, pasarela junto al helipuerto
+Tequesta Tides Hotel & Spa West|Tequesta: edificio oeste, borde del helipuerto
+Tequesta Tides Hotel & Spa North|Tequesta: edificio norte, pasarela superior
+Rico Huxley Hotels|Centro: borde del helipuerto de la azotea
+Pike Financial Center|Centro: antena sur de la azotea
+Heath Bank|Centro: borde del helipuerto de la azotea
+Valdemar on the River|Little Cuba: saliente de la barandilla de la azotea
+Vice Civic Center|Vice City: borde del helipuerto de la azotea
+Arcadia Towers South|Centro: torre sur, pilar que sobresale de la azotea
+Arcadia Towers East|Centro: torre este, pilar que sobresale de la azotea
+Maven Residences|Centro: esquina del helipuerto de la azotea
+The Sumerian|Vice City: cornisa alta de la azotea, junto a una escalera
+One Stracathro Tower|Tequesta: saliente sobre el balcón de la última planta
+Archipelago Apartments North|Bayside: edificio norte, saliente sobre un balcón alto
+High Life Hotel|Vice City: borde del helipuerto de la azotea
+La Villette|Vice City: borde del helipuerto de la azotea
+Crimson Palms|Vice Beach: borde del helipuerto de la azotea
+Providence Canyon Antenna Mast|Cañón de Manifest: lo alto de la antena
+Mount Kalaga|Monte Kalaga: acantilado de la cumbre
+Kalaga Outcrop|Monte Kalaga: acantilado junto a una torre de vigilancia`)};
+const acrN=c=>Math.max(has(ACS[c.id]),Math.min(get(c.id),c.max)),acrT=()=>ACR.reduce((s,c)=>s+acrN(c),0);
+const VEH=[
+['Coupés',mk('veh',`
+8F Drafter|Obey
+Akane|Declasse. Cañón de Manifest y Hamlet
+APOC|Übermacht
+'93 Arcturus|Dundreary
+'85 Blista|Dinka
+Cypher|Übermacht. Gellhorn y Southside
+'90 Elegy|Annis. Starfish Island y La Perle
+FR36|Fathom
+'85 Futo|Karin. Cayo Lento y lago Leónida
+'32 Hustler|Vapid. Isla Catalán y lago Leónida
+'90 Lasso|Willard. Peacock Estates y Watson Bay
+Paragon|Ascot
+'97 Penumbra FF|Maibatsu
+Penumbra|Maibatsu. Circuito de Gellhorn y bahía Gambit
+'82 Ruiner|Imponte. Bahía Draper y Cayo Lento
+Schutzen|Benefactor. Islas Catalán y Vespucci
+Vectre|Emperor
+Windsor Drop|Buckingham`)],
+['Muscle',mk('veh',`
+'55 Bobcat 500|Declasse. Ríos Nehrling y Pelican
+'65 Buccaneer|Albany. Decor District y La Perle
+'65 Chino|Dundreary
+'64 Coquette|Invetero. Capri y Waning Sands
+'59 Devanity|Albany. Bahía Gambit y río Leith
+'72 Deviant|Schyster
+'65 Dominator|Vapid. Cañón de Manifest y Southwind
+Dominator ASP|Vapid. Bahía Draper
+Dominator|Vapid
+Dominator GT|Vapid
+Ganado|Vapid. La camioneta de Jason
+'69 Gauntlet Custom|Bravado. Cayo Lento y Crosstown
+Gauntlet Hellfire|Bravado
+'50 Hermes|Albany
+'77 Manana|Albany. Stockyard y Gellhorn
+'77 Phoenix|Imponte. Lo robas en «Atención no deseada»
+'72 Picador|Declasse
+'56 Slamvan|Vapid. Frogswater y río Leith
+'68 Stallion|Classique. Capri y Southwind
+'55 Stanier|Vapid
+'67 Transgressor|Sirius
+'72 Tulip|Declasse
+'78 Tulip M-100|Declasse
+'74 Vamos|Declasse. Capri
+Vigero ZX Convertible|Declasse
+'67 Yosemite|Declasse`)],
+['Todoterreno puro',mk('veh',`
+'77 Bandito|BF
+Blast|Mer-Can
+'67 Dominator Buggy|Vapid
+'73 Injection|BF
+Marshall|Vapid
+Outlaw|Mer-Can
+Swamp Blaster|Bravado. Río Pelican
+Wastelander|HVY. Valle y río Pelican`)],
+['Camionetas',mk('veh',`
+Bison 1800|Bravado
+Bison 3800|Bravado
+'95 Bison 900|Bravado. Gellhorn y Grayson
+Bison|Bravado
+'84 Bobcat XL|Declasse
+Caracara 4x4|Vapid. Waning Sands y Moreau
+Contender|Karin. Boone Speedway y Cayo Gloriana
+Montagne Pickup|Vapid
+'86 Rancher|Declasse
+'84 Rebel|Karin. Punta Wild Hog y Cañón de Manifest
+'70 Reclaimer|Vapid. Frogswater y Cayo Cimarrón
+Reclaimer|Vapid
+Riata|Vapid
+Sandking XL|Vapid
+Sandking XT|Vapid. Frogswater y bahía Draper
+'81 Walton|Declasse. Punta Wild Hog y Rockridge
+Yosemite 1500|Declasse`)],
+['Sedanes',mk('veh',`
+Animus|Obey
+Asterope GZ|Karin
+Bogan|Bravado
+'07 Buffalo|Bravado
+'19 Buffalo|Bravado
+Chavos XS|Dinka
+'85 Emperor|Albany. Punta Wild Hog y Southside
+'98 Feroci|Karin
+Greta|BF
+'92 Grouse|Willard
+'20 Impaler|Declasse
+'80 Impaler|Declasse. Little Cuba y Millport
+'95 Impaler SZ|Declasse
+Intruder|Karin
+Jugular|Ocelot
+Lowline|Vapid
+'71 Parkland|Declasse
+PMP 700|Schyster
+Primo|Albany. Bahía Draper y pantano de Buckskin
+Raiden|Coil
+Schafter S|Benefactor
+'98 Stanier|Vapid
+Stanier G2|Vapid. Bahía Draper y río Emerald
+Sugoi|Dinka
+'61 Sungrazer|Sirius. Watson Bay y lago Leónida
+Tailgater S|Obey
+Transient|Willard
+V-STR|Albany
+'85 Woodland|Schyster`)],
+['Deportivos',mk('veh',`
+Banshee|Bravado
+Carbonizzare|Grotti
+'88 Comet|Pfister
+Comet S2|Pfister. Decor District y río Leith
+Coquette|Invetero
+Coquette D10|Invetero
+Growler|Pfister. Southside y Ocean Beach
+Kit Car|Reynolds. Capri e isla Casanova
+'64 Mamba GT|Declasse
+Neon|Pfister. Capri y Ocean Beach
+Schafter V12|Benefactor
+'85 Sentinel|Übermacht. Capri y Southside
+Sultan|Emperor`)],
+['Superdeportivos',mk('veh',`
+Cheetah|Grotti
+Emerus|Progen
+Furia|Piccia. Starfish Island y Peacock Estates
+'96 Infernus|Pegassi
+Itali RSX|Grotti
+Tempesta|Pegassi
+Thrax|Truffade
+Vitello|Pegassi. Capri y Starfish Island
+Zorrusso|Granforma. Capri y Tequesta`)],
+['SUV',mk('veh',`
+Aleutian|Vapid
+Allander|Karin
+Astron|Pfister. Decor District e isla Atlantic
+Baller|Gallivanter
+Baller ST-D|Gallivanter
+Cavalcade XL|Albany
+'82 Crawler|Canis
+Dorado|Bravado
+Dubsta|Benefactor
+Granger 3600LX|Declasse
+Granger|Declasse
+Gresley XT|Bravado
+'95 Hellion|Annis
+Jubilee|Buckingham. Bayside e islas de Rialto
+Kamacho|Canis
+Landstalker XL|Dundreary
+Mesa|Canis. Cayo Lento y Decor District
+Montagne|Vapid
+Montagne XL|Vapid
+Rebla GTS|Übermacht
+'70 Riata|Vapid
+Toros|Pegassi. Frogswater y Belville
+XLS|Benefactor`)],
+['Furgonetas',mk('veh',`
+Boxville|Brute. Río Leith y Cayo Lento
+'98 Burrito|Declasse
+'78 Journey|Osprey
+'83 Moocher|Willard
+Rumpo|Vapid. Bahía Draper y Peacock Estates
+Shifter|Vapid. Little Cuba y Punta Wild Hog
+Shuttle|Vapid
+Sojourn|Bravado
+Speedo|Vapid
+Spritz|Benefactor. Río Leith y Cayo Catalán
+'95 Trotter|Willard
+Vivanite|Karin
+'74 Youga|Bravado
+'79 Youga XL|Bravado. Cayo Cimarrón y Ocean Beach`)],
+['Motos, bicis y quads',mk('veh',`
+Aerobike|Grayson y Bahía de Peacock
+Alvino V1|Principe
+Aphid|Bravado
+Avarus|LCC
+BMX|Tuff
+Boomazoom|Maibatsu
+Carbon RS|Nagasaki
+Cliffhanger|Western. Cayo Abismo y Hamlet
+Cruiser|Walter
+Crusher|
+Double-T|Dinka
+Enduro|Dinka
+Erode|Del Perro
+Esskey|
+Fan-E|Shift-E
+FCR 1000|Übermacht
+Lectro|Principe
+LomBike|
+Manchez|Maibatsu
+Nightblade|Western. Cayo Catalán y lago Leónida
+Nimbe|Nagasaki
+Ragno|Taci. Río Leith y Rockridge
+Sanchez|Maibatsu. Cantera Breakwater y Bonanza
+Scorcher|Del Perro. Lago Tallaloko y bahía Gambit
+SFB 1000|Nagasaki. Punta Wild Hog y circuito de Gellhorn
+Sovereign 107|Western
+Street Blazer|Nagasaki. Lago Leónida e islas Saint Attaway
+Verus|Dinka
+Zombie Bobber|Western`)],
+['Barcos y motos de agua',mk('veh',`
+500|
+700 GT|
+Airboat 09|Airgator. Gullet Marsh y bahía de Wetman
+Azure|Seashark
+Bombora|
+Calder|
+Clarion|
+Como|
+Cretacean|
+Dibnah|
+Flatdeck|
+Fortune|
+Hemming|
+Hydroblast|Seashark. Islas Saint Attaway y valle de Pelican
+Kayak|Crest. Bahía Gambit y pantano de Buckskin
+L20S|Lure
+L35P|Lure
+Marquis|Dinka
+Nepa|
+Pontoon|
+Rhode|
+Sea Enchantress|
+Sedna|Seashark. Islas Saint Attaway y río Nehrling
+Shasa|
+Squalo|Shitzu
+Tao|Nagasaki
+Torlan|
+Yakuruna|`)],
+['Aviones y helicópteros',mk('veh',`
+015A|Bottcher
+020|
+300-H|Lapwing
+Crake|Isla Washington y Tequesta
+Dodo|Mammoth. Río Moreau y lago Leónida
+Duster|Bottcher
+Mallard|Lapwing. Waning Sands y Cayo Lince
+Mammatus|Lapwing. Cayos Descalzos y Belville
+Maverick|Bahía de Wetman e isla Penmarch
+Nimbus|Lapwing
+Sea Sparrow|
+Shamal|Buckingham
+Streamer 216-C|Lapwing
+SuperVolito|Central T.H. y Little Cuba
+Swift|Ocean Beach
+Volatus|Buckingham. Lago Tallaloko y Bahía de Peacock`)],
+['Camiones',mk('veh',`
+'97 Benson|Interstate
+Biff|Cartright
+D7700|Declasse
+Guardian TX2|Vapid
+Hauler|Cartright
+Iota|Maibatsu
+MB2-10|Jobuilt
+Mule|Maibatsu
+Packer|MTL
+'81 Phantom Custom|Jobuilt
+Rubble|Jobuilt`)],
+['Servicio',mk('veh',`
+Airtug|HVY
+'82 Caddy|Maibatsu
+Caddy|Maibatsu
+'32 Golfer|Vapid
+Lifta|HVY
+Ripley|Brute
+Taco Van|Brute
+TH42 Telehandler|HVY. Punta Wild Hog y río Nehrling
+'80 Yankee|Interstate`)],
+['Emergencias',mk('veh',`
+Ambulance 90s|Declasse
+Ambulance|Interstate
+Brigade|Hauners
+Garda|
+Police Riot|Brute
+Pumper|MTL
+'99 Stockade|Interstate`)],
+['Militares',mk('veh',`
+APC|Hauners
+Buzzard|
+Cargobob|
+P-996 LAZER|Hauners
+'92 Patriot|Mammoth
+Rhino Tank|Hauners
+Ridgway|Hauners
+Valkyrie|`)],
+['Obra y campo',mk('veh',`
+B3000 Excavator|Dinka
+Bulldozer|HVY
+CR5013|MTL
+Dump|MTL. Frogswater y río Nehrling
+'99 Fieldmaster|Jack Sheepe
+Furrow TC 2350|Stanley`)],
+['Transporte',mk('veh',`
+Airport Bus|Whiffler
+Bus|Whiffler
+Dashound|Whiffler
+Rental Bus|Declasse
+Seacab|
+Taxi|`)]];
+const STD=[
+['Pistolas y revólveres',mk('std',`
+Girardi ES9|700 $. Es la de Jason al empezar
+Klose K17|975 $. Es la de Lucía
+Hawk & Little Morgan|Solo con la Ultimate Edition, desde el capítulo 2
+Scorpio Nipper .38|550 $
+Duke 1922|1.050 $
+Duke Arms Mustang .357|1.800 $
+Hawk & Little .38|1.075 $
+Fairview Kalinga .50|3.100 $
+Girardi ES18|1.550 $
+Klose K17 MCD|1.700 $
+Schlamm DRX|2.100 $
+Wortham WCR1|600 $
+Scorpio Akulus|3.000 $`)],
+['Subfusiles',mk('std',`
+ADB PD-90|3.350 $
+BZI Vatra|1.200 $
+Deever Tech DSG|1.350 $
+Schlamm DW-9|1.750 $
+Vom Feuer VF5|2.325 $
+Vom Feuer VF5C|2.600 $
+Wortham W-10|825 $
+Zhang Wu Type 9|1.100 $`)],
+['Escopetas',mk('std',`
+Fortune & Son Moreland 850|700 $. Más barata, 350 $, en «Equípate»
+Fortune & Son Gorse 425|850 $
+Girardi AZ1200|2.300 $
+Girardi Super400|2.825 $
+Girardi Verro|2.700 $
+Goodwin Comshot 12|3.825 $
+Kozlov KVGA-12|3.650 $
+Mason & Keen Longshot|1.425 $
+Mason & Keen Shortstraw|1.625 $
+Shrewsbury Drifter|1.150 $
+Shrewsbury Hobo|1.325 $`)],
+['Fusiles',mk('std',`
+Hawk & Little Mediator|900 $. Más barato, 450 $, en «Equípate»
+Wortham W-14|1.400 $. Lo sueltan enemigos en la primera misión con tiros
+Duke Arms 556|1.450 $
+ADB FRA|2.900 $
+Hillinger Heathen|2.450 $
+Kozlov Hind|1.700 $
+Kozlov KZ-59|1.250 $
+Vom Feuer VF-G1|3.700 $
+Hillinger M306|2.375 $
+Hillinger M306 TMR|2.550 $. Tras todos los oros en las galerías de tiro`)],
+['Ametralladoras',mk('std',`
+ADB M350|10.000 $. Solo en tiendas ampliadas
+Goodwin LMG 6|Solo en tiendas ampliadas, tras la historia`)],
+['Francotirador',mk('std',`
+Fortune & Son Laird 350|950 $
+Wortham W-22|1.100 $. En tiendas con sección de caza
+Shrewsbury SM-69|1.850 $. Hay uno gratis en Cayo Lento, capítulo 1
+Shrewsbury SMS-01|2.150 $. Tras la novena cacería de Bret
+Fairview FF-SR|2.950 $
+Fairview FF-50|3.975 $`)],
+['Lanzadores',mk('std',`
+Hillinger Boomer|12.000 $. Solo en tiendas ampliadas
+Deever Tech GLR40|15.500 $. Hay uno gratis en un garaje del motel Sunrise, en Tequesta
+Hauners H-AT|16.000 $. Solo en tiendas ampliadas`)],
+['Cuerpo a cuerpo',mk('std',`
+Puño americano|95 $
+Cuchillo de caza|125 $
+Porra|160 $
+Cuchillo de monte|230 $
+Cuchillo de bolsillo|275 $
+Cuchillo de combate|285 $
+Navaja automática|290 $
+Cuchillo de buceo|300 $
+Cuchillo de supervivencia|315 $`)],
+['Explosivos',mk('std',`
+Molotov|75 $
+Granada de fragmentación|140 $
+Bomba adhesiva|185 $
+Granada cegadora|Precio sin publicar`)]];
+const FAU=[
+['Caza',mk('fau',`
+Caimán americano|Grassrivers, Buckskin y lago Leónida
+Caimán americano albino|Raro. Grassrivers y lago Leónida, entre los normales
+Caimán de anteojos|Buckskin y Grassrivers
+Caimán de anteojos albino|Raro. Bajo el puente de la US-82, al oeste de Hamlet
+Oso negro americano|Grassrivers y este de Buckskin
+Cocodrilo americano|Buckskin y costa de Grassrivers
+Zorro rojo americano|Zonas rurales de Kelly y oeste de Millport
+Zorro negro|Raro. Colina al este de la comisaría de Port Gellhorn
+Iguana azul axántica|Rara. Costa y ciudad, donde haya iguanas verdes
+Tortuga de caja|Cayo Lince e isla Draper
+Ganso canadiense|Lago Leónida y este de la isla Draper
+Sapo de caña|Grassrivers y Buckskin
+Serpiente del maíz|Zonas rurales de Kelly y Lummox
+Serpiente de coral oriental|Cayo Ganso y aeródromo de Port Gellhorn
+Conejo de cola de algodón oriental|Casi cualquier zona rural de Kelly y Lummox
+Cascabel diamantina|Oeste de Grassrivers y lago del monte Kalaga
+Ardilla del este|Casi cualquier sitio
+Mofeta moteada oriental|Belpoint, Kelly y Lummox
+Zarigüeya de Gloriana|Belpoint y norte de Waning Sands
+Zorro dorado|Raro. Kelly Sur, al nordeste del bar Hog House
+Zorro gris|Cayo Lince y sudoeste de Emerald Springs
+Iguana verde|Costa de Mariana, Buckskin y Millport
+Tortuga de caja de la costa del golfo|Rara. Cayo Lince, cerca del aeródromo
+Lince negro de Leónida|Raro. Centro de Cayo Lince
+Lince rojo de Leónida|Cayo Lince e islas Saint Attaway
+Pantera negra de Leónida|Rara. Isla al noroeste del parque de caravanas Sunrise
+Pantera de Leónida|Islas al norte y oeste del valle de Pelican
+Boca de algodón de Leónida|Grassrivers, Buckskin y lago Leónida
+Serpiente real de Leónida|Costa de Cayo Lince y norte de Waning Sands
+Pavo silvestre de Leónida|Zonas rurales de Kelly y Lummox
+Pavo silvestre albino|Raro. Bonanza y nordeste de Grayson
+Conejo de los pantanos|Cayo Lento y noroeste de Buckskin
+Pato moteado|Grassrivers, Buckskin y lago Leónida
+Pato moteado mosaico|Raro. Entre los patos moteados
+Varano del Nilo|Grassrivers y Buckskin. Poco común
+Armadillo de nueve bandas|Cantera Breakwater, Kelly y Lummox
+Nutria de río norteamericana|Valle de Pelican y norte del lago Leónida
+Nutria de río albina|Rara. Oeste del puente norte del río Kelly
+Mapache boreal|Casi cualquier sitio
+Mapache boreal albino|Raro. Río Saputka, junto al cruce de la granja Walker
+Coyote boreal|Zonas rurales de Kelly y Lummox
+Coyote boreal negro|Raro. Norte de Watson Bay y cerca de Port Gellhorn
+Coyote boreal plateado|Raro. Marismas entre Watson Bay y Hamlet
+Coipo|Buckskin y este del parque Sunrise
+Ciervo de cola blanca|Casi cualquier zona rural
+Ciervo de cola blanca picazo|Raro. Norte del aeródromo de Grassrivers
+Rata almizclera de cola redonda|Grassrivers, Buckskin y lago Leónida
+Tortuga mordedora|Grassrivers y Buckskin
+Tortuga de caparazón blando|Watson Bay, Buckskin y lago Leónida
+Conejo de cola de algodón moteado|Raro. Entre los conejos normales
+Jabalí|Zonas rurales de tierra firme
+Jabalí moteado|Raro. Orilla del lago Leónida
+Iguana superroja|Muy rara. Donde haya iguanas
+Caimán de pantano único|Pantano de Buckskin, tras la pista de Bret
+Oso negro único|Arboleda rocosa al sur de Hamlet, tras la pista
+Jabalí único|Punta Wild Hog, tras la pista
+Coyote único|Campos al norte de Belville, tras la pista
+Cocodrilo único|Isla entre la bahía de Wetman y el lago Cottonmouth, tras la pista
+Ciervo macho único|Costa al nordeste de Grayson, tras la pista
+Zorro blanco único|Cerca de la granja Howe Dairy, tras la pista
+Pantera única|Belpoint, al oeste de Capri, tras la pista`)],
+['Pesca',mk('fau',`
+Anguila americana|Agua dulce. Emerald Springs
+Paguara|Agua salada. Muelle junto a La Medusa, en Cayo Lento
+Carite atlántico|Agua salada. Costa de Cayo Lento
+Tarpón atlántico|Agua salada. Pecio al este de Cayo Lento Norte
+Machuelo|Agua salada
+Corvina negra|Agua salada
+Mero negro|Agua salada. Islas al sur de Cayo Lento
+Pez sol|Agua dulce
+Ronco amarillo|Agua salada. Islas al sur de Cayo Lento
+Pez de caramelo|Agua dulce
+Bagre de canal|Agua dulce
+Cobia|Agua salada. Islas al sur de Cayo Lento
+Róbalo blanco|Agua salada. Muelle de la playa sur de Cayo Lento
+Barracuda gigante|Agua salada. Pecio al este de Cayo Lento Norte
+Pez limón|Agua salada. Cerca de la casa de Jason
+Morena congrio|Agua salada. Islas al sur de Cayo Lento
+Pez perro|Agua salada. Entre Cayo Lento y Grassrivers
+Erimyzon sucetta|Agua dulce. Emerald Springs y lago Leónida
+Perca americana|Agua dulce. Emerald Springs, Buckskin y lago Leónida
+Catán de Leónida|Agua dulce
+Pluma|Agua salada. Costa junto a la casa de Jason
+Dorado|Agua salada
+Huachinango|Agua salada. Cayo Lince
+Pámpano|Agua salada. Sur de Cayo Lento
+Pez león|Agua salada. Islas al sur de Cayo Lento
+Chopa de vientre colorado|Agua dulce. Emerald Springs
+Lucio americano de aleta roja|Agua dulce
+Serrano de roca|Agua salada. Capri
+Pez de sal|Agua dulce
+Morena moteada|Agua salada. Pecio al este de Cayo Lento Norte
+Pez loro|Agua salada. Sur de Cayo Lento
+Lubina rayada atlántica|Agua salada. Cayo Lince
+Mero tigre|Agua salada. Sur de Cayo Lento
+Atún de aleta amarilla|Agua salada
+Rabirrubia|Agua salada. Sur de Cayo Lento`)],
+['Mamíferos',mk('fau',`
+Cabra alpina|Norte de Emerald Springs
+Caballo cuarto de milla|Asentamiento al este de Emerald Springs
+Tigre de Bengala|Parque de caravanas Sunrise, en Grassrivers
+Murciélago moreno|Thrillbilly Mud Club y monte Kalaga
+Delfín mular|Costa junto a la casa de Jason
+Rata parda|Casi cualquier sitio
+Chimpancé|Parque Sunrise, en Grassrivers, y Southside
+Oveja de la costa del golfo|The Chomp Stop, al este de Buckskin
+Vaca holstein|Noroeste de Emerald Springs
+Ratón doméstico|Cayo Lento, Watson Bay y Ambrosía
+Ballena jorobada|Mar abierto
+Manatí de Leónida|Agua junto a La Medusa, en Cayo Lento, y Emerald Springs
+Orca|Mar abierto
+Cerdo yorkshire americano|The Chomp Stop y Watson Bay
+Macaco Rhesus|Recintos de animales y misiones
+Delfín común|Mar abierto
+Cachalote|Mar abierto
+Capuchino cariblanco|Southside`)],
+['Perros y gatos',mk('fau',`
+Gato americano de pelo corto|Tiendas de Cayo Lento y almacén June, en Port Gellhorn
+Gato balinés|Tiendas de Cayo Lento
+Gato bengalí|Ciudades y pueblos
+Gato atigrado marmolado|Ciudades y pueblos
+Gato bombay|Estación de tren de Capri
+Longhair de Bullworth|Ciudades y pueblos
+Gato calicó|Motel de Port Gellhorn
+Longhair chocolate|Ciudades y pueblos
+Longhair crema|Ciudades y pueblos
+Longhair naranja|Garaje de Moses, en Port Gellhorn
+Gato atigrado naranja|Motel de Port Gellhorn
+Gato atigrado gris|Ciudades y pueblos
+Gato persa|Port Gellhorn
+Gato ragdoll|Ciudades y pueblos
+Gato atigrado pelirrojo|Port Gellhorn
+Gato azul ruso|Ciudades y pueblos
+Gato atigrado clásico|Port Gellhorn
+Pitbull terrier americano|Port Gellhorn y playa de Cayo Lento
+Foxhound americano|Port Gellhorn y este del Rusty Anchor
+Pastor australiano|Ciudades y pueblos
+Malinois belga|Vice City
+Border collie|Port Gellhorn y Cayo Ganso
+Bóxer|Vice City
+Catahoula|Port Gellhorn
+Chihuahua|Motel La Cascara, en Port Gellhorn
+Dóberman pinscher|Parque Sunrise, en Grassrivers
+Bulldog francés|Muelle de Brian, en Cayo Lento
+Pastor alemán|Motel La Cascara y Cayo Ganso
+Perro de Gloriana|Port Gellhorn y Cayo Ganso
+Labrador retriever|Playa de Cayo Lento
+Bichón maltés|Bahía de Peacock, Vice Beach y Capri
+Rottweiler|Port Gellhorn y Watson Bay
+Caniche|Waning Sands, Washington Beach y Decor District
+Yorkshire terrier|Cayo Ganso y caravana de Dunk`)],
+['Reptiles y anfibios',mk('fau',`
+Rana toro americana|Buckskin y lago Leónida
+Tortuga terrestre de Leónida|Belpoint y norte de Waning Sands
+Rana arborícola verde|Grassrivers
+Tortuga verde|Islas al sur de Cayo Lento
+Rana leopardo meridional|Grassrivers, Buckskin y lago Leónida
+Sapo meridional|Este de Watson Bay, Buckskin y lago Leónida`)],
+['Aves',mk('fau',`
+Anhinga americana|Grassrivers y Buckskin
+Lechuza común americana|Huerto de Farmer Scrumpy
+Cuervo americano|Casi cualquier zona urbana
+Flamenco del Caribe|Lago del oeste de Cayo Lento
+Jilguero americano|Monte Kalaga y Kelly rural
+Pato de Pekín|Huerto de Farmer Scrumpy
+Petirrojo americano|Monte Kalaga y Kelly rural
+Ibis blanco americano|Isla Draper y Cayo Lento
+Pelícano blanco americano|Buckskin y Cayo Lento
+Águila calva|Jaula tras la licorería de Cayo Lento, junto al Pay 'n' Spray
+Carbonero cabecinegro|Monte Kalaga y noroeste de Emerald Springs
+Buitre negro americano|Zona de caza de Gellhorn y monte Kalaga
+Arrendajo azul|Cerca de la casa de Jason
+Guacamayo azul y amarillo|Centro de visitantes de Grassrivers
+Pagaza piquirroja|Costa junto a la casa de Jason
+Colimbo común|Río Kelly y Grassrivers
+Caracara quebrantahuesos|Playa de Watson Bay
+Gallina cubalaya|Suelta por todo Cayo Lento
+Cormorán orejudo|Costa de Cayo Lento
+Pelícano pardo|Casi cualquier costa
+Búho americano|Watson Bay, de noche, y circuito de Gellhorn
+Morito común|Ríos Saputka y Kelly
+Águila real|Cumbre del monte Kalaga
+Garza azulada|Buckskin y Cayo Lento
+Garceta grande|Buckskin y Cayo Ganso
+Gaviota argéntea|Casi cualquier costa
+Camachuelo mexicano|Port Gellhorn y todo Lummox
+Gorrión común|Casi cualquier zona urbana
+Pavo real azul|Centro de visitantes de Grassrivers
+Chorlitejo culirrojo|Lago al oeste del aeródromo de Grassrivers
+Gaviota reidora americana|Casi cualquier costa
+Gallina livornesa|Parque Sunrise, en Grassrivers
+Fragata real|Valle de Pelican
+Cotorra argentina|Jaula tras la licorería de Cayo Lento
+Turpial|Todo Lummox y Cayo Lento
+Cardenal norteño|Todo Lummox y Kelly rural
+Alcatraz atlántico|Todo Lummox y Cayo Ganso
+Sinsonte norteño|Todo Cayo Lento
+Turpial castaño|Huerto de Farmer Scrumpy
+Halcón peregrino|Port Gellhorn y Cayo Lento
+Calamoncillo americano|Sur de Buckskin y Grassrivers
+Carpintero de Carolina|Cerca de la casa de Jason
+Carpintero de cresta roja|Oeste de Millport
+Loro tamaulipeco|Jaula tras la licorería de Cayo Lento
+Busardo hombrorrojo|Puente al norte de Watson Bay
+Busardo colirrojo|Grassrivers y valle de Farmer Scrumpy
+Paloma bravía|Watson Bay y casi cualquier ciudad
+Espátula rosada|Grassrivers y Buckskin
+Correlimos tridáctilo|Playa sur de Cayo Lento
+Guacamayo rojo|Jaula tras la licorería de Cayo Lento
+Chara de los matorrales|Belpoint
+Turpial pechimanchado|Cumbre del monte Kalaga
+Andarríos maculado|Cayo Ganso y sur de Buckskin
+Garceta tricolor|Grassrivers
+Cisne trompetero|Lago al sur de la estación de Capri
+Aura gallipavo|Isla al oeste del valle de Pelican
+Águila pescadora|Costa junto a la casa de Jason
+Grulla americana|Grassrivers y Buckskin
+Tántalo americano|Grassrivers y Buckskin
+Cacatúa de cresta amarilla|Vice City y Cayo Catalán`)],
+['Acuáticos',mk('fau',`
+Atún rojo atlántico|Mar abierto
+Mero guasa|Islas al sur de Cayo Lento
+Pez vela del Atlántico|Mar abierto
+Raya látigo de espina|Agua al sur de Cayo Lento
+Tiburón de puntas negras|Islas al sur de Cayo Lento
+Cangrejo azul terrestre|Playas de Cayo Lento
+Tiburón toro|Mar
+Manta gigante|Sudeste de la isla del puerto de Cayo Lento
+Tiburón martillo gigante|Islas al sur de Cayo Lento
+Carpa koi|Huerto de Farmer Scrumpy
+Cangrejo moro|Costa de Belpoint
+Medusa común|Primera misión de buceo
+Pez espada|Mar abierto
+Tiburón nodriza|Mar
+Carabela portuguesa|Mar
+Raya jaspeada|Islas al sur de Cayo Lento
+Tiburón tigre|Primera misión de buceo
+Damisela de cola amarilla|Islas al sur de Cayo Lento`)],
+['Otros',mk('fau',`
+Gato patriota|Casa al este de Lummox
+Chihuahua vaquero|Entrada de Frontier Adventure Golf, en Waning Sands
+Pitón de Birmania|Rara. Zona de caza de Gellhorn y sur de Grayson
+Bulldog alienígena|Casa con una nave espacial, en Ambrosía
+Labrador pintarrajeado|Casa de fiestas al sudeste de Cayo Lento
+Caniche diva|Peluquería Onyx, en Decor District
+Dodo|Parque de Emerald Springs, en la secundaria del dodo
+Caniche arcoíris|Vice Beach, con un hombre de traje rosa
+Gertrudis|Patio de Coconut Cove Drive, en Mariana
+Karkinos|Isla de la bahía de Wetman, tras el puesto de Grassrivers
+Mapache vestido|Encuentro al azar en Cayo Lento, con una mujer
+Cerda con vestido rosa|Encuentro al azar en Port Gellhorn
+Gómez|Gato negro cerca de la tienda de cebos de Grayson
+Gata con gorrito|Bloque de pisos de Little Cuba
+Cocodrilo mutante|Estanque al sur del lago Cottonmouth
+Pelícano mutante|Balsas de la central T.H.
+Gaviota mutante|Sobre las balsas de la central T.H.
+Pato moteado mutante|Lago contaminado, junto al valle de Pelican
+Oso polar|Encuentro al azar: camión cerca del aeropuerto
+Caniche festivo|Casa de Navidad, en Cayo Lento
+Caniche policía|Sin sitio fijo publicado
+Maltés con melena|Vice Beach
+Mapache de las barras y estrellas|Ambrosía`)]];
+const grN=g=>g.reduce((s,x)=>s+has(x[1]),0),grD=g=>g.map(([t,a])=>det(t,()=>has(a),a.length,ck(a))).join('');
 const GOLPES=[OPS,BAN,BAG,BOV,PRS,SMG];
 const UNI=mk('uni',`
 Emerus Purple Drank|Almacenaje y logística Chatfield
@@ -1918,11 +2984,11 @@ const REQ=[
 ['Locales de minigolf',2,3,old('locales-de-minigolf',()=>has(GOL)),'','','actividades'],
 ['Canastas de baloncesto',90,100,old('canastas-de-baloncesto',()=>sum(CAN)),'','','actividades'],
 ['Contrarrelojes con dron',42,42,old('contrarrelojes-con-dron',()=>sum(DRO)),'','','actividades'],
-['Acrobacias',300,397,old('acrobacias',()=>sum(ACR)),'','','actividades'],
+['Acrobacias',300,397,old('acrobacias',()=>acrT()),'','','actividades'],
 ['Target Decks de Bret',15,15,0,V+'misiones-de-bret-vogel'],
-['Vehículos escaneados',200,277,0,V+'vehiculos'],
-['Armas escaneadas',50,66,0,V+'armas'],
-['Animales escaneados',100,255,0,V+'animales']
+['Vehículos escaneados',200,277,old('vehiculos-escaneados',()=>grN(VEH)),'','','enciclopedia'],
+['Armas conseguidas',50,66,old('armas-escaneadas',()=>grN(STD)),'','','enciclopedia'],
+['Animales estudiados',100,255,old('animales-escaneados',()=>grN(FAU)),'','','enciclopedia']
 ].map(([n,goal,tot,auto,u,step,to])=>({id:'req-'+slug(n),n,goal,max:tot,auto,u,step:step||1,to}));
 const val=r=>r.auto?r.auto():get(r.id);
 const pct=()=>{const p=REQ.reduce((s,r)=>s+Math.min(val(r)/r.goal,1),0)/REQ.length*100;return p>=100?100:Math.floor(p*10)/10};
@@ -1946,13 +3012,13 @@ const curCap=()=>{const i=CAPS.findIndex(c=>c.m.some(m=>!on(m.id)));return i<0?4
 /* ---------- VISTAS ---------- */
 const VI={
 inicio:['Inicio',()=>{const c=CAPS[curCap()],n=c.m.find(m=>!on(m.id)),isStop=n&&n.n===c.stop,left=c.pre.filter(p=>!on(p.id)).length;const p=pct();
-const S1=[['zonas','Por zonas',ZS.filter(z=>z.i.length&&zn(z)>=zt(z)).length,ZS.filter(z=>z.i.length).length,'zonas completas'],['ruta','Ruta paso a paso',has(MIS)+has(SEC),MIS.length+SEC.length,'misiones y secundarias'],['coleccion','Coleccionables',has(SUB)+has(REV)+has(MJ)+has(ML)+has(BOT)+has(INT)+has(JAS)+has(REL)+has(LUC)+has(TAT)+has(LIS)+sum(KEN)+croT()+waiN()+has(MUR)+sum(AHO)+sum(FLA)+sum(OTR),SUB.length+REV.length+18+6+INT.length+JAS.length+REL.length+LUC.length+TAT.length+LIS.length+max(KEN)+max(CRO)+108+5+112+max(FLA)+max(OTR),'piezas'],['armas','Armas únicas',has(ARMAS),ARMAS.length,'armas'],['secretos','Huevos de Pascua',has(EGG)+has(ANI),EGG.length+ANI.length,'secretos'],['desafios','Desafíos',has(DESA),80,'desafíos'],['actividades','Actividades',sum(CAR)+has(DCA)+sum(TIR)+sum(DRO)+sum(CAN)+has(BIL)+has(GOL)+has(ARC)+sum(ACR),648,'pruebas'],['vehiculos','Vehículos y garajes',has(RAN)+has(GAR)+has(UNI)+has(WYM),RAN.length+GAR.length+UNI.length+WYM.length,'coches y garajes'],['atracos','Atracos y operaciones',GOLPES.reduce((s,a)=>s+has(a),0),112,'golpes'],['trofeos','Trofeos',has(TRF),TRF.length,'trofeos']];
+const S1=[['zonas','Por zonas',ZS.filter(z=>z.i.length&&zn(z)>=zt(z)).length,ZS.filter(z=>z.i.length).length,'zonas completas'],['ruta','Ruta paso a paso',has(MIS)+has(SEC),MIS.length+SEC.length,'misiones y secundarias'],['coleccion','Coleccionables',has(SUB)+has(REV)+has(MJ)+has(ML)+has(BOT)+has(INT)+has(JAS)+has(REL)+has(LUC)+has(TAT)+has(LIS)+sum(KEN)+croT()+waiN()+has(MUR)+sum(AHO)+sum(FLA)+sum(OTR),SUB.length+REV.length+18+6+INT.length+JAS.length+REL.length+LUC.length+TAT.length+LIS.length+max(KEN)+max(CRO)+108+5+112+max(FLA)+max(OTR),'piezas'],['armas','Armas únicas',has(ARMAS),ARMAS.length,'armas'],['secretos','Huevos de Pascua',has(EGG)+has(ANI),EGG.length+ANI.length,'secretos'],['desafios','Desafíos',has(DESA),80,'desafíos'],['actividades','Actividades',sum(CAR)+has(DCA)+sum(TIR)+sum(DRO)+sum(CAN)+has(BIL)+has(GOL)+has(ARC)+acrT(),648,'pruebas'],['vehiculos','Vehículos y garajes',has(RAN)+has(GAR)+has(UNI)+has(WYM),RAN.length+GAR.length+UNI.length+WYM.length,'coches y garajes'],['atracos','Atracos y operaciones',GOLPES.reduce((s,a)=>s+has(a),0),112,'golpes'],['trofeos','Trofeos',has(TRF),TRF.length,'trofeos']];
 return `<div class="two"><div><h2>Tu progreso</h2><div class="big">${nf(p)} %</div>${bar(p,100)}<p class="src">Media de los ${REQ.length} requisitos del 100 %. Es orientativa: la cifra oficial sale en el juego al acabar la historia.</p></div>
 <div class="next">${n?`<h3>Siguiente paso</h3><p>Capítulo ${c.n}: <b>${esc(n.n)}</b></p>${n.k?.length?fk(n):''}${isStop&&left?`<p><b>Para antes: te quedan ${left} cosas que hacer en este capítulo.</b></p>`:''}<p><a href="#ruta" data-jump="${isStop&&left?'antes':n.id}">Abrir la ruta</a> &nbsp; ${link(n.u,'Cómo se hace')}</p>`:'<h3>Historia completada</h3><p><a href="#cien">Mira qué te falta para el 100 %</a></p>'}</div></div>
 <section><h2>Secciones</h2><div class="sec">${S1.map(([h,t,d,x,w])=>`<a href="#${h}"><b>${t}</b>${bar(d,x)}<span>${nf(d)} de ${nf(x)} ${w}</span></a>`).join('')}</div></section>
 <section><h2>Para el mejor final, desde el principio</h2><ul class="l"><li><div class="x"><b>Mata lo menos posible</b><small>El perfil debe quedar en Profesional o Reincidente. Dispara a piernas o manos.</small></div></li><li><div class="x"><b>Cuida la relación de Jason y Lucía</b><small>Contesta a los mensajes y haz planes juntos. Al terminar el juego ya no cambia.</small></div></li><li><div class="x"><b>Ahorra 2.000.000 $ en la cuenta familiar</b><small>El límite sube por capítulos: 5.000, 95.000, 500.000 y 1.000.000 $ en los cuatro primeros.</small></div></li></ul><p class="src">${link(V+'finales','Finales en Vandal')} (con spoilers)</p></section>
 <section><h2>Cómo usarla sin perderte nada</h2><ul class="l"><li><div class="x"><b>Sigue la ruta en orden</b><small>Marca cada misión. Lo que solo se consigue en ella sale escrito debajo.</small></div></li><li><div class="x"><b>Párate en los bloques rosas</b><small>Están justo antes de la misión que cierra cada capítulo.</small></div></li><li><div class="x"><b>Deja los trucos para otra partida</b><small>Si los activas, dejas de conseguir trofeos.</small></div></li></ul></section>`}],
-ruta:['Ruta',()=>{const c=CAPS[cap];return `<h2>Capítulo ${c.n}. ${c.t}</h2><p>${c.lose}</p>${tog()}
+ruta:['Ruta',()=>{const c=CAPS[cap];return `<h2>Capítulo ${c.n}. ${c.t}</h2><p>${c.lose}</p><details class="ps" style="margin:0 0 12px"><summary>Si te atascas en una misión</summary><ul><li>En los ajustes, dentro del apartado de juego, hay una opción de combate accesible: los enemigos aguantan menos y te hacen menos daño.</li><li>Ahí mismo puedes reducir los daños del coche.</li><li>También hay una opción para simplificar los minijuegos.</li><li>En pausa, en el panel de la misión, puedes reintentar el punto de control o reiniciarla entera.</li><li>Tras varios fallos seguidos, la pantalla de misión fallida te deja saltar el tramo: Cuadrado en PS5, X en Xbox.</li></ul></details>${tog()}
 ${c.mid?`<div class="warn"><h3>Solo se consiguen en su momento</h3><p>No esperan al final del capítulo. Míralos antes de empezar.</p>${ck(c.mid)}</div>`:''}<div class="two"><div><h3>Historia</h3><ul class="l">${c.m.map(m=>(m.n===c.stop?`</ul><div class="warn" id="antes"><h3>Antes de seguir</h3><p>${c.stopt||`«${esc(m.n)}» cierra el capítulo. Haz esto primero:`}</p>${ck(c.pre)}</div><ul class="l">`:'')+li(m)).join('')}</ul></div>
 <div><h3>Secundarias y opcionales</h3>${c.wait?`<p class="src">${c.wait}</p>`:''}${c.s.length?ck(c.s):'<p>No hay secundarias propias registradas en este capítulo.</p>'}</div></div>
 <div class="row">${cap?`<button data-cap="${cap-1}">Capítulo anterior</button>`:''}${cap<4?`<button data-cap="${cap+1}">Capítulo siguiente</button>`:''}</div>`}],
@@ -1976,6 +3042,10 @@ ${det('Murales de 1010',()=>has(MUR),5,ck(MUR),'Tras «A elección del repartido
 ${det('Arte urbano de Ahol',()=>sum(AHO),112,cc(AHO),'Basura pintada por las calles de Vice City. Se escanea con WAiNK. Con las 112 consigues un coche y un garaje. No cuentan para el 100 %. El punto exacto de cada una está solo en los mapas de Vandal.',V+'arte-urbano-de-ahol')}
 ${det('Relojes sin publicar',()=>sum(OTR),max(OTR),cc(OTR))}`],
 armas:['Armas únicas',()=>`<h2>Armas únicas</h2><p>Cuatro solo se pueden coger en su misión. El resto se recupera en un armario armero una vez conseguido.</p>${tog()}<div class="two">${ARM.map(([t,a])=>`<div><h3>${t}</h3>${ck(a)}</div>`).join('')}</div><p class="src">Muchos de estos lugares son operaciones ilegales: su zona y su código están en <a href="#atracos">Atracos</a>. ${link(V+'variantes','Lista original en Vandal')}</p>`],
+enciclopedia:['Vehículos, armas y animales',()=>`<h2>Vehículos, armas y animales</h2><p>Para el 100 % necesitas 200 vehículos, 50 armas y 100 animales, los que quieras. El juego lleva su propia cuenta en el menú de progreso; esta lista te dice qué te falta.</p>${tog()}
+${det('Vehículos',()=>grN(VEH),277,grD(VEH),'Cuentan los modelos normales, no las variantes llamativas. Mantén la cruceta arriba para abrir WAiNK, apunta y mantén R1 o RB: no hace falta robarlos. La app llega en «Atención no deseada», capítulo 1. Solo hay 157 coches, así que necesitas al menos 43 de otro tipo. Ve al aeropuerto, a los puertos deportivos y a la base de Mile Zero. Las zonas son donde más se han visto, no sitios fijos.')}
+${det('Armas',()=>grN(STD),66,grD(STD),'No se escanean: basta con tenerla una vez, comprada o recogida de un enemigo. Casi todas se venden en Ammu-Nation; Big Shots, en Hamlet, tiene la mayoría. Algunas se desbloquean al comprar otras.')}
+${det('Animales',()=>grN(FAU),255,grD(FAU),'Se estudian mirándolos, sin cazarlos. Tras «Día de pesca» tienes prismáticos: apunta y mantén R1 o RB. Los submarinos, buceando. Perros, gatos, peces y pájaros cuentan por separado. Los sitios son donde es más fácil verlos.',V+'animales')}`],
 secretos:['Huevos de Pascua',()=>`<h2>Huevos de Pascua</h2><p>Empieza por la abducción, desde el capítulo 2: mejora a los personajes para siempre. Toca «Ver pasos» en cada uno.</p>${tog()}${ck(EGG)}<section><h2>Animales únicos</h2><p>Hay 8 y no son necesarios para el 100 %. Vandal solo detalla dos por ahora. Los de Snapmatic desaparecen si llueve.</p>${ck(ANI)}<h3 style="margin-top:26px">Lista de caza de Bret</h3><p>Empieza tras «Cazado por veteranos». Mata de un disparo y lleva la pieza al matadero. Con mal tiempo salen menos animales.</p>${ck(BRE)}</section>`],
 desafios:['Desafíos',()=>`<h2>Desafíos</h2><p>Con 50 consigues el trofeo «Una cosa más» y con 70 cumples el 100 %. En los de crimen, casi siempre sin morir ni ser arrestado.</p>${tog()}${DES.map(([t,a])=>det(t,()=>has(a),10,ck(a))).join('')}`],
 atracos:['Atracos',()=>`<h2>Atracos y operaciones</h2><p>Los atracos y las operaciones cuentan para el 100 %. En el juego los ves en el mapa, dentro de «Atracos».</p>${tog()}
@@ -2021,7 +3091,7 @@ ${det('Canastas de baloncesto',()=>sum(CAN),100,cc(CAN),'Necesitas 90. A las de 
 ${det('Rivales de billar',()=>has(BIL),7,ck(BIL),'Necesitas 5. Apunta al rival para retarlo.',V+'rivales-del-billar')}
 ${det('Minigolf',()=>has(GOL),3,ck(GOL),'Necesitas 2. Completa todos los hoyos con cualquier puntuación.',V+'campos-de-golf-y-minigolf')}
 ${det('Videojuegos arcade',()=>has(ARC),4,ck(ARC),'Basta con probar cada uno una vez.',V+'videojuegos-arcade')}
-${det('Acrobacias',()=>sum(ACR),397,cc(ACR),'Necesitas 300, y 250 para el trofeo. Para puentes y vuelos a cuchillo, la mejor avioneta es la Lapwing Mallard: búscala en la pista al sur de Hamlet o en Waning Sands.',V+'saltos-acrobaticos')}`],
+${det('Acrobacias',()=>acrT(),397,ACR.map(c=>det(c.n.replace('Vuelos bajo puentes','Puentes'),()=>acrN(c),c.max,ck(ACS[c.id]))).join(''),'Necesitas 300, y 250 para el trofeo. Te da igual cuáles, así que empieza por las que te pillen de paso. Los nombres están en inglés porque así salen en las listas consultadas; guíate por la zona. Cada salto trae un reto en el mapa, pero es opcional. A los saltos base se llega en ascensor desde la planta baja del edificio, casi siempre: busca los dos conos. Para puentes y vuelos a cuchillo, la mejor avioneta es la Lapwing Mallard: búscala en la pista al sur de Hamlet o en Waning Sands.',V+'saltos-acrobaticos')}`],
 vehiculos:['Vehículos',()=>`<h2>Vehículos y garajes</h2>${tog()}<div class="two"><div><h3>Lista de deseos de Randy</h3><p>Entrégalos en perfecto estado para ganar hasta 10.000 $ extra. Si un coche no aparece, aléjate en taxi y vuelve.</p>${ck(RAN)}</div><div><h3>Garajes</h3><p>Los de compra salen en la app Vice City Real Estate, tras robar dos vehículos para Moses.</p>${ck(GAR)}</div><div><h3>Vehículos únicos</h3><p>Muchos son variantes: si vendes o pierdes una, no vuelve. Guárdalos en un garaje.</p>${ck(UNI)}</div><div><h3>Clásicos de Wyman</h3><p>Solo con la Ultimate Edition, tras «Paletos sobre ruedas». Cada restauración cuesta 1.500 $. Según algunos jugadores, dejan de estar disponibles pasado el capítulo 4.</p>${ck(WYM)}</div></div>`],
 codigos:['Trucos y códigos',()=>`<h2>Cajas fuertes y contraseñas</h2><p>Los códigos de tiendas y bancos son aleatorios: amenaza al empleado o busca una nota.</p><ul class="l">${COD.map(([n,k])=>`<li><div class="x"><b>${esc(n)}</b></div><span class="k" style="letter-spacing:1px">${esc(k)}</span></li>`).join('')}</ul>
 <section><h2>Trucos</h2><div class="warn"><h3>Desactivan los trofeos</h3><p>Guarda antes o úsalos en una partida aparte.</p></div><p>Abre el móvil con la cruceta arriba, mantén L1 + R1 (PS5) o LB + RB (Xbox) y marca la secuencia. No funcionan durante una misión.</p><div class="two">${TRU.map(([t,a])=>`<div><h3>${t}</h3><ul class="l">${a.map(([n,k,r])=>`<li><div class="x"><b>${esc(n)}</b><div class="k" role="img" aria-label="${words(k)}">${arrows(k)}</div><small>Se desbloquea: ${esc(r)}</small></div></li>`).join('')}</ul></div>`).join('')}</div><p class="src">Los demás trucos siguen sin código confirmado. ${link(J+'trucos-gta-6-para-ps5-xbox-series-x-s-todos-codigos-secretos','3DJuegos')} y ${link(X+'trucos-gta-6-para-ps5-xbox-series','Vidaextra')} los van actualizando.</p></section>`],
@@ -2029,8 +3099,8 @@ cien:['100 %',()=>`<h2>Requisitos del 100 %</h2><p>Los que ya marcas en otras se
 notas:['Notas',()=>`<h2>Mis notas</h2><p>Se guardan solas mientras escribes.</p><textarea id="notas" data-id="notas" aria-label="Mis notas">${esc(get('notas')||'')}</textarea><section><h2>Pasar mi progreso a otro sitio</h2><p>Copia tu progreso aquí, abre la guía en el otro sitio y pégalo en este mismo apartado. Si algo está en los dos, se queda lo más reciente.</p><div class="row"><button id="exp">Copiar mi progreso</button><button id="down">Guardar copia en un archivo</button><label class="chip" for="up" style="cursor:pointer">Cargar una copia</label><input type="file" id="up" accept=".json,application/json" style="position:absolute;width:1px;height:1px;opacity:0"></div><p><label for="imp">Pega aquí el progreso copiado</label></p><textarea id="imp" style="min-height:90px"></textarea><div class="row"><button id="impb">Importar progreso</button></div><p id="impm" role="status"></p></section><section><h2>Empezar de cero</h2><p>Borra todas las marcas y contadores. Las notas se quedan.</p><div class="row"><button id="rst">Borrar mi progreso</button></div></section>`]
 };
 const ALL=[...CAPS.flatMap(c=>[...c.m.map(i=>[i,'Capítulo '+c.n]),...(c.mid||[]).map(i=>[i,'Se pierde, cap. '+c.n]),...c.pre.map(i=>[i,'Antes de acabar el cap. '+c.n]),...c.s.map(i=>[i,'Secundaria, cap. '+c.n])]),
-...CRO.flatMap(c=>(CS[c.id]||[]).map(i=>[i,'Cromo, '+c.n])),...[[SUB,'Submarino'],[REV,'Revista'],[MJ,'Meditación, Jason'],[ML,'Meditación, Lucía'],[BOT,'Botella'],[INT,'Intercambio de libros'],[REL,'Reloj'],[JAS,'Estilo de Jason'],[WK.flatMap(w=>w[2]),'WAiNK'],[MUR,'Mural de 1010'],[BRE,'Caza de Bret'],[DCA,'Desafío de carreras'],[OPS,'Operación ilegal'],[BAN,'Banco'],[BAG,'Banco grande'],[BOV,'Cámara acorazada'],[PRS,'Préstamos'],[EMP,'Casa de empeño'],[JOY,'Joyería'],[TIE,'Tienda'],[LAB,'Laboratorio'],[UNI,'Vehículo único'],[WYM,'Clásico de Wyman'],[TRF,'Trofeo'],[ARC,'Arcade'],[BIL,'Billar'],[GOL,'Minigolf'],[LUC,'Estilo de Lucía'],[TAT,'Tatuaje'],[LIS,'Lista de reproducción'],[ARMAS,'Arma única'],[EGG,'Huevo de Pascua'],[ANI,'Animal único'],[DESA,'Desafío'],[RAN,'Coche de Randy'],[GAR,'Garaje']].flatMap(([a,t])=>a.map(i=>[i,t]))];
-const CNT=[[KEN,'Tesoro'],[CRO.filter(c=>!CS[c.id]),'Cromos'],[AHO,'Arte de Ahol'],[CAR,'Carreras'],[TIR,'Tiro'],[CAN,'Canastas'],[DRO,'Drones'],[ACR,'Acrobacias'],[FLA,'Flamencos'],[OTR,'Colección']].flatMap(([a,t])=>a.map(i=>[i,t]));
+...CRO.flatMap(c=>(CS[c.id]||[]).map(i=>[i,'Cromo, '+c.n])),...[[SUB,'Submarino'],[REV,'Revista'],[MJ,'Meditación, Jason'],[ML,'Meditación, Lucía'],[BOT,'Botella'],[INT,'Intercambio de libros'],[REL,'Reloj'],[JAS,'Estilo de Jason'],[WK.flatMap(w=>w[2]),'WAiNK'],[MUR,'Mural de 1010'],[BRE,'Caza de Bret'],[DCA,'Desafío de carreras'],[OPS,'Operación ilegal'],[BAN,'Banco'],[BAG,'Banco grande'],[BOV,'Cámara acorazada'],[PRS,'Préstamos'],[EMP,'Casa de empeño'],[JOY,'Joyería'],[TIE,'Tienda'],[LAB,'Laboratorio'],...ACR.map(c=>[ACS[c.id],c.n]),...VEH.map(x=>[x[1],'Vehículo, '+x[0]]),...STD.map(x=>[x[1],'Arma, '+x[0]]),...FAU.map(x=>[x[1],'Animal, '+x[0]]),[UNI,'Vehículo único'],[WYM,'Clásico de Wyman'],[TRF,'Trofeo'],[ARC,'Arcade'],[BIL,'Billar'],[GOL,'Minigolf'],[LUC,'Estilo de Lucía'],[TAT,'Tatuaje'],[LIS,'Lista de reproducción'],[ARMAS,'Arma única'],[EGG,'Huevo de Pascua'],[ANI,'Animal único'],[DESA,'Desafío'],[RAN,'Coche de Randy'],[GAR,'Garaje']].flatMap(([a,t])=>a.map(i=>[i,t]))];
+const CNT=[[KEN,'Tesoro'],[CRO.filter(c=>!CS[c.id]),'Cromos'],[AHO,'Arte de Ahol'],[CAR,'Carreras'],[TIR,'Tiro'],[CAN,'Canastas'],[DRO,'Drones'],[FLA,'Flamencos'],[OTR,'Colección']].flatMap(([a,t])=>a.map(i=>[i,t]));
 /* ---------- ZONAS: nombre|lugares que también cuentan (sin tildes, regex) ---------- */
 const ZON=[['Condado de Mariana',`Cayo Lento|casa de jason|dolphin drive|rusty anchor|torre de badger|cayo lento
 Cayo Corsario
@@ -2153,14 +3223,14 @@ ope-laboratorio-de-ocean-beach|Ocean Beach
 we-monumento-de-blanco|Islas de Rialto`).forEach(([i,...z])=>FIJ[i]=ZS.filter(x=>z.includes(x.n)));
 const zonasDe=(n,d,id)=>{if(FIJ[id])return FIJ[id];const m=t=>{t=nz(t||'');const o=[];for(const z of ZS){const q=t.replace(z.re,' ');if(q!==t){o.push(z);t=q}}return o};
 const f=(d||'').indexOf(':');let o=f>0?m(d.slice(0,f)):[];if(!o.length)o=m(d);if(!o.length)o=m(n);return o};
-const TIP=['Cromos','WAiNK','Flamencos','Revistas y libros','Intercambios de libros','Submarinos','Meditaciones','Botellas','Tesoros','Relojes','Estilos de Jason','Estilos de Lucía','Tatuajes','Listas de reproducción','Murales de 1010','Armas únicas','Operaciones ilegales','Bancos','Préstamos rápidos','Empeños y joyerías','Tiendas','Laboratorios','Huevos de Pascua','Animales','Secundarias','Coches de Randy','Vehículos únicos','Garajes','Drones','Billar','Minigolf','Tiro','Carreras','Desafíos de carreras'];
-[...Object.entries(CS).map(([k,a])=>[a,'Cromos',CRO.find(c=>c.id===k).n]),[WK.flatMap(w=>w[2]),'WAiNK'],[FLA,'Flamencos'],[REV,'Revistas y libros'],[INT,'Intercambios de libros'],[SUB,'Submarinos'],[MJ,'Meditaciones','Jason'],[ML,'Meditaciones','Lucía'],[BOT.map(i=>({...i,z:'Cayos Descalzos'})),'Botellas'],[KEN,'Tesoros'],[REL,'Relojes'],[JAS,'Estilos de Jason'],[LUC,'Estilos de Lucía'],[TAT,'Tatuajes'],[LIS,'Listas de reproducción'],[MUR,'Murales de 1010'],[ARMAS,'Armas únicas'],[OPS,'Operaciones ilegales'],[BAN,'Bancos'],[BAG,'Bancos','Grande'],[BOV,'Bancos','Cámara acorazada'],[PRS,'Préstamos rápidos'],[EMP,'Empeños y joyerías'],[JOY,'Empeños y joyerías'],[TIE,'Tiendas'],[LAB,'Laboratorios'],[EGG,'Huevos de Pascua'],[ANI,'Animales'],[SEC,'Secundarias'],[RAN,'Coches de Randy'],[UNI,'Vehículos únicos'],[GAR,'Garajes'],[DRO.map(i=>({...i,z:i.n})),'Drones'],[BIL,'Billar'],[GOL,'Minigolf'],[TIR,'Tiro'],[CAR,'Carreras'],[DCA,'Desafíos de carreras']]
+const TIP=['Cromos','WAiNK','Flamencos','Revistas y libros','Intercambios de libros','Submarinos','Meditaciones','Botellas','Tesoros','Relojes','Estilos de Jason','Estilos de Lucía','Tatuajes','Listas de reproducción','Murales de 1010','Armas únicas','Operaciones ilegales','Bancos','Préstamos rápidos','Empeños y joyerías','Tiendas','Laboratorios','Huevos de Pascua','Animales','Secundarias','Coches de Randy','Vehículos únicos','Garajes','Acrobacias','Drones','Billar','Minigolf','Tiro','Carreras','Desafíos de carreras'];
+[...Object.entries(CS).map(([k,a])=>[a,'Cromos',CRO.find(c=>c.id===k).n]),[WK.flatMap(w=>w[2]),'WAiNK'],[FLA,'Flamencos'],[REV,'Revistas y libros'],[INT,'Intercambios de libros'],[SUB,'Submarinos'],[MJ,'Meditaciones','Jason'],[ML,'Meditaciones','Lucía'],[BOT.map(i=>({...i,z:'Cayos Descalzos'})),'Botellas'],[KEN,'Tesoros'],[REL,'Relojes'],[JAS,'Estilos de Jason'],[LUC,'Estilos de Lucía'],[TAT,'Tatuajes'],[LIS,'Listas de reproducción'],[MUR,'Murales de 1010'],[ARMAS,'Armas únicas'],[OPS,'Operaciones ilegales'],[BAN,'Bancos'],[BAG,'Bancos','Grande'],[BOV,'Bancos','Cámara acorazada'],[PRS,'Préstamos rápidos'],[EMP,'Empeños y joyerías'],[JOY,'Empeños y joyerías'],[TIE,'Tiendas'],[LAB,'Laboratorios'],...ACR.map(c=>[ACS[c.id],'Acrobacias',c.n.replace(/ en .*/,'')]),[EGG,'Huevos de Pascua'],[ANI,'Animales'],[SEC,'Secundarias'],[RAN,'Coches de Randy'],[UNI,'Vehículos únicos'],[GAR,'Garajes'],[DRO.map(i=>({...i,z:i.n})),'Drones'],[BIL,'Billar'],[GOL,'Minigolf'],[TIR,'Tiro'],[CAR,'Carreras'],[DCA,'Desafíos de carreras']]
 .forEach(([a,t,x])=>a.forEach(i=>zonasDe(i.n,i.z||(t==='Flamencos'?i.n:i.d),i.id).forEach(z=>z.i.push([i,t,x]))));
 COD.forEach(c=>zonasDe('',c[0]).forEach(z=>z.k.push(c)));
 const zn=z=>z.i.reduce((s,[i])=>s+(i.max?Math.min(get(i.id),i.max):+on(i.id)),0),zt=z=>z.i.reduce((s,[i])=>s+(i.max||1),0);
 let zona=null;
 VI.zonas=['Por zonas',()=>{if(!zona)return `<h2>Por zonas</h2><p>Elige dónde estás y verás todo lo que hay allí. Lo que marques aquí queda marcado en el resto de la guía.</p>${ZON.map(([c])=>`<section><h3>${c}</h3><div class="sec zs">${ZS.filter(z=>z.c===c&&z.i.length).map(z=>`<a href="#zona-${z.id}"><b>${z.n}</b>${bar(zn(z),zt(z))}<span>${zn(z)} de ${zt(z)}</span></a>`).join('')}</div></section>`).join('')}
-<section><p class="src">No sale aquí lo que no tiene un sitio concreto publicado o depende de una misión: arte de Ahol, acrobacias, canastas, los cromos sin documentar y los 39 flamencos de Vice-Dale.</p></section>`;
+<section><p class="src">No sale aquí lo que no tiene un sitio concreto publicado o depende de una misión: arte de Ahol, canastas, los cromos sin documentar y los 39 flamencos de Vice-Dale.</p></section>`;
 const z=zona;return `<p><a href="#zonas">Todas las zonas</a></p><h2>${z.n}</h2>${bar(zn(z),zt(z))}<p class="src">${z.c}. <span data-live="${live.push(()=>zn(z))-1}">${zn(z)}</span> de ${zt(z)} hechos.</p>${tog()}${z.k.length?`<div class="next"><h3>Códigos de la zona</h3>${z.k.map(([n,k])=>`<p>${esc(n)}: <b>${esc(k)}</b></p>`).join('')}</div>`:''}
 ${TIP.map(t=>{const a=z.i.filter(x=>x[1]===t);return a.length?`<section class="zg"><h3>${t}</h3><ul class="l">${a.map(([i,,x])=>i.max?cli(i):li(i,x?`<span class="tag o">${esc(x)}</span>`:'')).join('')}</ul></section>`:''}).join('')}`}];
 const find=q=>{const w=nz(q).split(/\s+/).filter(Boolean),ok=s=>w.every(x=>nz(s).includes(x)),R=document.getElementById('res');
@@ -2173,7 +3243,7 @@ const $=i=>document.getElementById(i),$v=$('v'),$m=$('m');let cur='';
 /* menú: casilla, icono, [ruta, texto] */
 const MENU=[['Inicio','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',[['inicio','Resumen'],['cien','Requisitos del 100 %'],['trofeos','Trofeos'],['notas','Mis notas']]],
 ['Ruta','<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 000-7H9a3.5 3.5 0 010-7h6.5"/>',CAPS.map(c=>['capitulo-'+c.n,'Capítulo '+c.n+'. '+c.t])],
-['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['zonas','Por zonas'],['coleccion','Coleccionables'],['secretos','Huevos de Pascua y animales']]],
+['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['zonas','Por zonas'],['coleccion','Coleccionables'],['enciclopedia','Vehículos, armas y animales'],['secretos','Huevos de Pascua y animales únicos']]],
 ['Retos','<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',[['atracos','Operaciones y atracos'],['actividades','Actividades'],['desafios','Desafíos']]],
 ['Equipo','<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>',[['armas','Armas únicas'],['vehiculos','Vehículos y garajes'],['codigos','Trucos y códigos'],['consejos','Consejos']]]];
 let open=-1;
@@ -2217,7 +3287,7 @@ $v.addEventListener('change',async e=>{if(e.target.id==='up'&&e.target.files[0])
 const st=document.getElementById('st'),red=()=>st.textContent='Progreso guardado en este dispositivo'+(navigator.onLine?'':' (sin conexión)');
 red();addEventListener('online',red);addEventListener('offline',red);
 navigator.storage?.persist?.().catch(()=>{});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.4.1, lista para usar sin conexión.'}).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.8.0, lista para usar sin conexión.'}).catch(()=>{});
 }
 </script>
 </body></html>

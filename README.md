@@ -2,9 +2,55 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.4.1** (23/12/2026)
+**Versión actual: 1.8.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.8.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Sección nueva: Explorar → Vehículos, armas y animales, con casillas.
+  - 277 vehículos en 18 clases, con marca y zonas donde más se han visto.
+  - 66 armas normales, con precio o cómo se consiguen.
+  - 255 animales, con el sitio donde es más fácil verlos.
+- Los tres requisitos del 100 % se rellenan solos con estas listas.
+
+**Corregido**
+- La guía decía que armas y animales se escanean. Las armas basta con tenerlas una vez y los animales se estudian con prismáticos.
+
+### 1.7.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Las 397 acrobacias una a una, con su casilla y dónde están: 130 saltos, 202 vuelos bajo puentes, 40 vuelos a cuchillo y 25 saltos base.
+- Salen en Retos → Actividades, en la búsqueda y en la vista por zonas.
+
+**Cambiado**
+- Los 12 contadores de acrobacias pasan a listas con casillas. Si ya habías sumado alguna a mano, el número se conserva.
+
+### 1.6.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- «Ver pasos» en 12 misiones más:
+  - Capítulo 1: «Con los pies en la tierra», «Terreno pantanoso» y «Hora del alta».
+  - Capítulo 2: «Hora de salida».
+  - Capítulo 3: «Fardo a fardo».
+  - Capítulo 4: «Aventuras de canguro», «Monitoreo», «Cabezas de cartel», «Robo en el AIVC» y «Ocaso».
+  - Capítulo 5: «Operación Bestia Gloriosa» y «Custodia preventiva».
+- Dos pasos más en «Propiedad de la empresa».
+- Ruta: apartado «Si te atascas en una misión», con las ayudas del juego.
+
+### 1.5.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Pasos del golpe perfecto, en «Ver pasos», en cinco misiones del capítulo 3: «Propiedad de la empresa», «Palabra de seguridad», «El eslabón perdido», «Costes explosivos» y «El golpe del cártel».
+- Aviso de practicar la cámara antes de cerrar el capítulo 3.
+
+**Corregido**
+- Botín del golpe: son 10 bloques de un millón, no «más de 9 millones». Añadido lo que cobras: 150.000 $ si es perfecto.
 
 ### 1.4.1 · 23/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
@@ -71,9 +117,7 @@ Archivos: todos
 ## Pendiente
 
 **Por hacer**
-- Pasos breves de las misiones difíciles.
-- Ubicación de cada acrobacia.
-- Listas de vehículos, armas y animales para escanear.
+- Nada: solo queda lo que aún no se ha publicado.
 
 **A la espera de que se publique** (última revisión: 22/12/2026)
 - 141 cromos, 28 flamencos, 11 relojes y 32 canastas sin ubicación.
@@ -81,6 +125,11 @@ Archivos: todos
 - 6 animales únicos, 6 trofeos ocultos y parte de los trucos.
 
 **Datos dudosos**
+- Animales: parte de los nombres en español son traducción propia, porque Vandal no los tiene todos.
+- Vehículos: las zonas son avistamientos, y de la mayoría no hay ninguna publicada.
+- Acrobacias: los nombres están en inglés; falta comprobar cómo salen en el juego en español. Seis saltos base no tienen barrio confirmado y 40 acrobacias no salen en la vista por zonas porque ninguna zona de la guía les corresponde.
+- Golpe imperfecto: 100.000 $ según GameSpot y VGC, y hasta 130.000 $ según Vandal.
+- Laboratorios de Tyrone: 15 según Vandal y 20 en el mapa de gta6map.io.
 - Tiendas: el juego cuenta 91 y la lista tiene 107. No se sabe cuáles sobran.
 - Garaje Bonita Court: 42.500 $ según Vandal y 34.000 $ según Vidaextra.
 - Zona exacta sin publicar: Gibson Brothers Bank, Druthers State Bank, Payline Loans 247 y Cash Flow.
@@ -110,4 +159,4 @@ El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de 
 
 ## Fuentes
 
-Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull, VI Field Guide, AllGTAWorld, TheClick, LibertyCity y Vice Tally. Los enlaces a cada guía están dentro de la app.
+Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull, GameSpot, VGC, KeenGamer, OpenLeonida, MagGTA, TimeSaver, Tracker.gg, PowerPyx, GTA6Guides, GTA6Karte, HeistAtlas, Rockstar Report, VI Field Guide, AllGTAWorld, TheClick, LibertyCity y Vice Tally. Los enlaces a cada guía están dentro de la app.
