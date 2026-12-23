@@ -2,9 +2,16 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.29.0** (23/12/2026)
+**Versión actual: 1.30.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.30.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Cambiado**
+- Requisitos del 100 %: «Tareas opcionales» ya no es un contador a mano. Suma sola lo que marcas en secundarias, coches para Randy, laboratorios de Tyrone y meditaciones.
+- «Qué cuenta», debajo de esa línea, explica qué son y enlaza a cada lista.
 
 ### 1.29.0 · 23/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
