@@ -2,9 +2,99 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.8.0** (23/12/2026)
+**Versión actual: 1.15.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.15.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Revisado**
+- Capítulo 2 releído entero (10 misiones y las secundarias de sus páginas).
+- Capítulo 3: releídas 10 de sus 26 misiones.
+
+**Añadido**
+- «Palabra de seguridad»: el robo de la mansión, que no estaba. Solo salía la práctica de la caja fuerte.
+- «El eslabón perdido»: la misión completa. Solo salían la pistola y el aviso del interrogatorio.
+- «De dudosa procedencia»: qué misiones hacer durante la espera y cuándo llamar.
+- «Hora de salida»: atracos recomendados antes de irte de Port Gellhorn.
+- Más detalle en otras once misiones de los capítulos 2 y 3.
+
+### 1.14.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Revisado**
+- Capítulo 1 releído con todo el detalle. Quedan sin releer el prólogo, «Feng Shui», «Construyendo una vida» y «Recalibración», que son muy cortas.
+
+**Añadido**
+- «Cielos despejados»: el rescate de Donnie en la nave, que no estaba.
+- «Trampa para turistas»: la parte del centro de visitantes.
+- «Don Desaparecido»: los seis objetos de la bolsa y dónde están.
+- «Atención no deseada»: ruta de entrada, botiquín gratis, gancho de la grúa y cómo dejar de ser reconocido.
+- Más detalle en otras seis misiones del capítulo 1.
+
+### 1.13.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Capítulo 5: pasos en las 6 misiones que faltaban. Ya están las 93 misiones de historia.
+- Pasos en las 20 secundarias pendientes: Kirk, Dr. Merle, Kenton, Freddie, Cal, Moses, Dunk, Kyle, Alvan, Bret, Tyrone y Randy.
+- Misión que no estaba: «Disputas marítimas», el final de Kenton.
+- Cacerías de Bret: pasos en las 5 que había y parte 6 nueva.
+- Inicio → Finales: requisitos y resultados. Perfil criminal ampliado en Consejos.
+- Enlace a la web original debajo de «Ficha». Sin conexión no se muestra.
+- Objetos de cada tesoro de Kenton y más detalle en los coches de Randy y en los laboratorios.
+- Vehículos únicos: SFB 1000 de KD y La Fortuna de la Parca.
+
+**Corregido**
+- Códigos que faltaban en la lista: caja del Delights (2008) y garaje del Vamos para Moses (2727).
+- Dinero que faltaba: «Aplicación aérea» 400 $, «Materiales peligrosos» 1.000 $ y «Acelera, ataca y atraca» 2.000 $.
+
+### 1.12.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Capítulo 4: pasos en las 21 misiones de historia que faltaban. Ya están las 26.
+- Capítulo 4: pasos en 7 secundarias, entre ellas la fiesta de Eddie Acosta y «¡Mal conductor!».
+- «Dispara a la cámara»: la moto que regala Dre'Quan en La Perle.
+
+**Corregido**
+- El cromo dorado de Maleek Rivers remitía a Vandal para ver un código. Ahora sale como incompleto hasta tenerlo.
+
+### 1.11.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Capítulo 3: pasos en las 13 misiones de historia que faltaban. Ya están las 26.
+- Capítulo 3: pasos en 30 secundarias más: Yago, Papa AudaCity, Pete, Billy, Andy, Dodos Rising, Vanessa, los cajeros de Yasmani y los laboratorios de Tyrone.
+- Aviso antes de cerrar el capítulo 3: terminar los laboratorios y «Spin On This».
+
+**Corregido**
+- «Spin On This» y las 8 misiones de Papa AudaCity salen ahora como perdibles.
+- «Correr o morir»: lo que hay que decir es que las zapatillas, no las llaves, son para tu sobrino.
+
+### 1.10.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Encargos de Shirley (ron y scooter), paso a paso y con su fecha límite.
+- Capítulo 2: pasos en las 10 misiones de historia y en 9 secundarias.
+- Capítulo 3: pasos en 7 misiones más, hasta «Trabajos de joyerías de Yasmani», y en 4 secundarias.
+
+**Corregido**
+- «Materiales peligrosos»: los 3.000 $ son lo que pagas, no lo que ganas.
+
+### 1.9.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Una ficha individual para cada uno de los 2.594 elementos: datos, pasos, cómo se hace, zona, lo relacionado y botones de anterior y siguiente.
+- Pasos en las 23 misiones de historia del capítulo 1 y en 4 de sus secundarias.
+- Inicio → Estado de las fichas: cuáles están incompletas y qué les falta.
+
+**Cambiado**
+- Los enlaces de los elementos abren la ficha de la app, no una web. La web original queda al pie de la ficha, solo como fuente.
+- Al volver de una ficha, la lista sigue en el mismo punto, con el mismo grupo abierto o la misma búsqueda.
 
 ### 1.8.0 · 23/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
@@ -117,14 +207,22 @@ Archivos: todos
 ## Pendiente
 
 **Por hacer**
-- Nada: solo queda lo que aún no se ha publicado.
+- Segunda lectura con todo el detalle de 16 misiones del capítulo 3 y de las 26 del 4 (los capítulos 1 y 2 ya están). La primera se hizo resumida y pueden faltar datos sueltos.
+- Completar las fichas para no depender de ninguna web. Van 2.316 de 2.599. Faltan:
+  - Punto exacto de 69 WAiNK, 24 descubrimientos submarinos y 6 meditaciones.
+  - Punto exacto de flamencos, canastas y arte de Ahol.
+  - Código de la caja fuerte del cromo dorado de Maleek Rivers.
+- Ventajas e inconvenientes de los esteroides («Se va notando»).
+- Guardar la tipografía en la app: ahora viene de Google.
 
 **A la espera de que se publique** (última revisión: 22/12/2026)
 - 141 cromos, 28 flamencos, 11 relojes y 32 canastas sin ubicación.
-- Secundarias de personajes del capítulo 4.
+- Secundarias de personajes del capítulo 4 y cacerías 7 a 15 de Bret.
 - 6 animales únicos, 6 trofeos ocultos y parte de los trucos.
 
 **Datos dudosos**
+- Dodos Rising: no está claro si se pierden del todo al acabar el capítulo 3 o vuelven mucho más tarde. Marcadas como perdibles por precaución.
+- «Atención no deseada»: la página de Vandal daba error. Los pasos y los encargos de Shirley salen de otras guías.
 - Animales: parte de los nombres en español son traducción propia, porque Vandal no los tiene todos.
 - Vehículos: las zonas son avistamientos, y de la mayoría no hay ninguna publicada.
 - Acrobacias: los nombres están en inglés; falta comprobar cómo salen en el juego en español. Seis saltos base no tienen barrio confirmado y 40 acrobacias no salen en la vista por zonas porque ninguna zona de la guía les corresponde.
