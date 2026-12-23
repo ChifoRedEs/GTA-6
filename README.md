@@ -2,9 +2,177 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.15.0** (23/12/2026)
+**Versión actual: 1.27.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.27.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Sección nueva «Encuentros», en Explorar: 93 encuentros con personajes, con sitio, hora, qué hacer y qué dan. Diez llevan pasos. Avisa de los que se pierden.
+- La misma sección reúne 16 encuentros que estaban en Huevos de Pascua. Lo marcado vale en los dos sitios.
+- Los encuentros salen también en «Por zonas» y en el buscador.
+- 14 secundarias con pasos, tras cruzar la lista con otras tres guías. Pasan de 81 a 95:
+  - Capítulo 1: arreglar la casa, compra, flores, collar, peluquería, ropa de Lucía, tocar la campana y visita a Kenton.
+  - Capítulo 2: regalo de Moses.
+  - Capítulo 3: conseguir un coche, regalo de Tyrone y soplos de Tyrone.
+  - Capítulo 4: regalos de Felipe y de Dre'Quan.
+- La sirena del streamer: cómo mejora la concentración.
+
+### 1.26.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Coches especiales: revisadas las categorías que quedaban. Sitio más exacto, herramienta necesaria o condición en 114.
+- Código del garaje de Anthony's Auto Repair (Emancipator Stallion): 120113.
+- Vehículos únicos: aviso en la Sánchez Bandolero y sitio del Vamos de Martha y del Windsor Abuelita Sexy.
+
+**Corregido**
+- Blue Silk Walton: está en Rockridge, no en Balsero.
+- Royal Sanchez: el contenedor está junto a una casa en ruinas, no en el patio de trenes.
+- Blazin' Phoenix: el que robas en la misión no cuenta; vale el de Coastal Auto Care.
+- Red Apple Orchard Rancher: está en la carretera, no en el garaje.
+
+### 1.25.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Coches especiales: sitio más exacto o condición para que salgan en 98 de los 242. Avisa de cuáles pueden no estar y salen guardando y cargando.
+- Código del garaje de Red Apple Orchard: 360782.
+- Cellerica Caddy: ya tiene sitio. Era el único que faltaba.
+
+**Corregido**
+- Raul's Tempesta: es el regalo de Randy al acabar su lista.
+- Vice Vinyl Coquette: pasa de Stockyard a la isla Vespucci, donde lo sitúan más guías.
+- Dragon Gate Furia: marcado como perdible.
+
+### 1.24.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Coches especiales: los 43 que faltaban, con su zona y su sitio. Pasan de 199 a 242; el resto está en «Vehículos únicos» y en los de Wyman.
+- Armas únicas: cómo conseguir las tres que no tenían sitio (Dumpster K17 MCD, Midlife Crisis VF5 y el bate de Los Santos Corkers).
+
+**Corregido**
+- Coches especiales: sitio más exacto en 14, casi todos en el condado de Lummox y alrededores.
+- Bareback Cypher: pasa de La Perle a Crosstown, donde lo sitúan más guías.
+
+### 1.23.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `LICENCIAS-FUENTES.txt` (nuevo)
+
+**Cambiado**
+- Las tipografías Figtree y Righteous van dentro de la app. Se ve igual con y sin internet, y ya no se pide nada a Google.
+- `sw.js` ya no guarda las fuentes de Google y borra las que tenía guardadas.
+
+### 1.22.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Yasmani: cuatro secundarias con pasos: préstamos rápidos, robo del Blammer dorado, bancos pequeños y furgón de seguridad. Con el orden para no saltarse ninguna.
+- Trucos: de 17 a 61, con código y cómo se abre cada uno.
+- Operaciones ilegales: qué hay que coger en cada una de las 40 para que cuente.
+- Código de la segunda caja de «Comercio ilegal de zapatillas»: 4124.
+- Garajes: plazas de casi todos, zona de los que no la tenían y misión que da los gratuitos.
+- 100 %: qué cuenta como «Tareas opcionales» y cuántas llevas marcadas de ese tipo.
+
+**Corregido**
+- Garaje Store n' Bolt: cuesta 21.000 $. Los 16.800 $ eran el precio con descuento.
+- Garaje Bonita Court: 42.500 $, en Isla Washington. Los 34.000 $ eran el precio con descuento.
+- Trofeo «Little Boxes»: solo cuentan los 8 garajes en venta.
+- Truco del clima: se abre al descubrir todo el mapa, no al acabar la historia.
+- El truco que salía como «Subir el nivel de búsqueda» era otro. Ahora están los dos.
+- Trabajos de cajeros y dos de los trabajos nuevos de Yasmani: marcados como perdibles.
+
+**Revisado**
+- Estilos de ropa: 13 de Jason, 15 de Lucía y 17 tatuajes. No faltaba ninguno.
+
+### 1.21.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Caza de Bret: partes 7 a 15, con pasos. Ya están las 15 listas, que cuentan para el 100 %.
+- Animales únicos: 9 más, con zona, arma y pago. Son 11.
+- Trofeos: requisito de los 6 ocultos que faltaban y el trofeo del 100 %. Son 54 más el platino.
+- Otros secretos: 45 nuevos en Huevos de Pascua (19 con recompensa, 4 coches de cine y 22 curiosidades). Los más importantes llevan pasos.
+- Coches y barcos especiales: 199, por condados.
+- Cuatro códigos: cabaña Evergreen, garaje de Nancy, búnker de Frampton y caseta de Stone Hills.
+- Zonas: salen también los secretos y los coches especiales.
+- El contador «Target Decks de Bret» del 100 % se rellena solo al marcar las listas.
+
+**Corregido**
+- Trofeos «Let's Go Bowling» y «Ten Pin»: tenían mal el requisito.
+- «Esta es una llamada gratuita de...» (Shayna): marcada como perdible.
+- Escopeta CPD Moreland 850: cómo se consigue.
+
+### 1.20.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Armas únicas: 82 más. Pasan de 49 a 131, con un grupo nuevo para las 28 que se compran en tiendas concretas.
+- Cromos: los 15 que faltaban. Ya están los 480 con su sitio.
+- Relojes de lujo: los 11 que faltaban. Ya están los 34.
+- WAiNK: punto exacto en 75 ubicaciones.
+- Meditaciones: referencia en los 9 sitios y qué pasa si te saltas la primera.
+- Seis códigos: almacén de Black Eagle (puerta y caja), puesto del valle del Pelican, hangar de Pete, hotel Marbelle y yate de Belpoint.
+- Avisos de cosas que se pueden perder: la pistola de DWNPLY, los dos 556 de Raúl, el KZ-59 de Pete y el reloj de Gene.
+
+**Corregido**
+- Cromo dorado de Anthony Herndon: la caja se fuerza, no lleva código.
+
+### 1.19.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Cromos: sitio de 126 de los 141 que faltaban. Van 465 de 480 con ubicación, en las 18 colecciones.
+- Los 15 que siguen sin sitio ya tienen al menos su nombre.
+- Código de la caja fuerte del 24/7 de Ocean Beach: 1739.
+
+**Corregido**
+- Universo ED Comics: el cromo 16 es el Dr. Placebo azul y el Cirujano general azul es el 4. Estaban mezclados.
+
+### 1.18.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Revisado**
+- Capítulo 4: releídas las 6 últimas misiones. Con esto termina la relectura de las misiones de los capítulos 1 a 4.
+
+**Añadido**
+- Flamencos: los 125, uno a uno y con su ficha. Antes solo salía cuántos había por zona.
+- Arte de Ahol: las 112 obras, con calle y referencia.
+- Canastas: las 100, con el sitio de la canasta y, en casi todas, el del balón.
+- Descubrimientos submarinos: orientación en el mapa para los 33.
+- Código de la caja fuerte del cromo dorado de Maleek Rivers: 02605.
+- Por zonas: ahora salen también flamencos de Vice-Dale, arte de Ahol y canastas. Zonas nuevas: isla Starfish e isla Washington.
+- Más detalle en «Monitoreo», «Cabezas de cartel», «Robo en el AIVC», «Ocaso» y «A pedir de boca».
+
+### 1.17.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Revisado**
+- Capítulo 4: releídas otras 19 misiones, de «Ocean Beach» a «Método de entrega».
+
+**Añadido**
+- «Se va notando»: qué cambia si aceptas o rechazas los esteroides.
+- «Pruebas dantescas»: cómo rodear al tigre las dos veces y el camino completo por la mansión.
+- Más detalle en otras 13 misiones del capítulo 4.
+
+### 1.16.0 · 23/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Revisado**
+- Capítulo 3 releído entero (las 16 misiones que quedaban).
+- «Empezar de cero», del capítulo 4.
+
+**Corregido**
+- «De dudosa procedencia»: Halifax deja el reloj como garantía si NO entregas la estatua. Estaba al revés. Lo recomendado sigue siendo entregarla.
+
+**Añadido**
+- «Empezar de cero»: el camino completo, con el puente, el cambio de coche y el almacén.
+- «Comprobación de crédito»: cuándo usar la bomba, cuándo cambiar de personaje y cómo huir de cada banco.
+- «Fardo a fardo»: el recorrido por el edificio.
+- «Trabajos de joyerías de Yasmani»: orden en cada tienda y cuándo cambiarse de ropa.
+- Más detalle en otras misiones del capítulo 3.
 
 ### 1.15.0 · 23/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
@@ -207,29 +375,48 @@ Archivos: todos
 ## Pendiente
 
 **Por hacer**
-- Segunda lectura con todo el detalle de 16 misiones del capítulo 3 y de las 26 del 4 (los capítulos 1 y 2 ya están). La primera se hizo resumida y pueden faltar datos sueltos.
-- Completar las fichas para no depender de ninguna web. Van 2.316 de 2.599. Faltan:
-  - Punto exacto de 69 WAiNK, 24 descubrimientos submarinos y 6 meditaciones.
-  - Punto exacto de flamencos, canastas y arte de Ahol.
-  - Código de la caja fuerte del cromo dorado de Maleek Rivers.
-- Ventajas e inconvenientes de los esteroides («Se va notando»).
-- Guardar la tipografía en la app: ahora viene de Google.
+- Coches especiales: todos tienen sitio, pero unos pocos sin calle exacta, como el Gentrifier Comet o el Beer Nuts Yosemite.
 
-**A la espera de que se publique** (última revisión: 22/12/2026)
-- 141 cromos, 28 flamencos, 11 relojes y 32 canastas sin ubicación.
-- Secundarias de personajes del capítulo 4 y cacerías 7 a 15 de Bret.
-- 6 animales únicos, 6 trofeos ocultos y parte de los trucos.
+- Encuentros aleatorios: hay 93 más 16 que ya tenían ficha. El juego tiene más de 1.000 y ninguna guía los reúne todos.
 
 **Datos dudosos**
+- Encuentros: muchos salen de una o dos webs. Los importes, las horas y los sitios pueden cambiar. No se han comprobado en el juego.
+- Encuentros y las 14 secundarias nuevas: los nombres en español son traducción propia. En el juego pueden llamarse de otra forma.
+- Recados de «De vuelta a casa»: unas guías dicen que se pierden al llegar Lucía y otras que duran algo más. Marcados como perdibles por precaución.
 - Dodos Rising: no está claro si se pierden del todo al acabar el capítulo 3 o vuelven mucho más tarde. Marcadas como perdibles por precaución.
 - «Atención no deseada»: la página de Vandal daba error. Los pasos y los encargos de Shirley salen de otras guías.
 - Animales: parte de los nombres en español son traducción propia, porque Vandal no los tiene todos.
 - Vehículos: las zonas son avistamientos, y de la mayoría no hay ninguna publicada.
 - Acrobacias: los nombres están en inglés; falta comprobar cómo salen en el juego en español. Seis saltos base no tienen barrio confirmado y 40 acrobacias no salen en la vista por zonas porque ninguna zona de la guía les corresponde.
+- Esteroides de Lucía: unas guías dicen que el cambio es permanente y otras que se pasa en el capítulo 5. Tampoco coinciden en si suben el máximo de fuerza de 4 a 5.
+- Flamencos 37, 49, 100 y 122: la guía consultada da la misma indicación que al flamenco anterior. Hay que buscar dos en el mismo sitio.
+- Submarinos: «Velero naufragado» 01 y 02 y «Esqueleto de Cayo Lince» 01 y 02 salen sin saber cuál es cuál.
+- Canastas: el número es de esta guía, no del juego.
+- Cromos: en Leyendas de Ratface, Right Wing y ED Comics, PowerPyx usa otro orden. Se han emparejado por nombre y color.
+- 24/7 de Ocean Beach: la mayoría da el código 1739, pero algún jugador ha visto otro.
+- Armas únicas: las guías cuentan de 117 a 130, y aquí hay 131. Pueden sobrar o repetirse una o dos. La página de Vandal solo tiene 49.
+- Midlife Crisis VF5: una guía dice que primero hay que destruir la avioneta cuando despega.
+- Coches especiales en los que las guías no coinciden: Anarchist Dominator, Bareback Cypher, Vice Vinyl Coquette, Pink Licorice Astron, Oxygen Zombie Bobber, Venomous Marshall y el Hustler de tracción dura.
+- Cellerica Caddy: solo una guía dice que sale en la misión de Andy. La llama «Peach!» y aquí se ha emparejado con «¡Cuqui!».
+- Dragon Gate Furia: una guía dice que solo sale en el capítulo 4 y otras que desde ese capítulo. Marcado como perdible por precaución.
+- Los dos 556 de Raúl y la K17 de DWNPLY: marcadas como perdibles por precaución. Ninguna guía dice si salen después.
+- Reloj de Halifax: Vandal dice que lo deja si NO entregas la estatua; otra guía, que lo da a cambio de ella. No cuenta entre los 34.
+- Meditaciones: Vandal cuenta la de la cima dos veces y no cuenta la del capítulo 1. PowerPyx, al revés. Las dos llegan a 18.
+- Armas de las listas 7 a 12 de Bret: salen de la regla general (W-22 para animales pequeños, SM-69 para grandes). El juego te dice cuál usar al estudiar al animal.
+- Fuera de las 11 fichas de animales, el desafío del juego habla de 8 animales únicos.
+- Coches especiales: los sitios salen casi todos de una sola base de datos.
+- Barco fantasma: las guías no coinciden en la hora.
+- Pete el piloto: Vandal lo pone en el capítulo 3 y otras guías en el 4.
+- Puesto del valle del Pelican: una guía da el código 0212 y otra 0072.
+- Golpe del cártel: Vandal dice que si quedan unos 50 segundos al abrir la cámara es que algo ha fallado; otras guías dan 50 o 55 segundos como lo normal. La app sigue a estas últimas.
 - Golpe imperfecto: 100.000 $ según GameSpot y VGC, y hasta 130.000 $ según Vandal.
 - Laboratorios de Tyrone: 15 según Vandal y 20 en el mapa de gta6map.io.
 - Tiendas: el juego cuenta 91 y la lista tiene 107. No se sabe cuáles sobran.
-- Garaje Bonita Court: 42.500 $ según Vandal y 34.000 $ según Vidaextra.
+- Trucos: 44 de los 61 códigos salen de una sola web (tracker.gg). Los otros 17 los dan varias.
+- Trucos: algunos requisitos cambian según la guía, como el de 250.000 $ o el de concentración ilimitada.
+- Cajeros de Yasmani: 1.000 a 1.500 $ cada uno según Vandal; 30.000 a 40.000 $ en total según otra guía.
+- Garaje McClane: una guía dice que solo sale si rechazas el trato de Méndez.
+- Garaje Scuttlebutt Drive: una guía lo nombra sin dar datos. No está en la lista.
 - Zona exacta sin publicar: Gibson Brothers Bank, Druthers State Bank, Payline Loans 247 y Cash Flow.
 
 ## Cómo actualizar la app
@@ -248,6 +435,7 @@ El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de 
 | `sw.js` | Uso sin conexión. Su número de versión cambia en cada entrega |
 | `manifest.webmanifest` | Nombre, colores e iconos al instalarla |
 | `icons/` | Iconos de la app |
+| `LICENCIAS-FUENTES.txt` | Licencias de las dos tipografías |
 | `README.md` | Este documento |
 
 ## Numeración
@@ -257,4 +445,4 @@ El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de 
 
 ## Fuentes
 
-Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull, GameSpot, VGC, KeenGamer, OpenLeonida, MagGTA, TimeSaver, Tracker.gg, PowerPyx, GTA6Guides, GTA6Karte, HeistAtlas, Rockstar Report, VI Field Guide, AllGTAWorld, TheClick, LibertyCity y Vice Tally. Los enlaces a cada guía están dentro de la app.
+Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull, GameSpot, VGC, KeenGamer, OpenLeonida, MagGTA, TimeSaver, Tracker.gg, PowerPyx, GTA6Guides, GTA6Karte, HeistAtlas, Rockstar Report, VI Field Guide, AllGTAWorld, TheClick, LibertyCity y Vice Tally. Listas de flamencos, canastas, arte de Ahol y submarinos: PowerPyx, Metaforge, GTA Culture, Neon Lights Media, Games.gg, Conquest Capped, GTAside, Everything Edinburgh, Fextralife, DamnModz, GTA6 Tours, The Games Wiki y GTA Culture. Los enlaces a cada guía están dentro de la app.
