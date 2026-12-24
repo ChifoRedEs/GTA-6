@@ -2,9 +2,21 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.34.0** (23/12/2026)
+**Versión actual: 1.35.0** (24/12/2026)
 
 ## Historial de versiones
+
+### 1.35.0 · 24/12/2026
+Archivos: `index.html`, `mapa-datos.js`, `sw.js`, `README.md`, `LICENCIAS-FUENTES.txt`
+
+**Cambiado**
+- Mapa interactivo: todas las notas de los puntos están en español, y también los nombres que se pueden traducir. Se quedan igual los nombres propios del juego: tiendas, calles, vehículos, carreras, cromos y títulos de revistas.
+- Saltos acrobáticos, vuelos bajo puentes, vuelos a cuchillo y saltos base: nombres descriptivos en español, en la guía y en el mapa. Lo ya marcado se conserva.
+- Imágenes: ya no llevan el enlace a la misma imagen en su web. Solo sale si la imagen no carga.
+- Mapas en imagen: el texto final lleva al mapa interactivo.
+
+**Quitado**
+- Subir, quitar, guardar en bloque y descargar en ZIP las imágenes. Las que ya estuvieran guardadas en el dispositivo se siguen usando.
 
 ### 1.34.0 · 24/12/2026
 Archivos: `index.html`, `mapa-datos.js` (nuevo), `sw.js`, `README.md`
@@ -489,6 +501,7 @@ Archivos: todos
 - Cajeros de Yasmani: 1.000 a 1.500 $ cada uno según Vandal; 30.000 a 40.000 $ en total según otra guía.
 - Garaje McClane: una guía dice que solo sale si rechazas el trato de Méndez.
 - Mapa: en algunos cromos, vehículos y armas la guía y el mapa dan sitios distintos. El punto lo avisa.
+- Mapa: los códigos y sitios que da un solo jugador lo dicen en la nota.
 - Mapa: los flamencos, canastas, relojes y tiendas no llevan número en los datos de origen. Cada punto propone las fichas de su zona.
 - Ropa: el juego tiene 67 tiendas y solo hay barrio publicado de 34.
 - Talleres: de 7 de los 14 solo se sabe el condado.
