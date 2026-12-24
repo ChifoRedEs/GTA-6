@@ -2,9 +2,18 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.33.0** (23/12/2026)
+**Versión actual: 1.34.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.34.0 · 24/12/2026
+Archivos: `index.html`, `mapa-datos.js` (nuevo), `sw.js`, `README.md`
+
+**Añadido**
+- Mapa interactivo, en Explorar: 11.158 puntos en 54 capas, buscador, «Solo lo que falta» y rutas.
+- 1.317 fichas de la guía están unidas a su punto: al marcar una, se marca la otra. Los demás puntos se marcan solo en el mapa.
+- «Ver en el mapa» en las fichas unidas y en cada zona.
+- Botón para guardar la imagen del mapa y verla sin conexión.
 
 ### 1.33.0 · 24/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
@@ -479,6 +488,8 @@ Archivos: todos
 - Trucos: algunos requisitos cambian según la guía, como el de 250.000 $ o el de concentración ilimitada.
 - Cajeros de Yasmani: 1.000 a 1.500 $ cada uno según Vandal; 30.000 a 40.000 $ en total según otra guía.
 - Garaje McClane: una guía dice que solo sale si rechazas el trato de Méndez.
+- Mapa: en algunos cromos, vehículos y armas la guía y el mapa dan sitios distintos. El punto lo avisa.
+- Mapa: los flamencos, canastas, relojes y tiendas no llevan número en los datos de origen. Cada punto propone las fichas de su zona.
 - Ropa: el juego tiene 67 tiendas y solo hay barrio publicado de 34.
 - Talleres: de 7 de los 14 solo se sabe el condado.
 - Cinco secretos salen de una sola web: la cueva de Stranger Things, la aldea de gnomos, la caseta de Braithwaite, Jason y Lucía de mayores y el mensaje de la radio.
@@ -498,6 +509,7 @@ El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de 
 | Archivo | Para qué sirve |
 |---|---|
 | `index.html` | La app completa: diseño, datos y funciones |
+| `mapa-datos.js` | Puntos del mapa interactivo, de Open GTA 6 Map (CC BY 4.0) |
 | `sw.js` | Uso sin conexión. Su número de versión cambia en cada entrega |
 | `manifest.webmanifest` | Nombre, colores e iconos al instalarla |
 | `icons/` | Iconos de la app |

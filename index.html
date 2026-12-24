@@ -86,6 +86,7 @@ ul.l li.here{background:var(--card);border-radius:12px;padding:12px;outline:3px 
 details{background:var(--card);border-radius:14px;padding:0 16px;margin-top:10px}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px;min-height:48px}summary span{float:right;color:var(--pink)}details[open]{padding-bottom:12px}
 button,.chip{font:600 16px Figtree,sans-serif;min-height:44px;padding:8px 16px;border-radius:12px;border:2px solid var(--teal);background:none;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
 .fi{position:relative;cursor:pointer;display:inline-flex;align-items:center;min-height:44px}.fi input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.fi:focus-within{outline:2px solid currentColor;outline-offset:2px}
+.mbx{position:relative;height:min(66vh,680px);min-height:380px;border-radius:14px;overflow:hidden;background:#005b91}#mcv{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.mbt{position:absolute;top:10px;right:10px;display:grid;gap:8px}.mbt button{width:46px;min-height:46px;padding:0;font-size:22px;background:var(--bg)}#mpi{position:absolute;left:10px;right:10px;bottom:10px;max-height:58%;max-width:460px;overflow:auto;background:var(--bg);color:var(--ink);border-radius:14px;padding:12px 14px;box-shadow:0 4px 18px #0006}#mpi p{margin:6px 0;font-size:15px}.mph{display:flex;gap:10px;justify-content:space-between;align-items:flex-start;font-size:18px}#mpx{padding:0;width:44px;flex:none}#mcl li button{flex:none}
 .chip[aria-current],button[aria-pressed=true]{background:var(--teal);color:var(--bg)}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .cnt{display:flex;align-items:center;gap:4px;flex:none}.cnt button{width:44px;padding:0;font-size:20px}.cnt input{width:78px}
@@ -98,7 +99,7 @@ input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px
 <nav aria-label="Secciones"><div class="nv" id="nav"></div><div class="wrap" style="padding-block:6px 8px"><input type="search" id="q" placeholder="Buscar misión, zona, arma, código…" aria-label="Buscar en la guía" autocomplete="off"></div><div id="mn" hidden></div></nav>
 <main class="wrap" id="m"><div id="res" hidden></div><div id="v"></div></main>
 <dialog id="vis" aria-labelledby="visn"><header><h2 id="visn"></h2><button id="visx">Cerrar</button></header><div id="visc"></div></dialog>
-<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.33.0.</span></div></footer>
+<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.34.0.</span></div></footer>
 
 <script>
 {
@@ -4571,9 +4572,9 @@ const TIP=['Cromos','WAiNK','Flamencos','Arte de Ahol','Canastas','Revistas y li
 COD.forEach(c=>zonasDe('',c[0]).forEach(z=>z.k.push(c)));
 const zn=z=>z.i.reduce((s,[i])=>s+(i.max?Math.min(get(i.id),i.max):+on(i.id)),0),zt=z=>z.i.reduce((s,[i])=>s+(i.max||1),0);
 let zona=null;
-VI.zonas=['Por zonas',()=>{if(!zona)return `<h2>Por zonas</h2><p>Elige dónde estás y verás todo lo que hay allí. Lo que marques aquí queda marcado en el resto de la guía.</p>${ZON.map(([c])=>`<section><h3>${c}</h3><div class="sec zs">${ZS.filter(z=>z.c===c&&z.i.length).map(z=>`<a href="#zona-${z.id}"><b>${z.n}</b>${bar(zn(z),zt(z))}<span>${zn(z)} de ${zt(z)}</span></a>`).join('')}</div></section>`).join('')}
+VI.zonas=['Por zonas',()=>{if(!zona)return `<h2>Por zonas</h2><p>Elige dónde estás y verás todo lo que hay allí. Lo que marques aquí queda marcado en el resto de la guía.</p><p><a class="bt" href="#mapa">Abrir el mapa interactivo</a></p>${ZON.map(([c])=>`<section><h3>${c}</h3><div class="sec zs">${ZS.filter(z=>z.c===c&&z.i.length).map(z=>`<a href="#zona-${z.id}"><b>${z.n}</b>${bar(zn(z),zt(z))}<span>${zn(z)} de ${zt(z)}</span></a>`).join('')}</div></section>`).join('')}
 <section><p class="src">No sale aquí lo que no tiene un sitio concreto publicado o depende de una misión.</p></section>`;
-const z=zona;return `<p><a href="#zonas">Todas las zonas</a></p><h2>${z.n}</h2>${bar(zn(z),zt(z))}<p class="src">${z.c}. <span data-live="${live.push(()=>zn(z))-1}">${zn(z)}</span> de ${zt(z)} hechos.</p>${tog()}${z.k.length?`<div class="next"><h3>Códigos de la zona</h3>${z.k.map(([n,k])=>`<p>${esc(n)}: <b>${esc(k)}</b></p>`).join('')}</div>`:''}
+const z=zona;return `<p><a href="#zonas">Todas las zonas</a></p><h2>${z.n}</h2>${bar(zn(z),zt(z))}<p class="src"><a href="#mapa" data-mzo="${z.id}">Ver en el mapa</a>. ${z.c}. <span data-live="${live.push(()=>zn(z))-1}">${zn(z)}</span> de ${zt(z)} hechos.</p>${tog()}${z.k.length?`<div class="next"><h3>Códigos de la zona</h3>${z.k.map(([n,k])=>`<p>${esc(n)}: <b>${esc(k)}</b></p>`).join('')}</div>`:''}
 ${TIP.map(t=>{const a=z.i.filter(x=>x[1]===t);return a.length?`<section class="zg"><h3>${t}</h3><ul class="l">${a.map(([i,,x])=>i.max?cli(i):li(i,x?`<span class="tag o">${esc(x)}</span>`:'')).join('')}</ul></section>`:''}).join('')}${(s=>s.length?`<section class="zg"><h3>Servicios</h3>${cons(s)}</section>`:'')(SRV.flatMap(s=>s.a.filter(x=>x.s===z).map(x=>[x.n===x.z?s.t:x.n,(x.n===x.z?'':s.t+'. ')+x.d])))}`}];
 /* ---------- SERVICIOS, COMPRADORES, FALLOS Y PERSONAJES: consulta, no cuentan para el progreso ---------- */
 const SCO=STV.filter(i=>/contenedor (SCOOP|amarillo)/.test(i.d));
@@ -4869,6 +4870,7 @@ const d=[i.d,...(i.k||[])].filter(Boolean);
 return `<p><button id="volver">Volver</button></p><h2>${esc(i.n)}</h2><p><span class="tag o" style="margin:0">${esc(t)}</span>${i.miss?'<span class="tag">Se pierde</span>':''}</p>${cab}
 ${PAS[i.id]?`<section><h3>Paso a paso</h3><ol class="fp">${PAS[i.id].map(p=>`<li>${esc(p)}</li>`).join('')}</ol></section>`:''}
 ${imgs(i).length?`<p><button data-img="${i.id}">Ver imagen</button></p>`:''}
+<p id="fmap" hidden><a class="bt" href="#mapa" data-mp="${i.id}">Ver en el mapa</a></p>
 ${co?`<section><h3>Cómo se hace</h3><p>${esc(co[2])}</p></section>`:''}
 ${z.length?`<section><h3>Zona</h3><p>${z.map(z=>`<a href="#zona-${z.id}">${esc(z.n)}</a>`).join(' · ')}</p></section>`:''}
 ${rel.length?`<section><h3>También en esta parte</h3><ul class="l">${rel.map(([j,s])=>`<li><div class="x"><b>${esc(j.n)}</b><small>${esc(s)}</small></div><a href="#ficha-${j.id}">Ficha</a></li>`).join('')}</ul></section>`:''}
@@ -4907,7 +4909,7 @@ const $=i=>document.getElementById(i),$v=$('v'),$m=$('m');let cur='';
 /* menú: casilla, icono, [ruta, texto] */
 const MENU=[['Inicio','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',[['inicio','Resumen'],['cien','Requisitos del 100 %'],['finales','Finales'],['trofeos','Trofeos'],['fallos','Fallos del juego'],['personajes','Personajes'],['estado','Estado de las fichas'],['notas','Mis notas']]],
 ['Ruta','<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 000-7H9a3.5 3.5 0 010-7h6.5"/>',CAPS.map(c=>['capitulo-'+c.n,'Capítulo '+c.n+'. '+c.t])],
-['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['zonas','Por zonas'],['mapas','Mapas'],['coleccion','Coleccionables'],['enciclopedia','Vehículos, armas y animales'],['encuentros','Encuentros con personajes'],['secretos','Huevos de Pascua y animales únicos']]],
+['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['mapa','Mapa interactivo'],['zonas','Por zonas'],['mapas','Mapas en imagen'],['coleccion','Coleccionables'],['enciclopedia','Vehículos, armas y animales'],['encuentros','Encuentros con personajes'],['secretos','Huevos de Pascua y animales únicos']]],
 ['Retos','<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',[['atracos','Operaciones y atracos'],['actividades','Actividades'],['desafios','Desafíos']]],
 ['Equipo','<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>',[['armas','Armas únicas'],['vehiculos','Vehículos y garajes'],['vender','Vender lo robado'],['servicios','Gasolineras, talleres y tiendas'],['codigos','Trucos y códigos'],['consejos','Consejos']]]];
 let open=-1;
@@ -4915,12 +4917,84 @@ const here=()=>cur==='ruta'?'capitulo-'+(cap+1):cur;
 const menu=()=>{$('nav').innerHTML=MENU.map(([t,i,o],k)=>`<button data-m="${k}" aria-expanded="${k===open}" aria-controls="mn" class="${o.some(x=>x[0]===here())?'cur':''}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg>${t}</button>`).join('');
 $('mn').hidden=open<0;$('mn').innerHTML=open<0?'':'<div>'+MENU[open][2].map(([u,t])=>`<a href="#${u}" ${u===here()?'aria-current="page"':''}>${esc(t)}</a>`).join('')+'</div>'};
 const sub=()=>$('sub').textContent='Capítulo '+(curCap()+1)+' · '+nf(pct())+' % completado';
-const draw=()=>{live.length=0;$v.innerHTML=VI[cur][1]();menu();sub();cur==='mapas'&&cuen()};
+const draw=()=>{live.length=0;$v.innerHTML=VI[cur][1]();menu();sub();cur==='mapas'&&cuen();cur==='mapa'&&(mini(),pinta());cur==='ficha'&&ficha&&cargaMapa().then(g=>{const e=$('fmap');if(e&&g.B[ficha[0].id])e.hidden=false},()=>{})};
 /* repinta sin perder los grupos abiertos ni la posición */
 const redraw=()=>{const o=[...$v.querySelectorAll('details')].map(d=>d.open),y=scrollY;draw();$v.querySelectorAll('details').forEach((d,i)=>d.open=!!o[i]);scrollTo(0,y)};
 const top=()=>scrollTo(0,document.querySelector('header').offsetHeight);
 const search=q=>{const on=q.trim().length>1,was=!$('res').hidden;$('res').hidden=!on;$v.hidden=on;if(on){find(q);if(!was||scrollY>document.querySelector('header').offsetHeight)top()}else if(was){$('res').innerHTML='';redraw();top()}};
 let ant='',pos=null;
+/* ---------- MAPA INTERACTIVO: los puntos están en mapa-datos.js y se cargan al abrirlo ---------- */
+const TILE='https://gta6.fbritoferreira.com/tiles/day/',TILES=[];
+for(const [z,x0,x1,y0,y1] of [[0,0,2,0,3],[1,1,4,1,6],[2,2,9,3,12]])for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)TILES.push({u:TILE+z+'/'+z+','+y+','+x+'.webp'});
+let GM=null,gmp;
+const cargaMapa=()=>gmp||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='mapa-datos.js';s.onload=()=>{const g=window.GMAPA,K=g.k.map(([key,n,c,e,gr,cu])=>({key,n,c,e,gr,cu,p:[]})),P=g.p.split('\n').map(l=>{const [id,k,ty,x,y,n,d,lk,f]=l.split('|'),o={id:'m-'+id.toLowerCase(),k:K[k],ty:g.t[ty],x:x/10,y:y/10,n,d,it:lk?lk.split(',').map(i=>IDX[i]).filter(Boolean).map(a=>a[0]):[],en:f&1,lej:f&2};
+o.cont=o.it.length&&o.it[0].max>1;o.k.p.push(o);return o});const B={};P.forEach(o=>o.it.forEach(i=>(B[i.id]=B[i.id]||[]).push(o)));GM={K,P,B,Z:g.z.map(([n,x,y])=>({n,x:x/10,y:y/10,z:ZS.find(z=>z.n===n)})),D:g.d};ok(GM)};s.onerror=()=>{gmp=null;no()};document.head.append(s)});
+const phe=o=>o.it.length&&!o.cont?o.it.every(i=>on(i.id)):on(o.id);
+const pmarca=(o,v)=>{if(o.it.length&&!o.cont)o.it.forEach(i=>set(i.id,v?1:0));else{if(o.cont)set(o.it[0].id,Math.max(0,Math.min(o.it[0].max,get(o.it[0].id)+(v?1:-1))));set(o.id,v?1:0)}sub()};
+const pnom=o=>o.it.length?o.it[0].n:o.n;
+/* fichas de la guía que pueden corresponder a un punto sin unir */
+const CAN2={flamingo:/^Flamencos/,hoop:/^Canastas/,watch:/^Reloj/,store:/^Tienda/,weapon:/^Arma única/,magazine:/^(Revista|Estilo|Tatuaje)/,kittylab:/^Laboratorio/,bank:/^(Banco|Cámara)/,streetart:/^Arte de Ahol/,bottle:/^Botella/,underwater:/^Submarino/,bret:/^Caza de Bret/,easteregg:/^(Secreto|Huevo)/,event:/^Encuentro/,playlist:/^Lista/,safehouse:/^Garaje/,race:/^(Carreras|Desafío de carr)/,drone:/^Drones/,waink:/^WAiNK/};
+const cerca=o=>[...GM.Z].filter(z=>z.z).sort((a,b)=>Math.hypot(a.x-o.x,a.y-o.y)-Math.hypot(b.x-o.x,b.y-o.y)).slice(0,2).map(z=>z.z);
+const MV={x:405,y:497,s:0,sel:null,falta:false,ruta:null,q:''};let capas,mvis=[],mhit=[],mlez=false;
+try{capas=new Set(JSON.parse(localStorage.getItem('guia-gta6-capas'))||undefined)}catch(_){capas=new Set}
+const gcap=()=>{try{localStorage.setItem('guia-gta6-capas',JSON.stringify([...capas]))}catch(_){}};
+const TC=new Map;let sinFondo=false,fondoOk=false;
+const losa=(z,y,x)=>{const u=TILE+z+'/'+z+','+y+','+x+'.webp';let i=TC.get(u);if(i){TC.delete(u);TC.set(u,i);return i.ok?i:null}
+i=new Image;i.onload=()=>{i.ok=true;fondoOk=true;sinFondo=false;mpinta()};i.onerror=()=>{i.mal=true;if(!fondoOk){sinFondo=true;const f=$('msf');if(f)f.hidden=false}mpinta()};i.src=u;TC.set(u,i);if(TC.size>26){const k=[...TC.keys()].find(k=>!k.includes('/day/0/'));if(k)TC.delete(k)}return null};
+let mrq=0;const mpinta=()=>{if(!mrq)mrq=requestAnimationFrame(()=>{mrq=0;mdib()})};
+const mdib=()=>{const c=$('mcv');if(!c||!GM)return;const W=c.clientWidth,H=c.clientHeight,r=Math.min(2,devicePixelRatio||1);if(!W)return;if(c.width!==Math.round(W*r)||c.height!==Math.round(H*r)){c.width=Math.round(W*r);c.height=Math.round(H*r)}
+const min=Math.min(W/470,H/575);if(!MV.s)MV.s=min;MV.s=Math.max(min*.8,Math.min(48,MV.s));MV.x=Math.max(170,Math.min(640,MV.x));MV.y=Math.max(210,Math.min(780,MV.y));
+const g=c.getContext('2d'),s=MV.s,X=x=>(x-MV.x)*s+W/2,Y=y=>(y-MV.y)*s+H/2;g.setTransform(r,0,0,r,0,0);g.fillStyle='#005b91';g.fillRect(0,0,W,H);
+const x0=MV.x-W/2/s,x1=MV.x+W/2/s,y0=MV.y-H/2/s,y1=MV.y+H/2/s;
+let zz=0;while(zz<3&&4*2**zz<s*r*.7)zz++;
+for(const z of zz?[0,zz]:[0]){const u=256/2**z,m=4*2**z-1;for(let ty=Math.max(0,Math.floor(y0/u));ty<=Math.min(m,Math.floor(y1/u));ty++)for(let tx=Math.max(0,Math.floor(x0/u));tx<=Math.min(m,Math.floor(x1/u));tx++){const i=losa(z,ty,tx);if(i)g.drawImage(i,X(tx*u),Y(ty*u),u*s+.6,u*s+.6)}}
+if(sinFondo){g.fillStyle='#e9dfc3';g.strokeStyle='#cbb98a';for(const d of GM.D){g.beginPath();for(let i=0;i<d.length;i+=2)g[i?'lineTo':'moveTo'](X(d[i]/10),Y(d[i+1]/10));g.closePath();g.fill();g.stroke()}}
+g.textAlign='center';g.textBaseline='middle';mhit=[];
+const L=mvis.filter(o=>o.x>x0-1&&o.x<x1+1&&o.y>y0-1&&o.y<y1+1),B=new Map,cel=s>=14&&L.length<500?0:38;
+if(cel)for(const o of L){const k=Math.floor(o.x*s/cel)+','+Math.floor(o.y*s/cel),b=B.get(k);b?b.push(o):B.set(k,[o])}else L.forEach((o,i)=>B.set(i,[o]));
+if(MV.sel&&!L.includes(MV.sel))B.set('s',[MV.sel]);
+const dot=(o,sel)=>{const x=X(o.x),y=Y(o.y),h=phe(o);g.globalAlpha=h&&!sel?.45:1;g.beginPath();g.arc(x,y,sel?17:13,0,7);g.fillStyle='#0b3a42';g.fill();g.lineWidth=sel?4:3;g.strokeStyle=sel?'#ffcf4a':o.k.c;g.stroke();g.font='14px sans-serif';g.fillStyle='#fff';g.fillText(o.k.e,x,y+1);if(h){g.beginPath();g.arc(x+10,y-10,7,0,7);g.fillStyle='#1e9e6a';g.fill();g.font='700 10px sans-serif';g.fillStyle='#fff';g.fillText('✓',x+10,y-10)}g.globalAlpha=1;mhit.push({x,y,r:20,o})};
+for(const b of B.values()){if(b.length===1){if(b[0]!==MV.sel)dot(b[0]);continue}
+const x=X(b.reduce((a,o)=>a+o.x,0)/b.length),y=Y(b.reduce((a,o)=>a+o.y,0)/b.length),q=b.length>99?19:b.length>9?16:14;g.beginPath();g.arc(x,y,q,0,7);g.fillStyle=b.every(phe)?'#1e9e6a':'#0b3a42ee';g.fill();g.lineWidth=2;g.strokeStyle=b.every(o=>o.k===b[0].k)?b[0].k.c:'#fff';g.stroke();g.font='700 12px Figtree,sans-serif';g.fillStyle='#fff';g.fillText(b.length>999?'999+':b.length,x,y+1);mhit.push({x,y,r:q+6,b})}
+if(s<16&&(s>=2.4||B.size<26)){g.font='700 12px Figtree,sans-serif';g.lineWidth=3;g.lineJoin='round';const U=[];for(const z of GM.Z){const x=X(z.x),y=Y(z.y)-22,w=g.measureText(z.n).width;if(x<0||x>W||y<0||y>H||U.some(u=>Math.abs(u[0]-x)<(u[2]+w)/2+8&&Math.abs(u[1]-y)<18))continue;U.push([x,y,w]);g.strokeStyle='#ffffffdd';g.strokeText(z.n,x,y);g.fillStyle='#06252b';g.fillText(z.n,x,y)}}
+if(MV.ruta){g.beginPath();MV.ruta.forEach((o,i)=>g[i?'lineTo':'moveTo'](X(o.x),Y(o.y)));g.lineWidth=4;g.strokeStyle='#e5195f';g.stroke();MV.ruta.forEach((o,i)=>{const x=X(o.x)-11,y=Y(o.y)+11;g.beginPath();g.arc(x,y,8,0,7);g.fillStyle='#e5195f';g.fill();g.font='700 10px Figtree,sans-serif';g.fillStyle='#fff';g.fillText(i+1,x,y+.5)})}
+if(MV.sel)dot(MV.sel,true)};
+const mfil=()=>{mvis=GM.P.filter(o=>capas.has(o.k.key)&&(!MV.falta||!phe(o)));const e=$('mct');if(e)e.textContent=`${nf(mvis.length)} puntos en pantalla y alrededores.`.replace(' en pantalla y alrededores',mvis.length===1?' con estas capas':' con estas capas');mpinta()};
+const mcapas=()=>{const e=$('mcl');if(!e)return;const G=[...new Set(GM.K.map(k=>k.gr))];e.innerHTML=G.map(n=>`<h3>${n}</h3><ul class="l">${GM.K.filter(k=>k.gr===n&&k.p.length).map(k=>`<li><input type="checkbox" id="mk-${k.key}" data-mk="${k.key}" ${capas.has(k.key)?'checked':''}><label for="mk-${k.key}"><b>${k.e} ${esc(k.n)}</b><small>${nf(k.p.filter(phe).length)} de ${nf(k.p.length)}</small></label><button data-ms="${k.key}">Solo</button></li>`).join('')}</ul>`).join('')};
+const mpan=()=>{const e=$('mpi'),o=MV.sel;if(!e)return;e.hidden=!o;if(!o){e.innerHTML='';return}const i=o.it[0],h=phe(o),rx=CAN2[o.k.key];let ca='';
+if(!o.it.length&&rx){const zs=cerca(o),a=[...new Set(zs.flatMap(z=>z.i.map(x=>x[0])))].filter(x=>rx.test((IDX[x.id]||[,''])[1])&&!GM.B[x.id]);a.sort((p,q)=>on(p.id)-on(q.id));if(a.length)ca=`<details class="ps" style="margin:8px 0 0"><summary>¿Cuál es en tu guía? (${a.length})</summary><p>El mapa no dice cuál de estas es. Búscala por la descripción y márcala también aquí.</p><ul class="l">${a.slice(0,30).map(x=>x.max?cli(x):li(x)).join('')}</ul></details>`}
+e.innerHTML=`<div class="mph"><b>${esc(pnom(o))}</b><button id="mpx" aria-label="Cerrar">✕</button></div><p class="src" style="margin:0">${esc(o.ty)}${i&&i.n!==o.n?' · '+esc(o.n):''}</p>${o.it.map(i=>i.d?`<p>${esc(i.d)}</p>`:'').slice(0,1).join('')}${o.d?`<p${o.en?' lang="en"':''}>${esc(o.d)}</p>`:''}${o.lej?'<p class="pdt">La guía y el mapa dan sitios distintos. Prueba los dos.</p>':''}<div class="row"><button id="mpm" aria-pressed="${h}">${h?'Hecho ✓':'Marcar como hecho'}</button>${i?`<a class="bt" href="#ficha-${i.id}">Ver ficha</a>`:''}</div>${ca}`;e.scrollTop=0};
+/* centra un punto dejando sitio a su cuadro */
+const cen=(o,s)=>{const c=$('mcv');MV.s=s;MV.x=o.x;MV.y=o.y+(c?c.clientHeight:500)*.27/s};
+const msel=(o,ir)=>{MV.sel=o;MV.sel&&ir&&cen(o,Math.max(MV.s,12));mpan();mpinta()};
+const mbus=()=>{const e=$('mre'),w=nz(MV.q).split(/\s+/).filter(Boolean);if(!e)return;if(MV.q.trim().length<2){e.innerHTML='';return}const a=GM.P.filter(o=>{const t=nz(o.n+' '+o.ty+' '+o.k.n+' '+o.it.map(i=>i.n+' '+(i.d||'')).join(' '));return w.every(x=>t.includes(x))});
+const zs=GM.Z.filter(z=>w.every(x=>nz(z.n).includes(x)));e.innerHTML=`<p>${nf(a.length+zs.length)} resultados${a.length>25?', los 25 primeros':''}</p><ul class="l">${zs.map(z=>`<li><div class="x"><b>${esc(z.n)}</b><small>Zona</small></div><button data-mir="${z.x},${z.y}">Ir</button></li>`).join('')}${a.slice(0,25).map(o=>`<li><div class="x"><b>${o.k.e} ${esc(pnom(o))}</b><small>${esc(o.ty)}</small></div><button data-mo="${o.id}">Ir</button></li>`).join('')}</ul>`};
+const mruta=()=>{const c=$('mcv'),W=c.clientWidth/2/MV.s,H=c.clientHeight/2/MV.s;let a=mvis.filter(o=>!phe(o)&&Math.abs(o.x-MV.x)<W&&Math.abs(o.y-MV.y)<H);const n=a.length,d=(p,q)=>Math.hypot(p.x-q.x,p.y-q.y);a.sort((p,q)=>d(p,MV)-d(q,MV));a=a.slice(0,40);const R=[];let u=MV;while(a.length){let k=0;a.forEach((o,i)=>{if(d(o,u)<d(a[k],u))k=i});u=a.splice(k,1)[0];R.push(u)}
+MV.ruta=R.length>1?R:null;$('mrt').textContent=R.length>1?`Ruta con ${R.length} puntos${n>40?' de los '+nf(n)+' que hay a la vista: acerca el mapa para verlos todos':''}. Va en línea recta de uno al más cercano.`:'No hay bastantes puntos pendientes a la vista. Mueve el mapa o cambia las capas.';mpinta()};
+const mini=async()=>{const c=$('mcv');if(!c)return;try{await cargaMapa()}catch(_){$('mct').textContent='No se han podido cargar los puntos. Comprueba que mapa-datos.js está junto a la app.';return}
+if(!capas.size&&!mlez)GM.K.forEach(k=>k.cu&&capas.add(k.key));mlez=true;
+const v=MV.ir;MV.ir=null;if(v){if(v.p){const o=(GM.B[v.p]||[])[0];if(o){capas.add(o.k.key);cen(o,14);MV.sel=o}}else{const z=GM.Z.find(z=>z.z&&z.z.id===v.z);if(z){MV.x=z.x;MV.y=z.y;MV.s=9;MV.sel=null}}}
+$('mca').hidden=false;$('msf').hidden=!sinFondo;$('mfa').setAttribute('aria-pressed',MV.falta);$('mq').value=MV.q;mcapas();mfil();mpan();mbus();
+const T=new Map;let mov=0,d0=0;const pos=e=>{const b=c.getBoundingClientRect();return {x:e.clientX-b.left,y:e.clientY-b.top}},zoom=(f,q)=>{const W=c.clientWidth/2,H=c.clientHeight/2,s=MV.s,n=Math.max(.5,Math.min(48,s*f));MV.x+=(q.x-W)/s-(q.x-W)/n;MV.y+=(q.y-H)/s-(q.y-H)/n;MV.s=n;mpinta()};
+c.onpointerdown=e=>{try{c.setPointerCapture(e.pointerId)}catch(_){}T.set(e.pointerId,pos(e));if(T.size===1)mov=0;else{mov=99;const [a,b]=[...T.values()];d0=Math.hypot(a.x-b.x,a.y-b.y)}};
+c.onpointermove=e=>{const a=T.get(e.pointerId);if(!a)return;const q=pos(e);if(T.size===1){mov+=Math.hypot(q.x-a.x,q.y-a.y);if(mov>6){MV.x-=(q.x-a.x)/MV.s;MV.y-=(q.y-a.y)/MV.s;mpinta()}}T.set(e.pointerId,q);if(T.size===2){const [m,n]=[...T.values()],d=Math.hypot(m.x-n.x,m.y-n.y);if(d0)zoom(d/d0,{x:(m.x+n.x)/2,y:(m.y+n.y)/2});MV.x-=(q.x-a.x)/2/MV.s;MV.y-=(q.y-a.y)/2/MV.s;d0=d}};
+c.onpointerup=c.onpointercancel=e=>{const q=T.get(e.pointerId);T.delete(e.pointerId);if(e.type==='pointerup'&&q&&!T.size&&mov<=6){let h=null,m=1e9;for(const k of mhit){const d=Math.hypot(k.x-q.x,k.y-q.y);if(d<k.r&&d<m){m=d;h=k}}if(!h)msel(null);else if(h.o)msel(h.o);else{const xs=h.b.map(o=>o.x),ys=h.b.map(o=>o.y),w=Math.max(Math.max(...xs)-Math.min(...xs),(Math.max(...ys)-Math.min(...ys))*.7,.01);if(MV.s>=47||w<.05){const k=h.b.indexOf(MV.sel);msel(h.b[(k+1)%h.b.length])}else{MV.x=(Math.max(...xs)+Math.min(...xs))/2;MV.y=(Math.max(...ys)+Math.min(...ys))/2;MV.s=Math.min(48,Math.max(MV.s*1.8,c.clientWidth*.6/w));mpinta()}}}};
+c.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.2:1/1.2,pos(e))};MV.zoom=f=>zoom(f,{x:c.clientWidth/2,y:c.clientHeight/2});
+if(window.ResizeObserver)new ResizeObserver(mpinta).observe(c)};
+VI.mapa=['Mapa interactivo',()=>`<h2>Mapa interactivo</h2><div class="mbx"><canvas id="mcv" role="img" aria-label="Mapa de Leónida con los puntos de las capas elegidas"></canvas><div class="mbt"><button data-mz="1.6" aria-label="Acercar">+</button><button data-mz=".62" aria-label="Alejar">−</button><button data-mz="0" aria-label="Ver todo el mapa">⛶</button></div><div id="mpi" hidden></div></div><div class="row"><button id="mfa" aria-pressed="false">Solo lo que falta</button><button id="mru">Trazar ruta</button></div><p id="mrt" role="status"></p><p id="msf" class="pdt" hidden>No se ve la imagen de fondo: hace falta internet la primera vez, o esta versión no deja cargarla. Los puntos funcionan igual.</p><div class="row"><button data-baj="t" data-t="Guardar el mapa para verlo sin conexión"></button></div><p id="bajr" role="status"></p><p><label for="mq">Buscar en el mapa</label></p><input type="search" id="mq" placeholder="Gasolinera, Capri, Domestobot…"><div id="mre"></div><section id="mca" hidden><h3>Capas</h3><p id="mct"></p><div class="row"><button data-mt="c">Las del 100 %</button><button data-mt="t">Todas</button><button data-mt="n">Ninguna</button></div><div id="mcl"></div></section><p class="src">Marcar un punto unido a una ficha la marca también en la guía. Muchas notas del mapa están en inglés. Puntos: ${link('https://github.com/fbritoferreira/gta6','Open GTA 6 Map')}, con licencia ${link('https://creativecommons.org/licenses/by/4.0/deed.es','CC BY 4.0')}, traducidos en parte. Imagen del mapa: Rockstar Games.</p>`];
+document.addEventListener('click',e=>{const a=e.target.closest('[data-mp],[data-mzo]');if(a){MV.ir=a.dataset.mp?{p:a.dataset.mp}:{z:a.dataset.mzo};return}
+const b=e.target.closest('button');if(!b||cur!=='mapa'||!GM)return;const d=b.dataset;
+if('mz' in d){if(d.mz==='0'){MV.x=405;MV.y=497;MV.s=0;mpinta()}else MV.zoom(+d.mz)}
+else if(b.id==='mfa'){MV.falta=!MV.falta;b.setAttribute('aria-pressed',MV.falta);mfil()}
+else if(b.id==='mru'){if(MV.ruta){MV.ruta=null;b.textContent='Trazar ruta';$('mrt').textContent='';mpinta()}else{mruta();if(MV.ruta)b.textContent='Quitar ruta'}}
+else if(b.id==='mpx')msel(null);
+else if(b.id==='mpm'){pmarca(MV.sel,!phe(MV.sel));mpan();mfil();mcapas()}
+else if(d.ms){capas=new Set([d.ms]);MV.sel=null;mpan();gcap();mcapas();mfil();$('mcv').scrollIntoView({block:'center'})}
+else if(d.mt){capas=new Set(GM.K.filter(k=>d.mt==='t'||d.mt==='c'&&k.cu).map(k=>k.key));gcap();mcapas();mfil()}
+else if(d.mo){const o=GM.P.find(o=>o.id===d.mo);msel(o,true);$('mcv').scrollIntoView({block:'center'})}
+else if(d.mir){const [x,y]=d.mir.split(',');MV.x=+x;MV.y=+y;MV.s=9;msel(null);$('mcv').scrollIntoView({block:'center'})}});
+document.addEventListener('change',e=>{const x=e.target;if(cur!=='mapa'||!GM)return;if(x.dataset.mk){x.checked?capas.add(x.dataset.mk):capas.delete(x.dataset.mk);gcap();mfil()}else if(x.dataset.id)setTimeout(()=>{mfil();mcapas()},0)});
+document.addEventListener('input',e=>{if(e.target.id==='mq'){MV.q=e.target.value;mbus()}});
 /* ---------- IMÁGENES: se cargan de su web y quedan guardadas al verlas. Si existe mapas/NOMBRE, se usa esa ---------- */
 const IMV={};`fla-i-2|M11-2026/24/2026112412274252_2|F11-2026/24/2026112412274252_1
 fla-i-1|M11-2026/24/2026112412274252_4|F11-2026/24/2026112412274252_3
@@ -5473,7 +5547,7 @@ const una=async(u,d)=>{const h=new URL(u).host;if(!d[h])try{const r=await fetch(
 if(!navigator.serviceWorker?.controller)return false;const c=await caches.open(CMAP);if(!await verimg(u)){await new Promise(s=>setTimeout(s,400));await c.delete(u);return false}
 for(let i=0;i<20;i++){if(await c.match(u))return true;await new Promise(s=>setTimeout(s,100))}return false};
 const bajar=async k=>{const di=x=>{const e=document.getElementById('bajr');if(e)e.textContent=x};if(baja){baja.fin=true;return}
-const l=k==='m'?TMG.flatMap(g=>g[1]):Object.values(IMV).flat();baja={k,n:0,t:0};pinta();const ya=await ikeys(),us=[...new Set(l.map(m=>m.u))].filter(u=>!ya.has(nomi(u))),y=baja,d={};let mal=0,seg=0;y.t=us.length;pinta();di('');
+const l=k==='m'?TMG.flatMap(g=>g[1]):k==='t'?TILES:Object.values(IMV).flat();baja={k,n:0,t:0};pinta();const ya=await ikeys(),us=[...new Set(l.map(m=>m.u))].filter(u=>!ya.has(nomi(u))),y=baja,d=k==='t'?{[new URL(TILE).host]:1}:{};let mal=0,seg=0;y.t=us.length;pinta();di('');
 await Promise.all([0,1,2].map(async()=>{while(us.length&&!y.fin){const ok=await una(us.shift(),d).catch(()=>false);if(ok)seg=0;else{mal++;if(++seg>=12)y.fin=y.corte=true}y.n++;pinta()}}));
 const b=y.n-mal;baja=null;pinta();await cuen();di(!y.t?'Ya las tenías todas guardadas.':y.corte?`Guardadas ${b}. He parado porque fallan muchas seguidas: puede faltar conexión o espacio, o que la web no las deje cargar.`:mal?`Guardadas ${b}. Han fallado ${mal}: vuelve a pulsar para reintentar solo esas.`:y.fin?`Parado. Guardadas ${b}. Al volver a pulsar sigue por donde iba.`:`Listo. Imágenes guardadas ahora: ${b}.`)};
 const CRCT=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0});
@@ -5524,7 +5598,7 @@ $v.addEventListener('change',async e=>{if(e.target.id==='up'&&e.target.files[0])
 const st=document.getElementById('st'),red=()=>st.textContent='Progreso guardado en este dispositivo'+(navigator.onLine?'':' (sin conexión)');
 red();addEventListener('online',red);addEventListener('offline',red);
 navigator.storage?.persist?.().catch(()=>{});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.33.0, lista para usar sin conexión.'}).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.34.0, lista para usar sin conexión.'}).catch(()=>{});
 }
 </script>
 </body></html>
