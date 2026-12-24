@@ -2,9 +2,21 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.32.0** (23/12/2026)
+**Versión actual: 1.33.0** (23/12/2026)
 
 ## Historial de versiones
+
+### 1.33.0 · 24/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`
+
+**Añadido**
+- Fallos del juego: 10 errores conocidos, su estado y qué hacer. Los no arreglados salen también en su capítulo.
+- Vender lo robado: 5 compradores de botín con lo que pagan, 3 vías para coches y cómo se vende.
+- Gasolineras, talleres y tiendas: 19 Pay 'n' Spray, 14 talleres, 57 gasolineras, 18 peluquerías y 34 tiendas de ropa. Cada zona muestra los suyos.
+- Personajes: quién es quién, con 63 nombres.
+- 27 secretos nuevos y el código del escondite de los NoLeJales.
+- Vehículos: lista de los 18 contenedores con vehículo gratis. Ya estaban en la app, repartidos por condados.
+- El buscador encuentra servicios, personajes, compradores y fallos.
 
 ### 1.32.0 · 24/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`
@@ -467,6 +479,10 @@ Archivos: todos
 - Trucos: algunos requisitos cambian según la guía, como el de 250.000 $ o el de concentración ilimitada.
 - Cajeros de Yasmani: 1.000 a 1.500 $ cada uno según Vandal; 30.000 a 40.000 $ en total según otra guía.
 - Garaje McClane: una guía dice que solo sale si rechazas el trato de Méndez.
+- Ropa: el juego tiene 67 tiendas y solo hay barrio publicado de 34.
+- Talleres: de 7 de los 14 solo se sabe el condado.
+- Cinco secretos salen de una sola web: la cueva de Stranger Things, la aldea de gnomos, la caseta de Braithwaite, Jason y Lucía de mayores y el mensaje de la radio.
+- Plan de Raúl: Beebom dice que el parche del 30 de noviembre lo arregla; otras guías, que no.
 - Garaje Scuttlebutt Drive: una guía lo nombra sin dar datos. No está en la lista.
 
 ## Cómo actualizar la app
