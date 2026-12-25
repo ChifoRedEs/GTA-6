@@ -2,9 +2,15 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.40.0** (25/12/2026)
+**Versión actual: 1.40.1** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.40.1 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/sin-conexion.js` y `js/vistas/servicios.js`. Hace falta tener antes la 1.40.0.
+
+**Cambiado**
+- Gasolineras, talleres y tiendas: cada desplegable se divide en otros por condado, como en Coches y barcos especiales. Desde el buscador se abren los dos solos.
 
 ### 1.40.0 · 25/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/imagenes.js`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/desafios-y-codigos.js`, `js/vistas/fichas.js`, `js/vistas/piezas.js`, `js/vistas/secciones.js` y `js/vistas/servicios.js`. Hace falta tener antes la 1.39.0.
