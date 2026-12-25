@@ -282,7 +282,7 @@ Rhino Tank|Hauners
 Ridgway|Hauners
 Valkyrie|`)],
 ['Obra y campo',mk('veh',`
-B3000 Excavator|Dinka
+B3000 Excavator|Brute
 Bulldozer|HVY
 CR5013|MTL
 Dump|MTL. Frogswater y río Nehrling

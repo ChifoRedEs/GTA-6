@@ -2,9 +2,24 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.37.0** (25/12/2026)
+**Versión actual: 1.38.0** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.38.0 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/enciclopedia.js`, `js/vistas/fichas.js`, `js/vistas/servicios.js` y uno nuevo, `js/datos/descripciones.js`. Hace falta tener antes la 1.37.0.
+
+**Corregido**
+- Buscador: «Abrir» lleva al personaje buscado y lo marca, no al principio de la página. Lo mismo con talleres, tiendas, compradores y fallos del juego.
+- La excavadora B3000 es de la marca Brute.
+
+**Añadido**
+- Todas las fichas tienen una explicación. Hay 840 textos propios: vehículos, armas, animales, tiendas, desafíos y trofeos.
+- Vehículos: a qué coche real se parecen y, en casi todos, sus datos de serie (velocidad, aceleración, tracción, cerradura, localizador y precio de registro).
+- Armas: para qué sirve cada una, su daño y qué armerías la venden.
+- Variantes únicas: enlace a su modelo de serie, cuando se sabe cuál es.
+- «Más detalles»: la nota del mapa interactivo sale ahora también en la ficha.
+- «Misión relacionada»: enlace a la misión que se nombra en la ficha.
 
 ### 1.37.0 · 25/12/2026
 Archivos: la app completa, porque casi todo cambia de sitio
@@ -603,4 +618,4 @@ Los puntos del mapa salen de Open GTA 6 Map (CC BY 4.0). Los `.js` se cargan en 
 
 ## Fuentes
 
-Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull, GameSpot, VGC, KeenGamer, OpenLeonida, MagGTA, TimeSaver, Tracker.gg, PowerPyx, GTA6Guides, GTA6Karte, HeistAtlas, Rockstar Report, VI Field Guide, AllGTAWorld, TheClick, LibertyCity y Vice Tally. Listas de flamencos, canastas, arte de Ahol y submarinos: PowerPyx, Metaforge, GTA Culture, Neon Lights Media, Games.gg, Conquest Capped, GTAside, Everything Edinburgh, Fextralife, DamnModz, GTA6 Tours, The Games Wiki y GTA Culture. Los enlaces a cada guía están dentro de la app.
+Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull, GameSpot, VGC, KeenGamer, OpenLeonida, MagGTA, TimeSaver, Tracker.gg, PowerPyx, GTA6Guides, GTA6Karte, HeistAtlas, Rockstar Report, VI Field Guide, GTA HUB, GTADB, GTA VI Explorer, AllGTAWorld, TheClick, LibertyCity y Vice Tally. Listas de flamencos, canastas, arte de Ahol y submarinos: PowerPyx, Metaforge, GTA Culture, Neon Lights Media, Games.gg, Conquest Capped, GTAside, Everything Edinburgh, Fextralife, DamnModz, GTA6 Tours, The Games Wiki y GTA Culture. Los enlaces a cada guía están dentro de la app.

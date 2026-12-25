@@ -1,13 +1,16 @@
 /* Rutas, botones y arranque */
-const go=first=>{const h=location.hash.slice(1),fi=h.startsWith('ficha-')&&IDX[h.slice(6)],vu=pos&&pos.h===h?pos:null;
+/* #pantalla--elemento abre la pantalla en ese elemento */
+const go=first=>{const [h,al]=location.hash.slice(1).split('--'),fi=h.startsWith('ficha-')&&IDX[h.slice(6)],vu=pos&&pos.h===h?pos:null;
 if(fi&&!ant.startsWith('ficha-'))pos={h:ant,y:scrollY,q:$('q').value,o:[...$v.querySelectorAll('details')].map(d=>d.open)};else if(!fi)pos=null;ant=h;ficha=fi||null;const m=h.match(/^capitulo-([1-5])$/),zz=ZS.find(z=>'zona-'+z.id===h),n=fi?'ficha':m?'ruta':zz?'zonas':VI[h]&&h!=='ficha'?h:'inicio',was=here()+(zona?.id||'');zona=zz||null;
 if(m)cap=m[1]-1;else if(n==='ruta')cap=curCap();cur=n;open=-1;$('q').value='';$('res').hidden=true;$('res').innerHTML='';$v.hidden=false;draw();
+const ir=al&&$('ir-'+al);if(ir){ir.closest('details')?.setAttribute('open','');ir.classList.add('here');ir.scrollIntoView({block:'center'});return}
 const tg=jump&&n==='ruta'&&$(jump);jump='';if(tg){const b=tg.closest('li')||tg;b.classList.add('here');b.scrollIntoView({block:'start'})}else if(first!==true&&was!==here()+(zona?.id||''))n==='inicio'?scrollTo(0,0):subir();else if(fi)subir();
 if(vu){$v.querySelectorAll('details').forEach((d,i)=>d.open=!!vu.o[i]);if(vu.q.trim().length>1){$('q').value=vu.q;search(vu.q)}scrollTo(0,vu.y)}};
 $('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.m;open=open===k?-1:k;menu();$('nav').children[k].focus()});
 $('mn').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();go();subir()}});
 document.addEventListener('click',e=>{if(open>=0&&!e.composedPath().some(n=>n.tagName==='NAV')){open=-1;menu()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&open>=0){const k=open;open=-1;menu();$('nav').children[k].focus()}});
+$('res').addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();go()}});
 $('q').addEventListener('input',e=>{if(open>=0){open=-1;menu()}search(e.target.value)});
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
 const lives=()=>document.querySelectorAll('[data-live]').forEach(e=>e.textContent=nf(live[e.dataset.live]()));
