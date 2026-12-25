@@ -99,7 +99,7 @@ input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px
 <nav aria-label="Secciones"><div class="nv" id="nav"></div><div class="wrap" style="padding-block:6px 8px"><input type="search" id="q" placeholder="Buscar misión, zona, arma, código…" aria-label="Buscar en la guía" autocomplete="off"></div><div id="mn" hidden></div></nav>
 <main class="wrap" id="m"><div id="res" hidden></div><div id="v"></div></main>
 <dialog id="vis" aria-labelledby="visn"><header><h2 id="visn"></h2><button id="visx">Cerrar</button></header><div id="visc"></div></dialog>
-<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.36.0.</span></div></footer>
+<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.36.1.</span></div></footer>
 
 <script>
 {
@@ -4965,7 +4965,7 @@ const search=q=>{const on=q.trim().length>1,was=!$('res').hidden;$('res').hidden
 let ant='',pos=null;
 /* ---------- MAPA INTERACTIVO: los puntos están en mapa-datos.js y se cargan al abrirlo ---------- */
 const TILE='https://gta6.fbritoferreira.com/tiles/day/',TILES=[];
-for(const [z,x0,x1,y0,y1] of [[0,0,2,0,3],[1,1,4,1,6],[2,2,9,3,12]])for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)TILES.push({u:TILE+z+'/'+z+','+y+','+x+'.webp'});
+for(const [z,x0,x1,y0,y1] of [[2,2,9,3,12]])for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)TILES.push({u:TILE+z+'/'+z+','+y+','+x+'.webp'});
 let GM=null,gmp;
 const cargaMapa=()=>gmp||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='mapa-datos.js';s.onload=()=>{const g=window.GMAPA,K=g.k.map(([key,n,c,e,gr,cu])=>({key,n,c,e,gr,cu,p:[]})),P=g.p.split('\n').map(l=>{const [id,k,ty,x,y,n,d,lk,f]=l.split('|'),o={id:'m-'+id.toLowerCase(),k:K[k],ty:g.t[ty],x:x/10,y:y/10,n,d,it:lk?lk.split(',').map(i=>IDX[i]).filter(Boolean).map(a=>a[0]):[],lej:f&2};
 o.cont=o.it.length&&o.it[0].max>1;o.k.p.push(o);return o});const B={};P.forEach(o=>o.it.forEach(i=>(B[i.id]=B[i.id]||[]).push(o)));const PI={};P.forEach(o=>PI[o.id]=o);const V={};for(const k in g.v||{}){const q=k[0]==='?';V[q?k.slice(1):k]={q,p:g.v[k].split(',').map(x=>PI['m-'+x]).filter(Boolean)}}GM={K,P,B,V,Z:g.z.map(([n,x,y])=>({n,x:x/10,y:y/10,z:ZS.find(z=>z.n===n)})),D:g.d};ok(GM)};s.onerror=()=>{gmp=null;no()};document.head.append(s)});
@@ -4978,16 +4978,22 @@ const cerca=o=>[...GM.Z].filter(z=>z.z).sort((a,b)=>Math.hypot(a.x-o.x,a.y-o.y)-
 const MV={x:405,y:497,s:0,sel:null,falta:false,ruta:null,q:''};let capas,mvis=[],mhit=[],mlez=false;
 try{capas=new Set(JSON.parse(localStorage.getItem('guia-gta6-capas'))||undefined)}catch(_){capas=new Set}
 const gcap=()=>{try{localStorage.setItem('guia-gta6-capas',JSON.stringify([...capas]))}catch(_){}};
-const TC=new Map;let sinFondo=false,fondoOk=false;
-const losa=(z,y,x)=>{const u=TILE+z+'/'+z+','+y+','+x+'.webp';let i=TC.get(u);if(i){TC.delete(u);TC.set(u,i);return i.ok?i:null}
-i=new Image;i.onload=()=>{i.ok=true;fondoOk=true;sinFondo=false;mpinta()};i.onerror=()=>{i.mal=true;if(!fondoOk){sinFondo=true;const f=$('msf');if(f)f.hidden=false}mpinta()};i.src=u;TC.set(u,i);if(TC.size>26){const k=[...TC.keys()].find(k=>!k.includes('/day/0/'));if(k)TC.delete(k)}return null};
+/* Fondo: la app lleva el mapa entero (fondo-0) y seis trozos con más detalle. De la web solo sale el detalle de cerca, encima; si falla, debajo sigue el de la app */
+const TC=new Map,FO=[];let sinFondo=false,webOk=false,webMal=0;
+const fondo=n=>{let i=FO[n];if(i)return i.ok?i:null;i=FO[n]=new Image;i.onload=()=>{i.ok=true;if(!n){sinFondo=false;const f=$('msf');if(f)f.hidden=true}mpinta()};i.onerror=()=>{if(!n){sinFondo=true;const f=$('msf');if(f)f.hidden=false}i.v=(i.v||0)+1;if(i.v<4)setTimeout(()=>{i.src='fondo-'+n+'.webp?r='+i.v},i.v*2000);mpinta()};i.src='fondo-'+n+'.webp';return null};
+const losa=(z,y,x)=>{const u=TILE+z+'/'+z+','+y+','+x+'.webp';let i=TC.get(u);if(i){TC.delete(u);TC.set(u,i);return i.ok?i:null}if(!webOk&&webMal>=8)return null;
+i=new Image;i.onload=()=>{i.ok=webOk=true;mpinta()};i.onerror=()=>{webMal++;i.v=(i.v||0)+1;/* una copia rota guardada se borra antes de volver a pedirla */
+if(window.caches)caches.open('guia-gta6-mapas').then(c=>c.delete(u)).catch(()=>{});if(i.v<4&&(webOk||webMal<8))setTimeout(()=>{if(TC.get(u)===i){i.src='';i.src=u}},i.v*2500)};i.src=u;TC.set(u,i);if(TC.size>24)TC.delete(TC.keys().next().value);return null};
+addEventListener('online',()=>{webMal=0;for(const [k,i] of TC)if(!i.ok)TC.delete(k);mpinta()});
 let mrq=0;const mpinta=()=>{if(!mrq)mrq=requestAnimationFrame(()=>{mrq=0;mdib()})};
 const mdib=()=>{const c=$('mcv');if(!c||!GM)return;const W=c.clientWidth,H=c.clientHeight,r=Math.min(2,devicePixelRatio||1);if(!W)return;if(c.width!==Math.round(W*r)||c.height!==Math.round(H*r)){c.width=Math.round(W*r);c.height=Math.round(H*r)}
 const min=Math.min(W/470,H/575);if(!MV.s)MV.s=min;MV.s=Math.max(min*.8,Math.min(48,MV.s));MV.x=Math.max(170,Math.min(640,MV.x));MV.y=Math.max(210,Math.min(780,MV.y));
-const g=c.getContext('2d'),s=MV.s,X=x=>(x-MV.x)*s+W/2,Y=y=>(y-MV.y)*s+H/2;g.setTransform(r,0,0,r,0,0);g.fillStyle='#005b91';g.fillRect(0,0,W,H);
+const g=c.getContext('2d'),s=MV.s,X=x=>(x-MV.x)*s+W/2,Y=y=>(y-MV.y)*s+H/2;g.setTransform(r,0,0,r,0,0);g.fillStyle='#015a90';g.fillRect(0,0,W,H);
 const x0=MV.x-W/2/s,x1=MV.x+W/2/s,y0=MV.y-H/2/s,y1=MV.y+H/2/s;
 let zz=0;while(zz<3&&4*2**zz<s*r*.7)zz++;
-for(const z of zz?[0,zz]:[0]){const u=256/2**z,m=4*2**z-1;for(let ty=Math.max(0,Math.floor(y0/u));ty<=Math.min(m,Math.floor(y1/u));ty++)for(let tx=Math.max(0,Math.floor(x0/u));tx<=Math.min(m,Math.floor(x1/u));tx++){const i=losa(z,ty,tx);if(i)g.drawImage(i,X(tx*u),Y(ty*u),u*s+.6,u*s+.6)}}
+const f0=fondo(0);if(f0)g.drawImage(f0,X(128),Y(128),512*s,768*s);
+if(s*r>2.6)for(let n=0;n<6;n++){const a=128+256*(n%2),b=128+256*(n>>1);if(a>x1||a+256<x0||b>y1||b+256<y0)continue;const i=fondo(n+1);if(i)g.drawImage(i,X(a),Y(b),256*s+.6,256*s+.6)}
+if(zz>1)for(const z of zz>2?[2,3]:[2]){const u=256/2**z,m=4*2**z-1;for(let ty=Math.max(0,Math.floor(y0/u));ty<=Math.min(m,Math.floor(y1/u));ty++)for(let tx=Math.max(0,Math.floor(x0/u));tx<=Math.min(m,Math.floor(x1/u));tx++){const i=losa(z,ty,tx);if(i)g.drawImage(i,X(tx*u),Y(ty*u),u*s+.6,u*s+.6)}}
 if(sinFondo){g.fillStyle='#e9dfc3';g.strokeStyle='#cbb98a';for(const d of GM.D){g.beginPath();for(let i=0;i<d.length;i+=2)g[i?'lineTo':'moveTo'](X(d[i]/10),Y(d[i+1]/10));g.closePath();g.fill();g.stroke()}}
 g.textAlign='center';g.textBaseline='middle';mhit=[];
 const L=mvis.filter(o=>o.x>x0-1&&o.x<x1+1&&o.y>y0-1&&o.y<y1+1),B=new Map,cel=s>=14&&L.length<500?0:38;
@@ -5021,7 +5027,7 @@ c.onpointermove=e=>{const a=T.get(e.pointerId);if(!a)return;const q=pos(e);if(T.
 c.onpointerup=c.onpointercancel=e=>{const q=T.get(e.pointerId);T.delete(e.pointerId);if(e.type==='pointerup'&&q&&!T.size&&mov<=6){let h=null,m=1e9;for(const k of mhit){const d=Math.hypot(k.x-q.x,k.y-q.y);if(d<k.r&&d<m){m=d;h=k}}if(!h)msel(null);else if(h.o)msel(h.o);else{const xs=h.b.map(o=>o.x),ys=h.b.map(o=>o.y),w=Math.max(Math.max(...xs)-Math.min(...xs),(Math.max(...ys)-Math.min(...ys))*.7,.01);if(MV.s>=47||w<.05){const k=h.b.indexOf(MV.sel);msel(h.b[(k+1)%h.b.length])}else{MV.x=(Math.max(...xs)+Math.min(...xs))/2;MV.y=(Math.max(...ys)+Math.min(...ys))/2;MV.s=Math.min(48,Math.max(MV.s*1.8,c.clientWidth*.6/w));mpinta()}}}};
 c.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.2:1/1.2,pos(e))};MV.zoom=f=>zoom(f,{x:c.clientWidth/2,y:c.clientHeight/2});
 if(window.ResizeObserver)new ResizeObserver(mpinta).observe(c)};
-VI.mapa=['Mapa interactivo',()=>`<h2>Mapa interactivo</h2><div class="mbx"><canvas id="mcv" role="img" aria-label="Mapa de Leónida con los puntos de las capas elegidas"></canvas><div class="mbt"><button data-mz="1.6" aria-label="Acercar">+</button><button data-mz=".62" aria-label="Alejar">−</button><button data-mz="0" aria-label="Ver todo el mapa">⛶</button></div><div id="mpi" hidden></div></div><div class="row"><button id="mfa" aria-pressed="false">Solo lo que falta</button><button id="mru">Trazar ruta</button></div><p id="mrt" role="status"></p><p id="msf" class="pdt" hidden>No se ve la imagen de fondo: hace falta internet la primera vez, o esta versión no deja cargarla. Los puntos funcionan igual.</p><div class="row"><button data-baj="t" data-t="Guardar el mapa para verlo sin conexión"></button></div><p id="bajr" role="status"></p><p><label for="mq">Buscar en el mapa</label></p><input type="search" id="mq" placeholder="Gasolinera, Capri, Domestobot…"><div id="mre"></div><section id="mca" hidden><h3>Capas</h3><p id="mct"></p><div class="row"><button data-mt="c">Las del 100 %</button><button data-mt="t">Todas</button><button data-mt="n">Ninguna</button></div><div id="mcl"></div></section><p class="src">Marcar un punto unido a una ficha la marca también en la guía. Los nombres propios del juego se quedan como están. Puntos: ${link('https://github.com/fbritoferreira/gta6','Open GTA 6 Map')}, con licencia ${link('https://creativecommons.org/licenses/by/4.0/deed.es','CC BY 4.0')}, traducidos. Imagen del mapa: Rockstar Games.</p>`];
+VI.mapa=['Mapa interactivo',()=>`<h2>Mapa interactivo</h2><div class="mbx"><canvas id="mcv" role="img" aria-label="Mapa de Leónida con los puntos de las capas elegidas"></canvas><div class="mbt"><button data-mz="1.6" aria-label="Acercar">+</button><button data-mz=".62" aria-label="Alejar">−</button><button data-mz="0" aria-label="Ver todo el mapa">⛶</button></div><div id="mpi" hidden></div></div><div class="row"><button id="mfa" aria-pressed="false">Solo lo que falta</button><button id="mru">Trazar ruta</button></div><p id="mrt" role="status"></p><p id="msf" class="pdt" hidden>No se ve la imagen de fondo: falta algún archivo «fondo». Los puntos funcionan igual.</p><div class="row"><button data-baj="t" data-t="Guardar el detalle de cerca para verlo sin conexión"></button></div><p id="bajr" role="status"></p><p><label for="mq">Buscar en el mapa</label></p><input type="search" id="mq" placeholder="Gasolinera, Capri, Domestobot…"><div id="mre"></div><section id="mca" hidden><h3>Capas</h3><p id="mct"></p><div class="row"><button data-mt="c">Las del 100 %</button><button data-mt="t">Todas</button><button data-mt="n">Ninguna</button></div><div id="mcl"></div></section><p class="src">Marcar un punto unido a una ficha la marca también en la guía. Los nombres propios del juego se quedan como están. Puntos: ${link('https://github.com/fbritoferreira/gta6','Open GTA 6 Map')}, con licencia ${link('https://creativecommons.org/licenses/by/4.0/deed.es','CC BY 4.0')}, traducidos. Imagen del mapa: Rockstar Games.</p>`];
 document.addEventListener('click',e=>{const a=e.target.closest('[data-mp],[data-mzo]');if(a){MV.ir=a.dataset.mp?{p:a.dataset.mp}:{z:a.dataset.mzo};return}
 const b=e.target.closest('button');if(!b||cur!=='mapa'||!GM)return;const d=b.dataset;
 if('mz' in d){if(d.mz==='0'){MV.x=405;MV.y=497;MV.s=0;mpinta()}else MV.zoom(+d.mz)}
@@ -5579,7 +5585,7 @@ const una=async(c,u)=>{if(!await verimg(u)){await new Promise(s=>setTimeout(s,40
 const bajar=async()=>{const di=x=>{const e=$('bajr');if(e)e.textContent=x};if(baja){baja.fin=true;return}if(!navigator.serviceWorker?.controller){di('Cierra la app, vuelve a abrirla con conexión y prueba otra vez.');return}
 const y=baja={n:0,t:0};pinta();let mal=0,seg=0;try{const c=await caches.open(CMAP),ya=new Set((await c.keys()).map(r=>r.url)),us=TILES.map(m=>m.u).filter(u=>!ya.has(u));y.t=us.length;pinta();di('');
 await Promise.all([0,1,2].map(async()=>{while(us.length&&!y.fin){const ok=await una(c,us.shift()).catch(()=>false);if(ok)seg=0;else{mal++;if(++seg>=12)y.fin=y.corte=true}y.n++;pinta()}}))}catch(_){y.corte=true}
-const b=y.n-mal;baja=null;pinta();di(y.corte?`Guardadas ${b} partes. He parado porque fallan muchas: puede faltar conexión o espacio.`:!y.t?'El mapa ya estaba guardado.':mal?`Han fallado ${mal} partes. Vuelve a pulsar para reintentar solo esas.`:y.fin?'Parado. Al volver a pulsar sigue por donde iba.':'Listo. El mapa ya se ve sin conexión.')};
+const b=y.n-mal;baja=null;pinta();di(y.corte?`Guardadas ${b} partes. He parado porque fallan muchas: puede faltar conexión o espacio.`:!y.t?'El detalle ya estaba guardado.':mal?`Han fallado ${mal} partes. Vuelve a pulsar para reintentar solo esas.`:y.fin?'Parado. Al volver a pulsar sigue por donde iba.':'Listo. El detalle de cerca ya se ve sin conexión.')};
 document.addEventListener('click',e=>{if(e.target.closest('[data-baj]'))bajar()});
 $('visc').addEventListener('click',e=>{const m=e.target;if(m.tagName!=='IMG')return;const z=m.parentNode,r=m.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;if(z.classList.toggle('gr')){z.scrollLeft=fx*m.offsetWidth-z.clientWidth/2;z.scrollTop=fy*m.offsetHeight-z.clientHeight/2}});
 dg.addEventListener('close',()=>{$('visc').innerHTML='';if(history.state&&history.state.vis)history.back()});addEventListener('popstate',()=>{if(dg.open)dg.close()});
@@ -5621,7 +5627,7 @@ $v.addEventListener('change',async e=>{if(e.target.id==='up'&&e.target.files[0])
 const st=document.getElementById('st'),red=()=>st.textContent='Progreso guardado en este dispositivo'+(navigator.onLine?'':' (sin conexión)');
 red();addEventListener('online',red);addEventListener('offline',red);
 navigator.storage?.persist?.().catch(()=>{});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.36.0, lista para usar sin conexión.'}).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.36.1, lista para usar sin conexión.'}).catch(()=>{});
 }
 </script>
 </body></html>

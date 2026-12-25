@@ -2,9 +2,19 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.36.0** (25/12/2026)
+**Versión actual: 1.36.1** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.36.1 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `mapa-datos.js` (el mismo de la 1.36.0), `LICENCIAS-FUENTES.txt` y siete nuevos, `fondo-0.webp` a `fondo-6.webp` (van junto a `index.html`)
+
+**Añadido**
+- El fondo del mapa interactivo va dentro de la app. Se ve sin conexión desde el principio, sin guardar nada antes, y también en el artefacto.
+
+**Cambiado**
+- Con internet, al acercarte mucho se añade más detalle encima. Si esa parte falla, debajo sigue el mapa de la app.
+- El botón de guardar sirve ahora solo para ese detalle de cerca.
 
 ### 1.36.0 · 25/12/2026
 Archivos: `index.html`, `mapa-datos.js`, `sw.js`, `README.md`
@@ -553,6 +563,7 @@ El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de 
 |---|---|
 | `index.html` | La app completa: diseño, datos y funciones |
 | `mapa-datos.js` | Puntos del mapa interactivo, de Open GTA 6 Map (CC BY 4.0) |
+| `fondo-0.webp` a `fondo-6.webp` | Fondo del mapa interactivo |
 | `sw.js` | Uso sin conexión. Su número de versión cambia en cada entrega |
 | `manifest.webmanifest` | Nombre, colores e iconos al instalarla |
 | `icons/` | Iconos de la app |

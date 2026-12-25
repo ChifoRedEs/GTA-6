@@ -197,4 +197,4 @@ Puntos del mapa interactivo (mapa-datos.js)
 Open GTA 6 Map, de fbritoferreira: https://github.com/fbritoferreira/gta6
 Licencia CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es
 Cambios: nombres, tipos y notas traducidos y resumidos, y puntos unidos a las fichas de la guía.
-La imagen del mapa es de Rockstar Games.
+La imagen del mapa (fondo-0.webp a fondo-6.webp y el detalle de cerca) es de Rockstar Games y llega a través de esa misma web.
