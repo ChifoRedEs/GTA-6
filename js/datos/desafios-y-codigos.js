@@ -164,7 +164,6 @@ Dr. Merle, en Frank's Waffles|00-00-02
 Puesto del valle del Pelican (ordenador)|CLEAVES
 Puesto del valle del Pelican (caja fuerte)|0072
 Base submarina de Burg 1, en Cayos Riquezas|80085
-Saber Shipping, en Balsero|1122
 Club Mount Hailes, en Waning Sands|1818
 Fleeca de Cayo Lento (caja fuerte)|1747
 Casa abandonada de Emerald Springs, por el tejado|23554
@@ -210,5 +209,5 @@ Garaje de Red Apple Orchard|360782
 Garaje de Anthony's Auto Repair, en Frogswater|120113
 Comercio ilegal de zapatillas (segunda caja)|4124
 Depósito de Saber Shipping|8046
-Instalaciones de Saber Shipping|1122
+Instalaciones de Saber Shipping, en Balsero|1122
 Depósito de vehículos de Crosstown|5270`);

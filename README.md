@@ -2,9 +2,20 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.39.0** (25/12/2026)
+**Versión actual: 1.40.0** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.40.0 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/imagenes.js`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/desafios-y-codigos.js`, `js/vistas/fichas.js`, `js/vistas/piezas.js`, `js/vistas/secciones.js` y `js/vistas/servicios.js`. Hace falta tener antes la 1.39.0.
+
+**Cambiado**
+- Doce páginas pasan a grupos desplegables, cerrados al entrar: Personajes, Requisitos, Finales, Fallos, Mapas, Encuentros, Huevos de Pascua, Armas, Vehículos, Vender, Trucos y Consejos.
+- Requisitos se divide en seis grupos y los códigos en cinco. Los que cambian en cada partida van aparte.
+- Al abrir algo desde el buscador, su grupo se despliega solo.
+
+**Quitado**
+- Un código repetido de Saber Shipping.
 
 ### 1.39.0 · 25/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/imagenes.js`, `js/app/mapa.js`, `js/app/navegacion.js` y `js/app/sin-conexion.js`. Hace falta tener antes la 1.38.0.

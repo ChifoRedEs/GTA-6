@@ -12,6 +12,8 @@ const cc=a=>`<ul class="l">${a.map(i=>cli(i)).join('')}</ul>`;
 const bar=(d,t)=>`<div class="bar"><i style="width:${Math.min(d/t*100,100)}%"></i></div>`;
 const live=[];
 const det=(t,f,tot,body,intro='',u='')=>{live.push(f);return `<details><summary>${t}<span><i data-live="${live.length-1}" style="font-style:normal">${nf(f())}</i>/${nf(tot)}</span></summary>${intro?`<p>${intro}</p>`:''}${body}</details>`};
+/* grupo desplegable sin progreso: título, dato de la derecha, contenido */
+const gru=(t,n,body,intro='',id='')=>`<details${id?` id="${id}"`:''}><summary>${t}<span>${n}</span></summary>${intro?`<p>${intro}</p>`:''}${body}</details>`;
 const tog=()=>`<div class="row"><button id="pend" aria-pressed="${document.body.classList.contains('pend')}">Solo pendientes</button></div>`;
 const arrows=s=>[...s].map(c=>({U:'↑',D:'↓',L:'←',R:'→'})[c]).join('');
 const words=s=>[...s].map(c=>({U:'arriba',D:'abajo',L:'izquierda',R:'derecha'})[c]).join(', ');

@@ -128,22 +128,22 @@ ${f?`<section class="pdt"><b>Ficha incompleta.</b> ${f}</section>`:''}
 <div class="row">${n>0?`<a class="bt" href="#ficha-${a[n-1].id}">Anterior: ${esc(a[n-1].n)}</a>`:''}${n<a.length-1?`<a class="bt" href="#ficha-${a[n+1].id}">Siguiente: ${esc(a[n+1].n)}</a>`:''}</div>
 ${u&&u.startsWith('http')?`<p class="src">Fuente, solo por si quieres contrastar: ${link(u,/3djuegos/.test(u)?'3DJuegos':/vidaextra/.test(u)?'Vidaextra':/vandal/.test(u)?'Vandal':'web original')}. No hace falta para completar la guía.</p>`:''}`}];
 VI.finales=['Finales',()=>{const b=a=>`<ul class="l">${L(a).map(([n,d])=>`<li><div class="x"><b>${esc(n)}</b><small>${esc(d)}</small></div></li>`).join('')}</ul>`;return `<h2>Finales</h2><p>Hay más de una docena, contando las escenas de los créditos. Esta página tiene spoilers.</p>
-<section><h3>El mejor final</h3>${b(`Perfil Profesional o Reincidente|En los dos. Evita el trato con Méndez y que os disparen en el puente
+${gru('El mejor final',5,b(`Perfil Profesional o Reincidente|En los dos. Evita el trato con Méndez y que os disparen en el puente
 Relación Al rojo vivo o Locos de amor|Al terminar el juego se queda fija: ya no se puede subir
 2.000.000 $ en el ahorro familiar|Sin ellos, el final es parecido, pero algo peor
 Disparar a Méndez|En «Custodia preventiva»
-Escapar a nado|En la última decisión de «El final del camino»`)}</section>
-<section><h3>Qué decide el final</h3>${b(`La relación|Al rojo vivo y Locos de amor abren los buenos. Cómplices y En la cuerda floja, los demás
+Escapar a nado|En la última decisión de «El final del camino»`))}
+${gru('Qué decide el final',3,b(`La relación|Al rojo vivo y Locos de amor abren los buenos. Cómplices y En la cuerda floja, los demás
 El perfil criminal|Violento, Psicópata e Irremediable empeoran el resultado
-El dinero|Los 2.000.000 $ cambian la escena posterior`)}</section>
-<section><h3>Si no disparas a Méndez</h3>${b(`Cuándo se puede elegir|Solo si Jason es Violento, Psicópata o Irremediable. Con mejor perfil, Méndez muere igual
+El dinero|Los 2.000.000 $ cambian la escena posterior`))}
+${gru('Si no disparas a Méndez',3,b(`Cuándo se puede elegir|Solo si Jason es Violento, Psicópata o Irremediable. Con mejor perfil, Méndez muere igual
 Qué pasa|El juego acaba antes, al huir del ático. No llegáis al coche
-Resultados|Según relación y dinero: muere uno, mueren los dos, sobreviven juntos o separados, y pueden acabar libres o detenidos`)}</section>
-<section><h3>Si disparas a Méndez</h3>${b(`Qué pasa|Sigue la huida en coche y llegas a la última decisión
-Resultados|Según relación y perfil: puede morir uno o los dos, o quedar uno preso. La escena final cambia con los 2.000.000 $`)}</section>
-<section><h3>Cómo verlos todos</h3>${b(`Guarda a mano antes de pagar a Abe|En una ranura aparte, y sin haber llegado aún a 2.000.000 $
+Resultados|Según relación y dinero: muere uno, mueren los dos, sobreviven juntos o separados, y pueden acabar libres o detenidos`))}
+${gru('Si disparas a Méndez',2,b(`Qué pasa|Sigue la huida en coche y llegas a la última decisión
+Resultados|Según relación y perfil: puede morir uno o los dos, o quedar uno preso. La escena final cambia con los 2.000.000 $`))}
+${gru('Cómo verlos todos',3,b(`Guarda a mano antes de pagar a Abe|En una ranura aparte, y sin haber llegado aún a 2.000.000 $
 Después de los créditos|Vuelves a justo antes de «Custodia preventiva». El perfil puede cambiar; la relación, no
-Escena tras los créditos|Hay una: no los saltes`)}</section><p class="src">Fuente: ${link(V+'finales','Vandal')}</p>`}];
+Escena tras los créditos|Hay una: no los saltes`))}<p class="src">Fuente: ${link(V+'finales','Vandal')}</p>`}];
 VI.estado=['Estado de las fichas',()=>{const G={};Object.values(IDX).forEach(([i,t])=>{const k=/^Capítulo/.test(t)?'Misiones de historia':/^Secundaria/.test(t)?'Secundarias':/^(Se pierde|Antes)/.test(t)?'Avisos de cada capítulo':/^(Saltos|Vuelos)/.test(t)?'Acrobacias':t.replace(/,.*/,'');(G[k]=G[k]||[0,[]])[0]++;if(falta(i,t))G[k][1].push([i,t])});
 const T=Object.values(IDX).length,F=Object.values(G).reduce((s,g)=>s+g[1].length,0);
 return `<h2>Estado de las fichas</h2><p>Cada elemento tiene su ficha dentro de la app. Aquí ves cuáles están incompletas.</p><div class="big">${nf(T-F)} de ${nf(T)}</div>${bar(T-F,T)}
