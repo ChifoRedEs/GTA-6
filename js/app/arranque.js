@@ -18,16 +18,19 @@ const lives=()=>document.querySelectorAll('[data-live]').forEach(e=>e.textConten
 const mark=e=>{document.querySelectorAll(`[data-id="${e.dataset.id}"]`).forEach(x=>{if(x===e)return;if(x.type==='checkbox'){x.checked=e.checked;x.closest('li')?.classList.toggle('done',e.checked)}else x.value=e.value});const L=e.closest('li');if(L)L.classList.toggle('done',e.type==='checkbox'?e.checked:+e.value>=+L.dataset.goal);lives();sub()};
 const num=(e,x)=>{const n=Math.max(0,Math.min(+e.max,Math.round(x)||0));e.value=n;set(e.dataset.id,n);mark(e)};
 $m.addEventListener('change',e=>{const d=e.target;if(d.type==='checkbox'){set(d.dataset.id,d.checked?1:0);mark(d)}else if(d.type==='number')num(d,+d.value)});
-$m.addEventListener('input',e=>{if(e.target.id==='notas')set('notas',e.target.value)});
 $m.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j)jump=j.dataset.jump;const b=e.target.closest('button');if(!b)return;
 if(b.id==='volver'){if(pos)location.hash=pos.h||'inicio';else location.hash='inicio'}
 if(b.dataset.s){const i=b.parentNode.querySelector('input');num(i,+i.value+ +b.dataset.s)}
 if(b.dataset.cap)location.hash='capitulo-'+(+b.dataset.cap+1);
 if(b.id==='pend')b.setAttribute('aria-pressed',document.body.classList.toggle('pend'));
-const msg=t=>document.getElementById('impm').textContent=t;
-if(b.id==='exp')navigator.clipboard.writeText(exportar()).then(()=>msg('Progreso copiado.'),()=>{document.getElementById('imp').value=exportar();document.getElementById('imp').select();msg('No he podido copiarlo solo. Lo tienes seleccionado en el cuadro: cópialo a mano.')});
-if(b.id==='impb'){const n=importar(document.getElementById('imp').value.trim());if(n<0)msg('Ese texto no es un progreso de la guía. Cópialo entero con el botón «Copiar mi progreso».');else{draw();msg(n?'Progreso importado: '+n+' datos.':'No había nada más reciente que importar.')}}
-if(b.id==='rst'){if(b.dataset.ok){const t=Date.now();for(const k in S)if(k!=='notas')S[k]={v:0,t};local();push();b.textContent='Progreso borrado';delete b.dataset.ok}else{b.dataset.ok=1;b.textContent='Pulsa otra vez para confirmar'}}});
+const msg=t=>$('impm').textContent=t;
+if(b.id==='rsi'){restaurar(cop.p);const n=cop.n;cop=null;draw();msg('Copia restaurada: '+nf(n)+' marcas.')}
+if(b.id==='rsn'){cop=null;draw()}
+if(b.id==='rst'){if(b.dataset.ok){restaurar({});sub();b.textContent='Progreso borrado';delete b.dataset.ok}else{b.dataset.ok=1;b.textContent='Pulsa otra vez para confirmar'}}});
+/* cargar copia: se lee el archivo y se pregunta antes de sustituir nada */
+let cop=null;
+$m.addEventListener('change',async e=>{const u=e.target;if(u.id!=='up'||!u.files[0])return;const x=await u.files[0].text();u.value='';cop=copia(x);const r=$('rsc');if(!r)return;$('impm').textContent=cop?'':'Ese archivo no es una copia de la guía.';r.hidden=!cop;if(!cop)return;
+const d=new Date(cop.f),f=cop.f&&!isNaN(d)?' del '+d.toLocaleDateString('es-ES'):'';r.className='pdt';r.innerHTML=`<p><b>Copia${f}, con ${nf(cop.n)} marcas.</b> Sustituirá tu progreso actual, que tiene ${nf(nmar())}.</p><div class="row"><button id="rsi">Restaurar</button><button id="rsn">Cancelar</button></div>`;$('rsi').focus()});
 const verRed=()=>document.body.classList.toggle('off',navigator.onLine===false);addEventListener('online',verRed);addEventListener('offline',verRed);verRed();
 /* otra ventana de la guía ha guardado algo */
 addEventListener('storage',e=>{if(e.key!==KEY||!juntar())return;const f=document.activeElement;if(!(f&&/INPUT|TEXTAREA/.test(f.tagName)&&f.type!=='checkbox'))redraw()});

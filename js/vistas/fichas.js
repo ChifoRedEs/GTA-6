@@ -144,11 +144,6 @@ Resultados|Según relación y perfil: puede morir uno o los dos, o quedar uno pr
 ${gru('Cómo verlos todos',3,b(`Guarda a mano antes de pagar a Abe|En una ranura aparte, y sin haber llegado aún a 2.000.000 $
 Después de los créditos|Vuelves a justo antes de «Custodia preventiva». El perfil puede cambiar; la relación, no
 Escena tras los créditos|Hay una: no los saltes`))}<p class="src">Fuente: ${link(V+'finales','Vandal')}</p>`}];
-VI.estado=['Estado de las fichas',()=>{const G={};Object.values(IDX).forEach(([i,t])=>{const k=/^Capítulo/.test(t)?'Misiones de historia':/^Secundaria/.test(t)?'Secundarias':/^(Se pierde|Antes)/.test(t)?'Avisos de cada capítulo':/^(Saltos|Vuelos)/.test(t)?'Acrobacias':t.replace(/,.*/,'');(G[k]=G[k]||[0,[]])[0]++;if(falta(i,t))G[k][1].push([i,t])});
-const T=Object.values(IDX).length,F=Object.values(G).reduce((s,g)=>s+g[1].length,0);
-return `<h2>Estado de las fichas</h2><p>Cada elemento tiene su ficha dentro de la app. Aquí ves cuáles están incompletas.</p><div class="big">${nf(T-F)} de ${nf(T)}</div>${bar(T-F,T)}
-${Object.entries(G).filter(g=>g[1][1].length).sort((a,b)=>b[1][1].length-a[1][1].length).map(([k,[n,x]])=>`<details><summary>${esc(k)}<span>faltan ${nf(x.length)} de ${nf(n)}</span></summary><ul class="l">${x.map(([i,t])=>`<li><div class="x"><b>${esc(i.n)}</b><small>${esc(t)}</small></div><a href="#ficha-${i.id}">Ficha</a></li>`).join('')}</ul></details>`).join('')}
-<section><h3>Completas</h3><p>${Object.entries(G).filter(g=>!g[1][1].length).map(([k,[n]])=>esc(k)+' ('+nf(n)+')').join(' · ')}</p></section>`}];
 const find=q=>{const w=nz(q).split(/\s+/).filter(Boolean),ok=s=>w.every(x=>nz(s).includes(x)),R=document.getElementById('res');
 
 const a=ALL.filter(([i,t])=>ok(i.n+' '+(i.d||'')+' '+(i.k||[]).join(' ')+' '+t)),c=CNT.filter(([i,t])=>ok(i.n+' '+(i.d||'')+' '+t)),k=COD.filter(([n])=>ok(n+' codigo')),e=[...SRV.flatMap((s,j)=>s.a.map((x,k)=>[x.n===x.z?s.t+': '+x.z:x.n,s.t+', '+x.z+'. '+x.d,'servicios--'+j+'-'+k])),...PER.flatMap((p,j)=>p[1].map(([n,d],k)=>[n,'Personaje. '+d,'personajes--'+j+'-'+k])),...VEN.map((v,j)=>[v[0],'Compra lo robado en '+v[1],'vender--'+j]),...FAL.map((f,j)=>[f[1],'Fallo del juego: '+f[2],'fallos--'+j])].filter(x=>ok(x[0]+' '+x[1]));

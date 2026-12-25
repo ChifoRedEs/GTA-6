@@ -40,8 +40,8 @@ button,.chip{font:600 16px Figtree,sans-serif;min-height:44px;padding:8px 16px;b
 .chip[aria-current],button[aria-pressed=true]{background:var(--teal);color:var(--bg)}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .cnt{display:flex;align-items:center;gap:4px;flex:none}.cnt button{width:44px;padding:0;font-size:20px}.cnt input{width:78px}
-input[type=number],input[type=search],textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:9px;min-height:44px;text-align:center}
-input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px}
+input[type=number],input[type=search]{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:9px;min-height:44px;text-align:center}
+input[type=search]{width:100%;text-align:left}
 .k{font:700 21px/1.5 Figtree,sans-serif;letter-spacing:3px;color:var(--teal);overflow-wrap:anywhere}
 .src{color:var(--soft);font-size:15px}footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--soft);font-size:15px}
 @media(max-width:520px){li.c{flex-wrap:wrap}li.c .x{flex-basis:100%}}
@@ -65,3 +65,4 @@ input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px
 @media(max-width:374px){#mcb button{font-size:10.5px}#mcb small{font-size:11px}.mto{gap:6px}.mto button{padding:8px;font-size:14px}}
 @media(max-width:340px){#mcb{gap:4px}#mcb button{font-size:9.5px;padding:8px 0;border-width:1px}}
 #nog{padding:14px 18px;margin:12px 0}
+label.chip{display:inline-flex;align-items:center}

@@ -2,7 +2,7 @@
 /* ---------- FUNCIONAMIENTO ---------- */
 const $=i=>document.getElementById(i),$v=$('v'),$m=$('m');let cur='';
 /* menú: casilla, icono, [ruta, texto] */
-const MENU=[['Inicio','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',[['inicio','Resumen'],['cien','Requisitos del 100 %'],['finales','Finales'],['trofeos','Trofeos'],['fallos','Fallos del juego'],['personajes','Personajes'],['estado','Estado de las fichas'],['notas','Mis notas']]],
+const MENU=[['Inicio','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',[['inicio','Resumen'],['cien','Requisitos del 100 %'],['finales','Finales'],['trofeos','Trofeos'],['fallos','Fallos del juego'],['personajes','Personajes'],['ajustes','Ajustes']]],
 ['Ruta','<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 000-7H9a3.5 3.5 0 010-7h6.5"/>',CAPS.map(c=>['capitulo-'+c.n,'Capítulo '+c.n+'. '+c.t])],
 ['Explorar','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',[['mapa','Mapa interactivo'],['zonas','Por zonas'],['mapas','Mapas en imagen'],['coleccion','Coleccionables'],['enciclopedia','Vehículos, armas y animales'],['encuentros','Encuentros con personajes'],['secretos','Huevos de Pascua y animales únicos']]],
 ['Retos','<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',[['atracos','Operaciones y atracos'],['actividades','Actividades'],['desafios','Desafíos']]],

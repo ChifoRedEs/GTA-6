@@ -2,9 +2,22 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.41.1** (25/12/2026)
+**Versión actual: 1.42.0** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.42.0 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/nucleo/progreso.js`, `js/vistas/fichas.js` y `js/vistas/secciones.js`. Hace falta tener antes la 1.41.1.
+
+**Cambiado**
+- «Mis notas» pasa a ser «Ajustes», con dos opciones: copia de seguridad en un archivo JSON y empezar de cero.
+- El nombre del archivo lleva la fecha del día.
+
+**Corregido**
+- Al cargar una copia, el progreso queda igual que en ella. Antes solo se recuperaba lo más reciente, y tras empezar de cero no volvía nada. Ahora enseña la fecha y las marcas, y pide confirmación.
+
+**Quitado**
+- La página «Estado de las fichas», el cuadro de notas y la opción de copiar y pegar el progreso.
 
 ### 1.41.1 · 25/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/nucleo/progreso.js`, `js/vistas/fichas.js` y `js/vistas/secciones.js`. Hace falta tener antes la 1.41.0.
@@ -644,7 +657,7 @@ Archivos: todos
 2. Abre la app con conexión. El pie de página debe mostrar la versión nueva.
 3. Si sigue saliendo la anterior, cierra la app y vuelve a abrirla.
 
-El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de vez en cuando en Inicio → Mis notas.
+El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de vez en cuando en Inicio → Ajustes.
 
 ## Archivos
 
