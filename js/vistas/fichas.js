@@ -14,7 +14,7 @@ Tatuaje|tatuajes-de-revista|Escanéalo con WAiNK. Está disponible desde el prin
 Lista de reproducción|listas-de-reproduccion-unicas|Escanéalo con WAiNK. Son dos listas: una con el cartel y otra con los cuatro folletos.
 WAiNK|ubicaciones-de-waink|Mantén la cruceta arriba para abrir WAiNK, apunta y mantén R1 o RB. El mando vibra cuando estás cerca. Necesitas 100 de 108.
 Mural|murales-de-1010|Tras «A elección del repartidor», capítulo 3, abre en Snapmatic la publicación de 1010 con GROTTI. Luego haz una foto al mural.
-Caza de Bret|misiones-de-bret-vogel|Se abre tras «Cazado por veteranos», capítulo 2. Usa el arma indicada y mata de un solo disparo. Son 15 encargos, pero solo se han publicado los 6 primeros.
+Caza de Bret|misiones-de-bret-vogel|Se abre tras «Cazado por veteranos», capítulo 2. Usa el arma indicada y mata de un solo disparo. Son 15 encargos.
 Desafío de carreras|desafios-de-carreras|Corre hasta lograr el oro. Necesitas 10 de 13.
 Operación|operaciones-ilegales|Observa a los guardias, entra por el sitio menos vigilado y vacía la caja fuerte. Necesitas 39 de 40. Se puede repetir, con menos botín.
 Banco|robar-bancos|Desde «Comprobación de crédito», capítulo 3. Lleva ganzúa e inhibidor de tinta. Reduce a los guardias sin disparar, vacía los mostradores y saca la combinación al cajero. Al huir, cámbiate de ropa.

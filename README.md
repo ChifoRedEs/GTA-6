@@ -2,9 +2,23 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.41.0** (25/12/2026)
+**Versión actual: 1.41.1** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.41.1 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/nucleo/progreso.js`, `js/vistas/fichas.js` y `js/vistas/secciones.js`. Hace falta tener antes la 1.41.0.
+
+Auditoría general de la app.
+
+**Corregido**
+- Con la guía abierta en dos ventanas, una podía borrar lo marcado en la otra. Ahora se juntan.
+- Si el dispositivo no deja guardar el progreso, sale un aviso. Antes no se decía.
+- Vehículos: 18 coches salen en dos grupos y, al pulsar el nombre en el segundo, se marcaba el del primero. Ahora se marcan los dos.
+- Si los datos guardados están dañados, la app empieza de cero en lugar de dejar de guardar.
+- Una dirección mal escrita podía dejar la pantalla sin cambiar. Ahora lleva a Inicio.
+- Dos textos que ya no eran ciertos: los encargos de Bret y los nombres de las acrobacias.
+- En pantallas muy estrechas, «Actividades» se salía de su casilla en el mapa.
 
 ### 1.41.0 · 25/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/puntos-mapa.js`, `js/vistas/secciones.js`, `js/vistas/servicios.js` y dos nuevos, `js/datos/capas.js` y `js/vistas/puntos.js`. Hace falta tener antes la 1.40.1.
