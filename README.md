@@ -2,9 +2,20 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.36.2** (25/12/2026)
+**Versión actual: 1.37.0** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.37.0 · 25/12/2026
+Archivos: la app completa, porque casi todo cambia de sitio
+
+**Cambiado**
+- Los archivos están ordenados en carpetas: `css/`, `js/`, `img/`, `fuentes/` y `docs/`. Lo que antes iba todo dentro de `index.html` se ha separado en hojas de estilo, datos, pantallas y funcionamiento.
+- `sw.js` y `manifest.webmanifest` siguen en la raíz: si `sw.js` va en una carpeta, la app deja de funcionar sin conexión.
+- El contenido y el progreso guardado no cambian.
+
+**Borrar del repositorio**
+- `mapa-datos.js`, `LICENCIAS-FUENTES.txt`, `icons/`, `fondo-mapa/` y, si subiste la 1.36.1, los `fondo-0.webp` a `fondo-6.webp` de la raíz.
 
 ### 1.36.2 · 25/12/2026
 Archivos: `index.html`, `mapa-datos.js`, `sw.js`, `README.md`, `LICENCIAS-FUENTES.txt` y la carpeta `fondo-mapa/` con sus siete imágenes
@@ -557,7 +568,7 @@ Archivos: todos
 
 ## Cómo actualizar la app
 
-1. Sube a la raíz del repositorio los archivos del ZIP y sustituye los que haya.
+1. Sube a la raíz del repositorio lo que trae el ZIP, con sus carpetas, y sustituye lo que haya.
 2. Abre la app con conexión. El pie de página debe mostrar la versión nueva.
 3. Si sigue saliendo la anterior, cierra la app y vuelve a abrirla.
 
@@ -565,16 +576,25 @@ El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de 
 
 ## Archivos
 
-| Archivo | Para qué sirve |
-|---|---|
-| `index.html` | La app completa: diseño, datos y funciones |
-| `mapa-datos.js` | Puntos del mapa interactivo, de Open GTA 6 Map (CC BY 4.0) |
-| `fondo-mapa/` | Fondo del mapa interactivo |
-| `sw.js` | Uso sin conexión. Su número de versión cambia en cada entrega |
-| `manifest.webmanifest` | Nombre, colores e iconos al instalarla |
-| `icons/` | Iconos de la app |
-| `LICENCIAS-FUENTES.txt` | Licencias de las dos tipografías |
-| `README.md` | Este documento |
+```
+index.html              Página de entrada
+manifest.webmanifest    Nombre, colores e iconos al instalarla
+sw.js                   Uso sin conexión (tiene que estar en la raíz)
+README.md               Este documento
+css/                    Estilos: tipografías, base, cabecera y componentes
+js/
+  nucleo/               Funciones comunes y progreso guardado
+  datos/                Contenido: misiones, coleccionables, armas, vehículos, puntos del mapa…
+  vistas/               Pantallas y fichas
+  app/                  Menú, mapa, imágenes, arranque y uso sin conexión
+img/
+  fondo-mapa/           Fondo del mapa interactivo
+  iconos/               Iconos de la app
+fuentes/                Tipografías Figtree y Righteous
+docs/                   Licencias y procedencia de los datos
+```
+
+Los puntos del mapa salen de Open GTA 6 Map (CC BY 4.0). Los `.js` se cargan en el orden que marca `index.html`.
 
 ## Numeración
 

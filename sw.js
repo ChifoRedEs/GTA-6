@@ -1,8 +1,8 @@
 // Guía GTA 6: service worker. Cambia VERSION en cada actualización.
-const VERSION='1.36.2',PRE='guia-gta6-',APP=PRE+VERSION,MAPAS=PRE+'mapas';
-const BASE=['./','index.html','mapa-datos.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-180.png'];
+const VERSION='1.37.0',PRE='guia-gta6-',APP=PRE+VERSION,MAPAS=PRE+'mapas';
+const BASE=["./", "index.html", "manifest.webmanifest", "css/fuentes.css?v=1.37.0", "css/base.css?v=1.37.0", "css/cabecera.css?v=1.37.0", "css/componentes.css?v=1.37.0", "js/nucleo/utiles.js?v=1.37.0", "js/datos/misiones.js?v=1.37.0", "js/datos/coleccionables.js?v=1.37.0", "js/datos/armas.js?v=1.37.0", "js/datos/huevos-de-pascua.js?v=1.37.0", "js/datos/pasos.js?v=1.37.0", "js/datos/secretos-y-encuentros.js?v=1.37.0", "js/datos/vehiculos.js?v=1.37.0", "js/datos/desafios-y-codigos.js?v=1.37.0", "js/nucleo/progreso.js?v=1.37.0", "js/datos/actividades.js?v=1.37.0", "js/datos/atracos-y-tiendas.js?v=1.37.0", "js/datos/saltos-y-puentes.js?v=1.37.0", "js/datos/flamencos-arte-canastas.js?v=1.37.0", "js/datos/enciclopedia.js?v=1.37.0", "js/datos/trofeos-y-requisitos.js?v=1.37.0", "js/vistas/piezas.js?v=1.37.0", "js/vistas/secciones.js?v=1.37.0", "js/vistas/zonas.js?v=1.37.0", "js/vistas/servicios.js?v=1.37.0", "js/vistas/fichas.js?v=1.37.0", "js/app/navegacion.js?v=1.37.0", "js/app/mapa.js?v=1.37.0", "js/datos/imagenes.js?v=1.37.0", "js/app/imagenes.js?v=1.37.0", "js/app/arranque.js?v=1.37.0", "js/app/sin-conexion.js?v=1.37.0", "js/datos/puntos-mapa.js?v=1.37.0", "fuentes/figtree.woff", "fuentes/righteous.ttf", "img/iconos/apple-180.png", "img/iconos/icon-192.png", "img/iconos/icon-512.png", "img/iconos/maskable-512.png"];
 // El fondo del mapa va aparte: si faltara un archivo, la app se instala igual
-const FONDO=[0,1,2,3,4,5,6].map(n=>'fondo-mapa/fondo-'+n+'.webp');
+const FONDO=["img/fondo-mapa/fondo-0.webp", "img/fondo-mapa/fondo-1.webp", "img/fondo-mapa/fondo-2.webp", "img/fondo-mapa/fondo-3.webp", "img/fondo-mapa/fondo-4.webp", "img/fondo-mapa/fondo-5.webp", "img/fondo-mapa/fondo-6.webp"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(APP).then(c=>c.addAll(BASE.map(u=>new Request(u,{cache:'reload'}))).then(()=>Promise.all(FONDO.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{}))))).then(()=>self.skipWaiting())));
 // Solo borra las cachés de esta guía: en github.io el dominio se comparte con otras apps
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith(PRE)&&n!==APP&&n!==MAPAS).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
@@ -15,4 +15,4 @@ if(u.origin!==location.origin)return;
 if(q.mode==='navigate'){e.respondWith((async()=>{const c=await caches.open(APP),m=await c.match('./');
 const red=fetch(q).then(r=>{if(r.ok)c.put('./',r.clone());return r});if(!m)return red;red.catch(()=>{});
 return Promise.race([red.then(r=>r.ok?r:m).catch(()=>m),new Promise(s=>setTimeout(()=>s(m),2500))])})());return}
-e.respondWith(caches.open(APP).then(async c=>await c.match(q,{ignoreSearch:u.pathname.includes('/fondo-')})||fetch(q)))});
+e.respondWith(caches.open(APP).then(async c=>await c.match(q,{ignoreSearch:u.pathname.includes('/fondo-')})||fetch(q).catch(async x=>{const m=await c.match(q,{ignoreSearch:true});if(m)return m;throw x})))});

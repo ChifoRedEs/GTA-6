@@ -1,0 +1,29 @@
+/* Rutas, botones y arranque */
+const go=first=>{const h=location.hash.slice(1),fi=h.startsWith('ficha-')&&IDX[h.slice(6)],vu=pos&&pos.h===h?pos:null;
+if(fi&&!ant.startsWith('ficha-'))pos={h:ant,y:scrollY,q:$('q').value,o:[...$v.querySelectorAll('details')].map(d=>d.open)};else if(!fi)pos=null;ant=h;ficha=fi||null;const m=h.match(/^capitulo-([1-5])$/),zz=ZS.find(z=>'zona-'+z.id===h),n=fi?'ficha':m?'ruta':zz?'zonas':VI[h]&&h!=='ficha'?h:'inicio',was=here()+(zona?.id||'');zona=zz||null;
+if(m)cap=m[1]-1;else if(n==='ruta')cap=curCap();cur=n;open=-1;$('q').value='';$('res').hidden=true;$('res').innerHTML='';$v.hidden=false;draw();
+const tg=jump&&n==='ruta'&&$(jump);jump='';if(tg){const b=tg.closest('li')||tg;b.classList.add('here');b.scrollIntoView({block:'start'})}else if(first!==true&&was!==here()+(zona?.id||''))n==='inicio'?scrollTo(0,0):subir();else if(fi)subir();
+if(vu){$v.querySelectorAll('details').forEach((d,i)=>d.open=!!vu.o[i]);if(vu.q.trim().length>1){$('q').value=vu.q;search(vu.q)}scrollTo(0,vu.y)}};
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.m;open=open===k?-1:k;menu();$('nav').children[k].focus()});
+$('mn').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();go();subir()}});
+document.addEventListener('click',e=>{if(open>=0&&!e.composedPath().some(n=>n.tagName==='NAV')){open=-1;menu()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&open>=0){const k=open;open=-1;menu();$('nav').children[k].focus()}});
+$('q').addEventListener('input',e=>{if(open>=0){open=-1;menu()}search(e.target.value)});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
+const lives=()=>document.querySelectorAll('[data-live]').forEach(e=>e.textContent=nf(live[e.dataset.live]()));
+const mark=e=>{const L=e.closest('li');if(L)L.classList.toggle('done',e.type==='checkbox'?e.checked:+e.value>=+L.dataset.goal);lives();sub()};
+const num=(e,x)=>{const n=Math.max(0,Math.min(+e.max,Math.round(x)||0));e.value=n;set(e.dataset.id,n);mark(e)};
+$m.addEventListener('change',e=>{const d=e.target;if(d.type==='checkbox'){set(d.dataset.id,d.checked?1:0);mark(d)}else if(d.type==='number')num(d,+d.value)});
+$m.addEventListener('input',e=>{if(e.target.id==='notas')set('notas',e.target.value)});
+$m.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j)jump=j.dataset.jump;const b=e.target.closest('button');if(!b)return;
+if(b.id==='volver'){if(pos)location.hash=pos.h||'inicio';else location.hash='inicio'}
+if(b.dataset.s){const i=b.parentNode.querySelector('input');num(i,+i.value+ +b.dataset.s)}
+if(b.dataset.cap)location.hash='capitulo-'+(+b.dataset.cap+1);
+if(b.id==='pend')b.setAttribute('aria-pressed',document.body.classList.toggle('pend'));
+const msg=t=>document.getElementById('impm').textContent=t;
+if(b.id==='exp')navigator.clipboard.writeText(exportar()).then(()=>msg('Progreso copiado.'),()=>{document.getElementById('imp').value=exportar();document.getElementById('imp').select();msg('No he podido copiarlo solo. Lo tienes seleccionado en el cuadro: cópialo a mano.')});
+if(b.id==='impb'){const n=importar(document.getElementById('imp').value.trim());if(n<0)msg('Ese texto no es un progreso de la guía. Cópialo entero con el botón «Copiar mi progreso».');else{draw();msg(n?'Progreso importado: '+n+' datos.':'No había nada más reciente que importar.')}}
+if(b.id==='rst'){if(b.dataset.ok){const t=Date.now();for(const k in S)if(k!=='notas')S[k]={v:0,t};local();push();b.textContent='Progreso borrado';delete b.dataset.ok}else{b.dataset.ok=1;b.textContent='Pulsa otra vez para confirmar'}}});
+const verRed=()=>document.body.classList.toggle('off',navigator.onLine===false);addEventListener('online',verRed);addEventListener('offline',verRed);verRed();
+addEventListener('hashchange',go);go(true);
+addEventListener('claude:export',e=>{try{e.detail.setRows('#v',[...ALL.map(([i,t])=>({Sección:t,Nombre:i.n,Detalle:[i.d,...(i.k||[])].filter(Boolean).join('. '),Hecho:on(i.id)?'Sí':'No',Enlace:i.u||''})),...CNT.map(([i,t])=>({Sección:t,Nombre:i.n,Detalle:i.d||'',Hecho:get(i.id)+'/'+i.max,Enlace:i.u||''}))])}catch{}});
