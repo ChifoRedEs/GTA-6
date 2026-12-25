@@ -9,14 +9,17 @@ const dg=$('vis'),abre=(n,a)=>{$('visn').textContent=n;$('visc').innerHTML=a.map
 $('visc').addEventListener('error',e=>{const m=e.target;if(m.tagName!=='IMG')return;if(m.dataset.r){const r=m.dataset.r;delete m.dataset.r;m.src=r;return}
 if(window.caches){const u=m.src;setTimeout(()=>caches.open(CMAP).then(c=>c.delete(u)).catch(()=>{}),500)}const d=m.parentNode,u=d.closest('figure').dataset.u;d.classList.remove('gr');d.innerHTML=navigator.onLine?`<p class="nim">La imagen no ha cargado aquí. <a href="${u}" target="_blank" rel="noopener">Verla en su web</a></p>`:'<p class="nim">Para ver esta imagen hace falta conexión.</p>'},true);
 /* fondo del mapa interactivo: se guarda en la caché para usarlo sin conexión */
-let baja=null;const pinta=()=>document.querySelectorAll('[data-baj]').forEach(b=>{b.textContent=baja?`Parar (${baja.n} de ${baja.t})`:b.dataset.t});
+let baja=null,bok=false;
+const pinta=()=>{const e=$('mgd');if(!e)return;e.innerHTML=!baja&&bok?'<span>Mapa guardado en este dispositivo: ya se ve de cerca sin conexión.</span><button id="mbo">Borrar</button>':`<button data-baj="t">${baja?`Parar (${baja.n} de ${baja.t})`:'Guardar el mapa para verlo sin conexión'}</button>`};
+/* mira si ya están guardadas todas las partes */
+const mgua=async()=>{if(!$('mgd')||!window.caches)return;try{const ya=new Set((await (await caches.open(CMAP)).keys()).map(r=>r.url));bok=TILES.every(m=>ya.has(m.u))}catch(_){bok=false}pinta()};
 const verimg=u=>new Promise(ok=>{const m=new Image;m.onload=()=>ok(true);m.onerror=()=>ok(false);m.src=u});
 const una=async(c,u)=>{if(!await verimg(u)){await new Promise(s=>setTimeout(s,400));await c.delete(u);return false}for(let i=0;i<20;i++){if(await c.match(u))return true;await new Promise(s=>setTimeout(s,100))}return false};
 const bajar=async()=>{const di=x=>{const e=$('bajr');if(e)e.textContent=x};if(baja){baja.fin=true;return}if(!navigator.serviceWorker?.controller){di('Cierra la app, vuelve a abrirla con conexión y prueba otra vez.');return}
 const y=baja={n:0,t:0};pinta();let mal=0,seg=0;try{const c=await caches.open(CMAP),ya=new Set((await c.keys()).map(r=>r.url)),us=TILES.map(m=>m.u).filter(u=>!ya.has(u));y.t=us.length;pinta();di('');
 await Promise.all([0,1,2].map(async()=>{while(us.length&&!y.fin){const ok=await una(c,us.shift()).catch(()=>false);if(ok)seg=0;else{mal++;if(++seg>=12)y.fin=y.corte=true}y.n++;pinta()}}))}catch(_){y.corte=true}
-const b=y.n-mal;baja=null;pinta();di(y.corte?`Guardadas ${b} partes. He parado porque fallan muchas: puede faltar conexión o espacio.`:!y.t?'El detalle ya estaba guardado.':mal?`Han fallado ${mal} partes. Vuelve a pulsar para reintentar solo esas.`:y.fin?'Parado. Al volver a pulsar sigue por donde iba.':'Listo. El detalle de cerca ya se ve sin conexión.')};
-document.addEventListener('click',e=>{if(e.target.closest('[data-baj]'))bajar()});
+const b=y.n-mal;baja=null;await mgua();pinta();di(bok?'':y.corte?`Guardadas ${b} partes. He parado porque fallan muchas: puede faltar conexión o espacio.`:!y.t?'El detalle ya estaba guardado.':mal?`Han fallado ${mal} partes. Vuelve a pulsar para reintentar solo esas.`:y.fin?'Parado. Al volver a pulsar sigue por donde iba.':'Listo. El detalle de cerca ya se ve sin conexión.')};
+document.addEventListener('click',async e=>{if(e.target.closest('[data-baj]'))bajar();else if(e.target.id==='mbo'){try{const c=await caches.open(CMAP);await Promise.all(TILES.map(m=>c.delete(m.u)))}catch(_){}await mgua();const r=$('bajr');if(r)r.textContent='Borrado. Sin conexión sigue viéndose el mapa general.'}});
 $('visc').addEventListener('click',e=>{const m=e.target;if(m.tagName!=='IMG')return;const z=m.parentNode,r=m.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;if(z.classList.toggle('gr')){z.scrollLeft=fx*m.offsetWidth-z.clientWidth/2;z.scrollTop=fy*m.offsetHeight-z.clientHeight/2}});
 dg.addEventListener('close',()=>{$('visc').innerHTML='';if(history.state&&history.state.vis)history.back()});addEventListener('popstate',()=>{if(dg.open)dg.close()});
 $('visx').addEventListener('click',()=>dg.close());

@@ -2,9 +2,21 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.38.0** (25/12/2026)
+**Versión actual: 1.39.0** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.39.0 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/imagenes.js`, `js/app/mapa.js`, `js/app/navegacion.js` y `js/app/sin-conexion.js`. Hace falta tener antes la 1.38.0.
+
+**Cambiado** (todo en el mapa interactivo)
+- La lista larga de capas pasa a cinco casillas debajo del mapa: Colección, Actividades, Robos, Secretos y Lugares. Cada una despliega sus elementos, separados en «Para el 100 %» y «Extra», con sus propios botones «Todas» y «Ninguna».
+- Entre el mapa y las casillas van «Solo lo que falta», «Trazar ruta» y el nuevo desplegable «Filtro»: Todas, Ninguna, Solo el 100 % y cuántos puntos se ven.
+- La barra de arriba busca dentro del mapa en esta página. En las demás sigue siendo el buscador general.
+- El botón de guardar el mapa baja al final de la página. Una vez guardado, deja un texto y un botón «Borrar».
+
+**Quitado**
+- El segundo buscador del mapa y el botón «Solo» de cada capa. Para ver una sola: «Ninguna» en el filtro y pulsar la que quieras.
 
 ### 1.38.0 · 25/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/enciclopedia.js`, `js/vistas/fichas.js`, `js/vistas/servicios.js` y uno nuevo, `js/datos/descripciones.js`. Hace falta tener antes la 1.37.0.
