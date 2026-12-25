@@ -2,9 +2,23 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.40.1** (25/12/2026)
+**Versión actual: 1.41.0** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.41.0 · 25/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/puntos-mapa.js`, `js/vistas/secciones.js`, `js/vistas/servicios.js` y dos nuevos, `js/datos/capas.js` y `js/vistas/puntos.js`. Hace falta tener antes la 1.40.1.
+
+**Añadido**
+- Los 11.158 puntos del mapa tienen «Ver ficha». 4.041 llevan a una ficha de la guía y los otros 7.117 a una propia, con qué es, detalles, zona más cercana, casilla para marcar y qué hay cerca.
+- Todo sitio al que se llega con «Ver en el mapa» tiene el camino de vuelta a su ficha.
+- 217 puntos más quedan relacionados con su ficha: modelos de vehículo, armas, carreras, galerías de tiro, animales y tesoros.
+
+**Quitado**
+- Fallos que ya están arreglados: «Turistas desaparecidos», «El golpe del cártel», «Fully Catered» y «Power Play». Desde ahora, los que corrija un parche se borran.
+
+**Corregido**
+- Nombres de carreras y otros sitios del mapa que seguían en inglés.
 
 ### 1.40.1 · 25/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/sin-conexion.js` y `js/vistas/servicios.js`. Hace falta tener antes la 1.40.0.
