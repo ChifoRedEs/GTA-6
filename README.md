@@ -2,9 +2,19 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.35.0** (24/12/2026)
+**Versión actual: 1.35.1** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.35.1 · 25/12/2026
+Archivos: `index.html`, `mapa-datos.js`, `sw.js`, `README.md`
+
+**Corregido**
+- Hustler de tracción dura y Hustler de Halifax eran dos coches distintos y salían como uno. Ahora cada uno tiene su ficha.
+
+**Añadido**
+- Coches raros revisados con la lista de «los 20 más raros»: sitio más exacto, clonador de llaves, localizador y horario en 14 fichas.
+- 25 vehículos únicos del mapa interactivo quedan unidos a su ficha: al marcar uno se marca el otro.
 
 ### 1.35.0 · 24/12/2026
 Archivos: `index.html`, `mapa-datos.js`, `sw.js`, `README.md`, `LICENCIAS-FUENTES.txt`
