@@ -99,7 +99,7 @@ input[type=search],textarea{width:100%;text-align:left}textarea{min-height:180px
 <nav aria-label="Secciones"><div class="nv" id="nav"></div><div class="wrap" style="padding-block:6px 8px"><input type="search" id="q" placeholder="Buscar misión, zona, arma, código…" aria-label="Buscar en la guía" autocomplete="off"></div><div id="mn" hidden></div></nav>
 <main class="wrap" id="m"><div id="res" hidden></div><div id="v"></div></main>
 <dialog id="vis" aria-labelledby="visn"><header><h2 id="visn"></h2><button id="visx">Cerrar</button></header><div id="visc"></div></dialog>
-<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.35.1.</span></div></footer>
+<footer><div class="wrap"><span id="st">Progreso guardado en este navegador</span>. Guía personal no oficial. Datos resumidos de Vandal, 3DJuegos, Vidaextra, Red Bull y otras guías citadas en cada sección (diciembre de 2026). <span id="ver">Versión 1.36.0.</span></div></footer>
 
 <script>
 {
@@ -263,7 +263,7 @@ Recoge el deportivo rosa|Está dentro del garaje de Del Rio Boulevard|${J3}
 Gana la carrera contra Yago|El primer puesto paga 3.800 $|${J3}
 Completa el ahorro familiar|Al 100 % da un 20 % de descuento en garajes. Con 500.000 $ recibes otros 100.000 $ en el capítulo 4|${J3}
 Consigue la pistola ganzúa|Abre cerraduras sin que salte la alarma. La da Yasmani por los atracos a joyerías|trabajos-de-joyerias-de-yasmani
-Termina los 15 laboratorios y «Spin On This»|Las de Tyrone. Vandal dice que «Spin On This» solo está en este capítulo|misiones-de-tyrone
+Termina 15 laboratorios y «Spin On This»|Las de Tyrone. Vandal dice que «Spin On This» solo está en este capítulo|misiones-de-tyrone
 Avanza las misiones de Yago y Papa AudaCity|Las dos cadenas se pierden, según Vandal. Con las de Yago se van 9 carreras|misiones-de-yago
 Completa las 4 misiones de Dodos Rising|Vandal pide hacerlas en el capítulo 3: si no, tardan mucho en volver|misiones-de-dodos-rising
 Practica la cámara con Nicole|En el escondite de Raúl, tras «Palabra de seguridad». Hasta que salga limpia varias veces seguidas|palabra-de-seguridad
@@ -283,7 +283,7 @@ Roba el Blammer dorado|Yasmani. Un collar en una de cuatro tiendas de Rockridge.
 Entre motores|Yago escribe a Jason. Ve a mediodía: por la hora puede estar bloqueada. 500 $|misiones-de-yago|!
 Compite contra Yago|Habla con Santiago y elige «Carrera en la autopista». Vandal la da por totalmente perdible|misiones-de-yago|!
 Entre hermanos|Solo con Jason. Quédate el Annis Elegy de Yago al final|misiones-de-yago|!
-Limpia la arena de gato|Son 15 laboratorios. Tienes la lista en Retos, Operaciones y atracos|misiones-de-tyrone
+Limpia la arena de gato|Hay 20 laboratorios y bastan 15. Tienes la lista en Atracos|misiones-de-tyrone
 Spin On This|Tyrone llama tras los 15 laboratorios. Motel en Lummox, solo con Jason. 10.000 $|misiones-de-tyrone|!
 Recoge el regalo de Tyrone|Tras «Spin On This». Su W-10 único, en la pared de su apartamento|misiones-de-tyrone
 Soplos sobre atracos de Tyrone|Tras recoger su regalo. Dos sitios con droga: Little Cuba y los apartamentos Ocala Court|https://www.gtabase.com/gta-6/strangers/tyrones-robbery-tips
@@ -829,7 +829,7 @@ const CT=`#vice-city-flamingos
 21|Terrance Ericks (dorado)|Salton: azotea del edificio Aguilar
 22|Quinton Allen (bronce)|Tallaloko: caravana al oeste de The Steel Drop
 23|Quinton Allen (plateado)|Ambrosía: caja fuerte de la 115, motel Big Day
-24|Quinton Allen (dorado)|Emerald Springs: caja fuerte de la casa abandonada, por el tejado
+24|Quinton Allen (dorado)|Emerald Springs: caja fuerte de la casa abandonada, por el tejado. Código 23554, según un jugador
 #los-santos-pounders
 1|Granian Beach|Watson Bay: habitación de una casa en Kingston Road
 2|Zander Paton|Waning Sands: caseta al final del paseo, al norte
@@ -1328,7 +1328,7 @@ The Sniper of La Perle: folleto 4|Jack of Hearts, segunda planta, cabinas de gra
 const HAW='https://heistatlas.com/en/guide/weapons/legendary/',GFG='https://gta6fg.com/loot/weapons/';
 const MF='https://metaforge.app/gta-6/gta-6-unique-weapons-locations',GG='https://games.gg/grand-theft-auto-vi/guides/luxury-watch-locations-grand-theft-auto-6-known-finds/';
 const REL=mk('rel',`
-Cayo Lento: Ark Royal Quantum|Caja fuerte en Dolphin Drive. Depende de quién viva allí; visto en el capítulo 3
+Cayo Lento: Ark Royal Quantum|Caja fuerte en Dolphin Drive. Depende de quién viva allí; visto en el capítulo 3. La misma casa puede salir en Capri o en Ambrosía
 Cayo Lento: Laurent Alcázar|Casa de fiesta en Dolphin Drive. Cerrada al principio; abierta en el capítulo 3
 Watson Bay: Ark Royal Quantum|Escritorio, en el robo de La Polilla Negra
 Cayo Lince: Octane «Elite»|Segunda planta, en el robo de Ockola Way
@@ -1341,7 +1341,7 @@ Port Gellhorn: Octane «Orca»|Mesa de la bolera Kingpin
 Southside: Ark Royal Ashore|Encimera, en el robo de los PTT Youngin$
 Southside: Laurent Argonaut|Centro Comunitario, en el mismo robo
 Cayo Catalán: Laurent Argonaut|Balcón trasero en Ocean Sound Road
-Washington Beach: Ark Royal Ashore Chrono|Campamento entre arbustos, en la playa del sur o en la isla Dalton. Ve por la mañana, con un solo personaje, y sigue al perro que ladra
+Washington Beach: Ark Royal Ashore Chrono|Campamento entre arbustos de una playa: Washington Beach, islas Dalton y Washington, Cayo Catalán o sur de Waning Sands. Ve por la mañana, con un solo personaje, y sigue al perro que ladra
 Little Cuba: Haute Grandeur|Caja fuerte de un apartamento sobre una farmacia
 Little Cuba: Ambassador|Segundo piso, en el robo de los Guardia Brothers
 Rockridge: Laurent Argonaut|Caja fuerte de Augie's Accounting
@@ -1508,7 +1508,7 @@ Portal Vice City Retro|Empieza con una señal en Cayo Lento. Da la camisa de Tom
 Búnker presidencial|En la isla Sharktooth: puerta 010317, caja fuerte 2975. Da tres armas y un tanque|bunker-presidencial
 Tony Montana|Da un W-10 único, camisa y coche|tony-montana-scarface
 Bonnie & Clyde|Da dos armas únicas y el Vamos de Martha|bonnie-clyde
-Doom|En el garaje de unos colgados. Da escopeta, camiseta, furgoneta y tatuaje|easter-egg-de-doom
+Doom|En el garaje de unos colgados. Mejora la salud para siempre. Da escopeta, camiseta, furgoneta y tatuaje|easter-egg-de-doom
 SAW|Da un francotirador único y 20.000 $|saw
 Coches de Fast & Furious|Seis coches gratis|coches-de-fast-and-furious
 El bigfoot|Marismas al sur de Hamlet. Forma parte de las misiones de Kirk|como-encontrar-al-bigfoot
@@ -1753,10 +1753,11 @@ const PAS={
 'egg-hulk-rojo':['«Aplicación aérea»: granja McKittrick, en Frogswater, desde el capítulo 2','«Materiales peligrosos»: sube la resistencia para siempre','«¿Colega...?»: no hables con el oficial. Di al guardia que quieres ayudar y ve al granero de los trajes','Haz salir a Kyle en lugar de entrar con él: así sobrevive','Acepta su abrazo solo con bastante salud: mejora la concentración','Sal antes de que llegue la policía'],
 'egg-abduccion-alienigena':['Desde el capítulo 2, con un solo personaje y de madrugada','Recorre las carreteras secundarias al sudeste de Gellhorn hasta ver un coche abandonado con los faros encendidos','Sigue el rastro de ropa con concentración, ayuda a la persona del suelo y llévale su coche','Duerme hasta tener el sueño especial','Sala 1: ve al óvalo negro. Sala 2: cruza agachado por la izquierda, sin tocar los huevos','Sala 3: gira la Tierra, tercera desde la derecha. Apunta cuántas rayas ves: es tu código','Interruptores en verde. Si no has tocado nada: 2-3-4-3-2-1-2-4, contando desde la izquierda','Coge la leche por la puerta izquierda y ponla en la máquina de la derecha','Despierto, ve a la torre de radio al sur de Hamlet y dispara al candado','Baja, usa el código de tu sueño y repite el puzle de luces','Coge el objeto de la izquierda, úsalo en la puerta derecha, recoge lo que da la máquina y sal corriendo'],
 'egg-coche-de-spider-man':['Desde el capítulo 3, ve a la casa del buzón con forma de manatí, en Dolphin Drive (Cayo Lento)','Entra cuando suene música alta','La fecha del cuadro del coche es la clave','En el panel del garaje trasero marca 092319','Puedes registrarlo por 8.750 $ para quitar el localizador'],
-'egg-bunker-presidencial':['De día, habla con José Bermúdez en el monumento a Russo, al sureste del Centro','Entra en su piso de Little Cuba, el de la bandera cubana. Escucha la grabación y mira el móvil','Ve a la isla Sharktooth: puerta 010317','Palanca a la derecha del cruce, teléfono en el cajón y caja fuerte 2975. Aquí está la 1922 de Russo','Segundo búnker, al oeste de Grassrivers: teclado en un árbol, 085355. Mejor de noche','Baja, activa los fusibles y pulsa los dos botones rojos','En el garaje, esquina norte: 556 de la Guerra Fría. También está el tanque','Coge el dossier y siéntate en la silla de la sala norte','Dentro del sueño: puerta 090607 y ordenador «Presidente», «Russo», «0612», tercera opción','Haz zoom en la foto de la sala del fondo, coge la pistola y elige «Break the cycle»','Al despertar, junto a la tele: 1922 Lavacerebros','Lleva el dossier al piso y vuelve al monumento entre las 22:00 y las 00:00 con el mismo personaje'],
+'egg-bunker-presidencial':['De día, habla con José Bermúdez en el monumento a Russo, al sureste del Centro','Entra en su piso de Little Cuba, el de la bandera cubana. Escucha la grabación y mira el móvil','Ve a la isla Sharktooth: puerta 010317','Palanca a la derecha del cruce, teléfono en el cajón y caja fuerte 2975. Aquí está la 1922 de Russo','Segundo búnker, al oeste de Grassrivers: teclado en un árbol, 085355. Mejor de noche','Baja, activa los fusibles y pulsa los dos botones rojos','En el garaje, esquina norte: 556 de la Guerra Fría. También está el tanque','Coge el dossier y siéntate en la silla de la sala norte','Dentro del sueño: puerta 090607 y ordenador «Presidente», «Russo», «0612», tercera opción','Haz zoom en la foto de la sala del fondo, coge la pistola y elige «Break the cycle»','Al despertar tienes más concentración para siempre. Junto a la tele: 1922 Lavacerebros','Lleva el dossier al piso y vuelve al monumento entre las 22:00 y las 00:00 con el mismo personaje'],
 'egg-portal-vice-city-retro':['Resérvale tiempo: va en una sola sesión y sin morir. Roba un helicóptero en Wetman Bay','Torre del centro de Cayo Lento: palanca y luego el interruptor junto al televisor','Subestación 1. Centro de Vice City, suroeste: edificio sudeste','Subestación 2. Balsero, noroeste: edificio oeste, «IF»','Subestación 3. Cayo Lento, al este de la casa de Jason: «Ei», interruptor derecho','Subestación 4. Norte de la isla Penmarch: caseta «S»','Subestación 5. Noroeste de Bayside: «P», palanca izquierda','Subestación 6. Port Gellhorn, suroeste: «A», palanca','Subestación 7. Hamlet, sudeste: «SS», interruptor central','Subestación 8. Bahía Catalana: «IN», botón derecho','Subestación 9. Hamlet, oeste-noroeste: palanca junto a la escalera de mano','Subestación 10. Port Gellhorn, nordeste de la pista de carreras: bajo «ME»','Subestación 11. Hamlet, al sudeste de la anterior: «B», palanca izquierda','Subestación 12. Mariana Norte: «Y», palanca izquierda. Llega un mensaje','Central Eléctrica T.H., al este de Hamlet, de 19:00 a 6:00 y con un solo personaje: palanca de la torre sur','Visita los círculos iluminados y cruza el pasillo de detrás de la barra'],
 'egg-tony-montana':['Entre las 12:00 y las 13:00 ve al motel Sunlite, en Shore Drive (Ocean Beach)','Sube por las escaleras a la izquierda del hotel Cortez','Golpea varias veces la puerta de la habitación más oscura del minimapa','Baja por el fondo y sal por el callejón: unos hombres huyen en coche','Vuelve corriendo: el W-10 está en el suelo, con dinero','Para el coche y la camisa: isla Waxman, detrás de The Savannah. La camisa está en el maletero'],
 'egg-bonnie-clyde':['Cabaña de Bonanza, en Lummox, esquina noroeste del mapa','Entra por el lateral del cobertizo y coge el álbum de detrás del coche','Abre el maletero: H&L .38 de Lyle. El coche es el Vamos de Martha','Ve a la cabaña al nordeste de la mina de Moreau y entra por el sótano','Coge el cromo de Brianna Blue y busca la 1922 de Martha en la chimenea'],
+'scr-la-asesina-de-waning-sands':['Consigue antes la radial, en el capítulo 3','Ve de noche y en solitario a la urbanización de Mamey Circle. Junto a cada cuerpo hay una multa de la comunidad de vecinos','Víctima 1: patio trasero de una casa del sudeste','Víctima 2: garaje de una casa, al norte de la anterior','Víctima 3: casa con piscina cubierta, en el centro','Víctima 4: contenedor SCOOP amarillo del oeste. Ábrelo con la radial','Vuelve a la casa del noroeste: entra por la puerta lateral del garaje y mira la libreta','Karen te ataca con espray: dispárale en cuanto recuperes el control','Llévate la Memorial Sanchez'],
 'egg-doom':['De noche y con un solo personaje, ve a la casa de la pintada «WELCOME TO HELL HOLE», al norte de Port Gellhorn','Si no se activa, limpia antes el local de Kolt & Associates de al lado','Siéntate en el garaje y di que te gusta la canción. Sube a la furgoneta','Avanza con la escopeta hasta la sala del trono','Dispara a carneros y demonios gordos hasta que la barra pase a rojo; luego al jefe. Repite','Coge la Comshot 12 junto al trono. Al volver, quédate la furgoneta'],
 'egg-saw':['En solitario, da vueltas por la isla Hyde, en la costa norte','Al salir de la caja, mata primero al perro','Corre de frente y algo a la izquierda hasta la cabaña con luz: hay una Nipper','Busca una escopeta en otras cabañas y dispara al cazador también en el suelo: lleva armadura','Recoge su FF-50 antes de irte y sigue hasta el embarcadero']};
 const ANI=mk('ani',`
@@ -1784,7 +1785,7 @@ Perro en moto de agua|Cayo Lento: mar abierto, por ejemplo en la bahía de Gambi
 The Undaunted|Grassrivers: libreta de un piloto muerto en el valle del Pelican. 650 $ y tres paquetes de cocaína al oeste de Cayo Lince|${GSU}
 Chase, el del disfraz|Bayside: suceso al azar. Da el Furry DW-9 o dinero|${GSU}
 Celda de la policía de Capri|Capri: tras «Pausa para el café». Da la CPD Moreland 850|${GSU}
-Ballena varada|Capri: playa del norte. Acércate y explota: suelta cocaína y un trozo de meteorito|${GSU}
+Ballena varada|Gellhorn: costa, al norte de Capri. Acércate y explota: suelta cocaína y un trozo de meteorito|${GSU}
 Piso de Dexter|Washington Beach: Trinity Apartments, en la isla Washington. Herramientas en una caja de la azotea y una lancha en el muelle|${GSU}
 Cementerio de mascotas vivo|Grayson: sigue al gato negro hasta el cementerio, junto a la SR-73. Da un tatuaje y dinero|${GSU}
 Ritual del almacén|Capri: almacén junto al lago Tortoise, al norte. Hay que tumbar a un peatón en el pentagrama. Guarda antes: baja el perfil criminal|${GSU}
@@ -1809,7 +1810,7 @@ La casa fumigada|Capri: casa cubierta por una carpa. Asómate dentro y mira la f
 Scarlet Sun|Grayson: puesto de la vidente, de día. Vuelve solo cuando te escriba, unos días después|${GSU}
 La Llorona|Grayson: carretera al norte de la tienda de Bret. Conduce solo entre la 1:00 y las 4:00|${GSU}
 El coche en llamas|Cualquier carretera, de noche. Te llama una mujer y el coche se incendia|${GSU}
-Escultura del Kraken|Cayo Gloriana: en el fondo del mar, al sudeste|${GSU}
+Escultura del Kraken|Cayo Gloriana: en el fondo del mar, al sudeste. Hay más junto a la isla Dalton|${GSU}
 Leviatán|Cayo Lince: en el fondo del mar, al oeste|${GSU}
 Isla SOS|Cayo Lince: islote del sur. Escucha el móvil que hay en la arena|${GSU}
 Señal de Carcer City|Cayos Descalzos: entre los árboles, detrás del piano|${GSU}
@@ -1818,15 +1819,28 @@ Charla sobre el Chiliad|Cayo Lento: dos clientes hablan fuera del bar en la misi
 Cómics RX-Men|Cayo Lento: gasolinera del norte|${GSU}
 Santuario Deep Roots|Hamlet: cementerio del norte, con los nombres de seres queridos del equipo que hizo el juego|${GSU}
 Rana y oso|Emerald Springs: rana en un envase, en un porche. En otro edificio hay un oso encerrado: abre y aléjate|${GSU}
-Búnker de Frampton|Islas Frampton: código 3612. Nadie sabe aún para qué sirve|${GSU}
-Caseta de Stone Hills|Monte Kalaga: torre de vigilancia. Código 69185. Nadie sabe aún para qué sirve|${GSU}`)],['Más secretos con premio',mk('scr',`
+Búnker de Frampton|Islas Frampton: código 3612. Ve después de «La cisterna final»: dentro está el cuerpo del personaje que entró en la cámara|${GSU}
+Caseta de Stone Hills|Monte Kalaga: al pie de la torre de vigilancia. Código 69185, escrito en una nota de la cabina de arriba. Dentro hay un cuaderno sobre el hombre planeador. No da premio|${GSU}`)],['Más secretos con premio',mk('scr',`
 Domestobot|Salton: trastero del fondo de Levelheaded Machining, en NO 17th Street, al norte de la autopista. Apúntale sin arma y hazle una peineta: abre un hueco con dinero y un reloj Crowex|https://gtaside.com/tips/gta6/easter-eggs/domestobot/
 Escondite de los NoLeJales|Ocean Beach: almacén al este de la isla Starfish. Escanea 10 de sus 15 marcas con WAiNK, en el suelo de Vice Beach y alrededores, y entra con el código 8554013. Dentro está la pista del Thrax de Andrew Node|https://www.gtaboom.com/gta-6-no-flusher-locations-andrew-nodes-thrax-1a99
 Laboratorio del cangrejo gigante|Grassrivers: puesto de investigación del valle del Pelican. Da la luz, lee el diario del ordenador y aparta la vista de la pantalla|${MGT}
+La asesina de Waning Sands|Waning Sands: urbanización de Mamey Circle, de noche y con un solo personaje. Desde el capítulo 3, tras conocer a los Heder. Da la Memorial Sanchez|https://www.gtaboom.com/gta-6-waning-sands-serial-killer-easter-egg-397e
+Fármaco experimental|Grassrivers: estación de radar Mill Station, al norte de Watson Bay. Carrito metálico junto a una camilla. Mejora la salud para siempre, solo a quien lo toma|https://metaforge.app/gta-6/gta-6-experimental-drug-max-health
+Hoguera de Bonanza|Bonanza: ve en solitario y siéntate un rato en una silla. Según un jugador, mejora todo y abre el garaje de más arriba|https://github.com/fbritoferreira/gta6
+Bases submarinas de Burg|Son cinco, bajo boyas amarillas. La 1, en Cayos Riquezas, tiene una caja fuerte con un meteorito: 80085|https://github.com/fbritoferreira/gta6
+Letras de Peewees|Belville: las letras tapadas de los carteles forman BELVILLE. Recoge el premio en el Peewees de allí|https://github.com/fbritoferreira/gta6
 Francotiradores del ovni|Washington Beach: último piso del aparcamiento de Aichi Condominiums, de noche. Deja tres fusiles de precisión|${MGT}
 Tanques en fila|Cayos Riquezas: base aérea Mile Zero. Hay varios sin vigilancia y con las llaves puestas|${MGT}
 Semisumergible abandonado|Watson Bay: en la orilla. Abre la escotilla y llévate el contrabando|${MGT}
 Fuente de la juventud|Capri: cenador de un parque. Beber rellena la salud, la resistencia y la concentración|${MGT}`)],['Más guiños y curiosidades',mk('scr',`
+Mandos de la presa|Monte Kalaga: presa Dawson. Entra por el tejado. La consola sube o baja el agua del embalse y del río en dos días|https://github.com/fbritoferreira/gta6
+Juguetes de coches clásicos|Cayo Lento: trastienda de Key Lento Surf and Souvenir. Miniaturas de GTA III, Vice City y San Andreas|https://github.com/fbritoferreira/gta6
+Carretera musical|Millport: I-297 hacia el oeste, al sur del pueblo. Pisa las bandas junto a la mediana a unos 113 km/h, sin radio: suena el buscapersonas de GTA III|https://www.u7buy.com/blog/gta-6-musical-road/
+Barco hermano del Platypus|Millport: gemelo del barco con el que Niko llega a Liberty City en GTA IV|https://github.com/fbritoferreira/gta6
+Cita en la noria|Isla Waxman: sube con los dos, siéntalos juntos y espera sin pulsar nada. Tienen una charla única|https://github.com/fbritoferreira/gta6
+Muro de la muerte|Cayo Gloriana: dentro de un tanque hay una Sanchez y rampas para dar vueltas por la pared|https://github.com/fbritoferreira/gta6
+Pozo de los deseos|Cañón de Manifest: mirador de los enamorados. Echa una moneda con cada uno|https://github.com/fbritoferreira/gta6
+El regreso del Dr. Merle|Bayside: baño del NINE1NINE, después de «La cisterna final»|https://github.com/fbritoferreira/gta6
 Dolores, la serpiente de Jason|Cayo Lento: terrario de la casa de Jason. Después del capítulo 1, debajo de la escalera exterior|${MGT}
 Mural de la chica de la piruleta|Cayo Lento: lateral de la caravana de Donnie|${MGT}
 Voces en el maizal|Belville: campo de maíz del norte, de noche|${MGT}
@@ -1836,8 +1850,8 @@ Gato con gorrito|Little Cuba: habitación 14 de El Lado Soleado. Fuerza la cerra
 Cuadro de Ayauhtéotl|Islas de Rialto: garaje del edificio más al norte. Está en el caballete|${MGT}
 Mansión de Vercetti|Isla Starfish: villa de color crema. Solo se puede entrar en el jardín|${MGT}
 Mansión de Rick Ross|Isla Starfish: el jardín está abierto; la casa, cerrada|${MGT}
-El hombre planeador|Monte Kalaga: lee los cuadernos de las torres de vigilancia|${MGT}
-Piano con música de otros GTA|Garaje de una casa cerca de Vice City. Nadie da la dirección exacta. Toca el piano|${MGT}
+El hombre planeador|Monte Kalaga: lee los tres cuadernos de las torres Switchback, Stone Hills y Kalaga. La cuarta, la de Moreau, está quemada. Es un misterio sin resolver|${MGT}
+Piano con música de otros GTA|Islas de Rialto: garaje cerrado de una casa. Revienta la puerta y toca el piano. Hay otros dos teclados con sintonías en Capri y uno en Balsero|${MGT}
 Cameo del hijo de Michael|Solo en «Cabezas de cartel»: decides si entra en el club|${MGT}|!
 Cameo de Little Sam|Solo en «Intimando con Boobie»|${MGT}|!
 Cameo de Niko Bellic|Sale en dos escenas de «Demasiadas libertades»|${MGT}|!
@@ -2076,7 +2090,7 @@ Rainbow Ripple L20S|Cayos Descalzos: barco del streamer de la cola de sirena, en
 MyWays Manchez|Grayson: tirada en las vías de un puente de tren, hacia Moreau. Si no está, guarda y carga|${TKR}
 Speedy Boomazoom|Little Cuba: garaje de la casa roja, NO 3rd Ave con NO 3rd St|${TKR}
 Tropical Manchez|Southside: almacén de los PTT Youngin$. Solo Ultimate Edition|${TKR}
-Memorial Sanchez|Waning Sands: garaje de Karen|${TKR}
+Memorial Sanchez|Waning Sands: garaje de Karen, la asesina de los vecinos. Sale al acabar ese secreto, desde el capítulo 3|${TKR}
 Meteor Duster|Kelly Norte: pista de aterrizaje, al aire libre|${TKR}
 Millionaire BMX|Little Cuba: garaje de abajo de Payday Loans. Rompe la puerta. Tras «Comprobación de crédito»|${TKR}
 Mojito Tempesta|Tequesta: entrada del hotel Akio, al suroeste|${TKR}
@@ -2213,21 +2227,21 @@ Parte 14: coyote único|Granjas al norte de Belville. Mediator. Hasta 16.750 $|m
 Parte 15: zorro blanco único|Oeste de Emerald Springs. Mediator. Hasta 18.250 $ y la camioneta de Bret|misiones-de-bret-vogel`);
 const RAN=mk('ran',`
 Granforma Zorusso|Misión «Clonando llaves, haciéndome de oro»
-Grotti Itali RSX|Capri, zona residencial del noroeste: mira en los patios
+Grotti Itali RSX|Capri, zona residencial del noroeste: mira en los patios. Otro sitio: Bayside, enfrente del NINE1NINE
 Pegassi Infernus|Depósito de Crosstown, planta 7. Puerta sur: 5270. Huye por la rampa de la azotea
 Pegassi Vitello|Patio de una villa de Waning Sands, con un perro que ladra. Sal reventando la verja
 Pegassi Tempesta|Resort Tallaloko: entra por el río, al oeste, por un arco bajo el muro. Aparcamientos de las cabañas
-Buckingham Windsor Drop|Capri, casas del noroeste
-Pegassi Toros|Capri
-Ascot Paragon|Capri, aparcamientos de casas
-Ocelot Jugular|Aparcamiento del bloque de Tyrone. Sin localizador
-Buckingham Jubilee|Capri
-Pfister Growler|Capri, zona residencial
-Bravado Gauntlet Hellfire|Capri: recorre la carretera más al norte, de este a oeste
-Piccia Furia|Capri, zona residencial
-Benefactor Dubsta|Islas de Rialto, casas del norte y del sur. A veces en Capri
+Buckingham Windsor Drop|Capri, casas del noroeste. Otro sitio: Crosstown, Status Auto Imports, esquina nordeste
+Pegassi Toros|Capri. Otro sitio: Southside, el escaparate del medio de los tres hexagonales
+Ascot Paragon|Capri, aparcamientos de casas. Otro sitio: Belville
+Ocelot Jugular|Aparcamiento del bloque de Tyrone. Sin localizador. Otro sitio: Belville, garaje cerrado al norte de Peewees
+Buckingham Jubilee|Capri. Otro sitio: Crosstown, Status Auto Imports, detrás del mostrador
+Pfister Growler|Capri, zona residencial. Otro sitio: Southside, delante del concesionario
+Bravado Gauntlet Hellfire|Capri: recorre la carretera más al norte, de este a oeste. Otro sitio: Hamlet
+Piccia Furia|Capri, zona residencial. Otro sitio: Bahía de Peacock, garaje de una mansión vigilada de Peacock Estates
+Benefactor Dubsta|Islas de Rialto, casas del norte y del sur. A veces en Capri. Otro sitio: aparcamiento del Puerto de Vice City
 Bravado Banshee|Sunrise Premium Autos, sur de Vice City, junto a una gasolinera: el azul del escaparate, que hay que romper
-Gallivanter Baller ST-D|Islas Rialto o Capri
+Gallivanter Baller ST-D|Islas Rialto o Capri. Otro sitio: Isla Starfish, segundo garaje de la derecha de la mansión
 Coquette D10|Misión propia de Randy
 Declasse Mamba GT|Misión propia
 Truffade Thrax|Misión propia`);
@@ -2414,6 +2428,23 @@ Cabaña Evergreen, en Tallaloko|7304
 Garaje de Nancy, en Moreau|6156
 Búnker de Frampton|3612
 Caseta de Stone Hills, en el monte Kalaga|69185
+Dr. Merle, en Frank's Waffles|00-00-02
+Puesto del valle del Pelican (ordenador)|CLEAVES
+Puesto del valle del Pelican (caja fuerte)|0072
+Base submarina de Burg 1, en Cayos Riquezas|80085
+Saber Shipping, en Balsero|1122
+Club Mount Hailes, en Waning Sands|1818
+Fleeca de Cayo Lento (caja fuerte)|1747
+Casa abandonada de Emerald Springs, por el tejado|23554
+Decor Plaza, en Decor District|9010
+Piso de Rockridge (caja fuerte grande)|5454
+Pecio de la bahía de Leónida (caja fuerte)|0521
+Pawn City, en Salton (puede cambiar)|3562
+Kowalski, en Waning Sands (puede cambiar)|9665 o 8041
+Casa de Crosstown (cambia)|3340, 3398 o 0026
+Piso de la isla Washington (cambia)|8880, 4329 o 0401
+Carter Mining, caja del cobertizo (cambia)|0278 o 5594
+Empeños Avery, en Port Gellhorn (cambia)|5107, 2276 o 5120
 Yate volcado de Belpoint (caja fuerte)|731997
 Motel La Cáscara|6969
 Brooks Boatworks|6823
@@ -2786,7 +2817,12 @@ Crosstown 5|Crosstown: garaje bajo la autopista, al noroeste de la gasolinera. L
 Salton|Salton: bloque de pisos al sudeste del aeropuerto. Entra por la ventana rota y saca antes a los dos hombres
 Little Cuba|Little Cuba: al sur de Salón Pérez, edificio central de tres azules. Un hombre y un ticket con pistas. Hay dinero en una rejilla del dormitorio
 Tequesta|Tequesta: motel al oeste del gimnasio de Vice Seven, bloque este. Dispara a la rodilla de la mujer antes de que lo vuele todo
-Aeropuerto|Aeropuerto de Vice City: caravanas del extremo suroeste. No dispares al hombre de dentro`);
+Aeropuerto|Aeropuerto de Vice City: caravanas del extremo suroeste. No dispares al hombre de dentro
+La Perle 2|La Perle: parque de caravanas frente a Zenon's Pawn Shop. Entra por la verja doble del este: última caravana de la derecha
+Rockridge 2|Rockridge: trastero junto al taller Peterson's. Mueve la furgoneta de lavandería: tapa la persiana
+Rockridge 3|Rockridge: bloque de pisos, apartamento 5. Sube por la escalera de la derecha del aparcamiento
+Rockridge 4|Rockridge: bloque del este. Puerta blanca de la planta baja, en el lateral
+Salton 2|Salton: trastero, junto a un aparcamiento grande con dos furgonetas de lavandería. Salta la valla y ve a la verja de la izquierda`);
 const ACS={
 'acr-saltos-en-mariana':mk('sal',`
 Mile Zero Air Station South|Mile Zero: carretera al sur de la base, sobre la valla de espino
@@ -4396,7 +4432,7 @@ ${det('Préstamos rápidos',()=>has(PRS),7,ck(PRS),'Hacen falta los 7. Desde «C
 ${det('Bancos pequeños',()=>has(BAN),14,ck(BAN),'Desde «Comprobación de crédito». Vacía los mostradores y la caja fuerte. Los que más pagan: Lombank de Bayside y de Ocean Beach.',V+'robar-bancos')}
 ${det('Bancos grandes',()=>has(BAG),8,ck(BAG),'Se abren al final del capítulo 4, tras «Ahí es donde está el dinero...». Aquí marca el golpe a los mostradores y a la caja fuerte. Con los pequeños suman los 22.')}
 ${det('Cámaras acorazadas',()=>has(BOV),8,ck(BOV),'Están en esos mismos 8 bancos y se marcan aparte. Hacen falta las 8.',V+'robar-camaras-acorazadas')}
-${det('Laboratorios de Tyrone',()=>has(LAB),15,ck(LAB),'Es la secundaria «Limpia la arena de gato», del capítulo 3. Se activa un tiempo después de «Ven, gatito, gatito». Pide pistas a Tyrone o busca humo y una tubería en la ventana. Destrúyelos disparando a los matraces y saca antes a los inconscientes. Al acabar se abre «Spin On This».',V+'misiones-de-tyrone')}
+${det('Laboratorios de Tyrone',()=>has(LAB),20,ck(LAB),'Es la secundaria «Limpia la arena de gato», del capítulo 3. Hay 20 y con 15 basta. Se activa un tiempo después de «Ven, gatito, gatito». Pide pistas a Tyrone o busca humo y una tubería en la ventana. Destrúyelos disparando a los matraces y saca antes a los inconscientes. Con 15 se abre «Spin On This».',V+'misiones-de-tyrone')}
 ${det('Tiendas a mano armada',()=>has(TIE),TIE.length,ck(TIE),'Necesitas 50 distintas. El contador del juego llega a 91. Las guías han reunido 106 locales con caja registradora, y ninguna dice cuáles no cuentan. Guíate por el contador del mapa: Atracos, Atracos a tiendas.')}
 <section><h2>Cómo entrar en una cámara acorazada</h2><ul class="l"><li><div class="x"><b>Localiza un furgón blindado</b><small>Yasmani vende la ubicación por 10.000 $. También puedes esperarlo fuera del banco.</small></div></li><li><div class="x"><b>Síguelo de lejos</b><small>Si lo adelantas o te pegas, el conductor se salta el banco.</small></div></li><li><div class="x"><b>Espera a que el guardia del maletín entre</b><small>La cámara queda abierta un rato.</small></div></li><li><div class="x"><b>Primero mostradores y caja fuerte</b><small>Entrar en la cámara da cuatro estrellas al momento.</small></div></li><li><div class="x"><b>Ve en pareja</b><small>Cada uno lleva dos bolsas. Para el 100 %, recoge todo el dinero de la mesa central.</small></div></li></ul></section>
 <section><h2>Cómo atracar un banco</h2><ul class="l"><li><div class="x"><b>Prepárate</b><small>Desde «Comprobación de crédito». Lleva pistola ganzúa, inhibidor de tinta y ropa de gimnasio.</small></div></li><li><div class="x"><b>Mira antes de actuar</b><small>Guardias, puertas traseras y ruta de huida.</small></div></li><li><div class="x"><b>Primero los guardias, sin disparar</b><small>Después, el personal y el dinero de los mostradores.</small></div></li><li><div class="x"><b>Caja fuerte</b><small>Saca la combinación al cajero o búscala en una nota.</small></div></li><li><div class="x"><b>Huye y cámbiate de ropa en un callejón</b><small>El dinero está marcado: véndelo a Yasmani.</small></div></li></ul><p class="src">${link(V+'robar-bancos','Guía de bancos')} · ${link(V+'operaciones-ilegales','Operaciones con mapas')} · Las ventas de joyas, narcóticos y billetes están en <a href="#cien">100 %</a>. Listas de bancos y tiendas: ${link('https://vifieldguide.com/guides/robberies/','VI Field Guide')}, ${link('https://allgtaworld.com/guides/gta-6-smash-and-grab','AllGTAWorld')} y ${link('https://vicetally.com/completion/gta-6-stick-ups/','Vice Tally')}.</p></section>`],
@@ -4437,7 +4473,7 @@ ${det('Minigolf',()=>has(GOL),3,ck(GOL),'Necesitas 2. Completa todos los hoyos c
 ${det('Videojuegos arcade',()=>has(ARC),4,ck(ARC),'Basta con probar cada uno una vez.',V+'videojuegos-arcade')}
 ${det('Acrobacias',()=>acrT(),397,ACR.map(c=>det(c.n.replace('Vuelos bajo puentes','Puentes'),()=>acrN(c),c.max,ck(ACS[c.id]))).join(''),'Necesitas 300, y 250 para el trofeo. Te da igual cuáles, así que empieza por las que te pillen de paso. Los nombres están en inglés porque así salen en las listas consultadas; guíate por la zona. Cada salto trae un reto en el mapa, pero es opcional. A los saltos base se llega en ascensor desde la planta baja del edificio, casi siempre: busca los dos conos. Para puentes y vuelos a cuchillo, la mejor avioneta es la Lapwing Mallard: búscala en la pista al sur de Hamlet o en Waning Sands.',V+'saltos-acrobaticos')}`],
 vehiculos:['Vehículos',()=>`<h2>Vehículos y garajes</h2>${tog()}<div class="two"><div><h3>Lista de deseos de Randy</h3><p>Entrégalos en perfecto estado para ganar hasta 10.000 $ extra. Si un coche no aparece, aléjate en taxi y vuelve.</p>${ck(RAN)}</div><div><h3>Garajes</h3><p>Los de compra salen en la app Vice City Real Estate, tras robar dos vehículos para Moses.</p>${ck(GAR)}</div><div><h3>Vehículos únicos</h3><p>Muchos son variantes: si vendes o pierdes una, no vuelve. Guárdalos en un garaje.</p>${ck(UNI)}</div><div><h3>Coches y barcos especiales</h3><p>Versiones con pintura y mejoras propias, repartidas por el mapa. No cuentan para el 100 %. Solo son tuyos si los registras y los guardas en un garaje. Los nombres están en inglés.</p>${ZON.map(([c])=>[c,STV.filter(i=>ZS.some(z=>z.c===c&&z.i.some(x=>x[0]===i)))]).concat([['Premios y sin zona',STV.filter(i=>!ZS.some(z=>z.i.some(x=>x[0]===i)))]]).map(([c,a])=>det(c,()=>has(a),a.length,ck(a))).join('')}</div><div><h3>Contenedores con vehículo gratis</h3><p>Las guías cuentan 17 contenedores SCOOP con un coche, una moto o un quad. Aquí hay uno más, el del Blue Drake Penumbra, que también aparece suelto por Ambrosía. Se abren con la radial, desde «De cena con los Heder». Si algo tapa la puerta, suele haber una excavadora o una carretilla al lado. También salen arriba, en su condado.</p>${det('Contenedores',()=>has(SCO),SCO.length,ck(SCO))}</div><div><h3>Clásicos de Wyman</h3><p>Solo con la Ultimate Edition, tras «Paletos sobre ruedas». Cada restauración cuesta 1.500 $. Según algunos jugadores, dejan de estar disponibles pasado el capítulo 4.</p>${ck(WYM)}</div></div>`],
-codigos:['Trucos y códigos',()=>`<h2>Cajas fuertes y contraseñas</h2><p>Los códigos de tiendas y bancos son aleatorios: amenaza al empleado o busca una nota.</p><ul class="l">${COD.map(([n,k])=>`<li><div class="x"><b>${esc(n)}</b></div><span class="k" style="letter-spacing:1px">${esc(k)}</span></li>`).join('')}</ul>
+codigos:['Trucos y códigos',()=>`<h2>Cajas fuertes y contraseñas</h2><p>Los códigos de tiendas y bancos son aleatorios: amenaza al empleado o busca una nota. En los que pueden cambiar tienes los que han visto otros jugadores.</p><ul class="l">${COD.map(([n,k])=>`<li><div class="x"><b>${esc(n)}</b></div><span class="k" style="letter-spacing:1px">${esc(k)}</span></li>`).join('')}</ul>
 <section><h2>Trucos</h2><div class="warn"><h3>Desactivan los trofeos</h3><p>Guarda antes o úsalos en una partida aparte.</p></div><p>Abre el móvil con la cruceta arriba, mantén L1 + R1 (PS5) o LB + RB (Xbox) y marca la secuencia. No funcionan durante una misión.</p><div class="two">${TRU.map(([t,a])=>`<div><h3>${t}</h3><ul class="l">${a.map(([n,k,r])=>`<li><div class="x"><b>${esc(n)}</b><div class="k" role="img" aria-label="${words(k)}">${arrows(k)}</div><small>Se desbloquea: ${esc(r)}</small></div></li>`).join('')}</ul></div>`).join('')}</div><p class="src">Son los 61. La lista entera sale después de acabar la historia, y cada truco se abre con su reto. 44 códigos salen de una sola web, así que alguno puede fallar. ${link(J+'trucos-gta-6-para-ps5-xbox-series-x-s-todos-codigos-secretos','3DJuegos')} y ${link(X+'trucos-gta-6-para-ps5-xbox-series','Vidaextra')} tienen los que confirman varias webs.</p></section>`],
 cien:['100 %',()=>`<h2>Requisitos del 100 %</h2><p>Los que ya marcas en otras secciones se cuentan solos. El resto, súmalos aquí.</p>${tog()}<ul class="l">${REQ.map(r=>r.auto?`<li class="${val(r)>=r.goal?'done':''}"><div class="x"><b>${esc(r.n)}</b><small>${nf(val(r))} de ${nf(r.goal)}${r.goal<r.max?` (${r.n==='Tareas opcionales'?'en esta guía hay':'hay'} ${nf(r.max)})`:''}</small>${bar(val(r),r.goal)}${r.n==='Tareas opcionales'?`<details class="ps"><summary>Qué cuenta</summary><p>Son encargos que no forman parte de la historia. En el mapa del juego salen con icono morado, o negro con letras rosas. Haz 100, los que quieras.</p><ul class="l">${TOP.map(([n,a,u])=>`<li><div class="x"><b>${n}</b><small>${has(a)} de ${a.length}</small></div><a href="#${u}">Abrir</a></li>`).join('')}</ul><p>También cuentan los retos de pesca de Cal, que aquí no se suman. El juego no dice qué tareas ha contado, así que este número es orientativo. El bueno está en Progreso, Estadísticas, 100 %, al terminar la historia.</p></details>`:''}</div>${r.to==='cien'?'':`<a href="#${r.to}">Abrir</a>`}</li>`:cli(r,r.goal)).join('')}</ul><p class="src">${link(J+'requisitos-para-conseguir-100-grand-theft-auto-6','Fuente: 3DJuegos')}</p>`],
 notas:['Notas',()=>`<h2>Mis notas</h2><p>Se guardan solas mientras escribes.</p><textarea id="notas" data-id="notas" aria-label="Mis notas">${esc(get('notas')||'')}</textarea><section><h2>Pasar mi progreso a otro sitio</h2><p>Copia tu progreso aquí, abre la guía en el otro sitio y pégalo en este mismo apartado. Si algo está en los dos, se queda lo más reciente.</p><div class="row"><button id="exp">Copiar mi progreso</button><button id="down">Guardar copia en un archivo</button><label class="chip" for="up" style="cursor:pointer">Cargar una copia</label><input type="file" id="up" accept=".json,application/json" style="position:absolute;width:1px;height:1px;opacity:0"></div><p><label for="imp">Pega aquí el progreso copiado</label></p><textarea id="imp" style="min-height:90px"></textarea><div class="row"><button id="impb">Importar progreso</button></div><p id="impm" role="status"></p></section><section><h2>Empezar de cero</h2><p>Borra todas las marcas y contadores. Las notas se quedan.</p><div class="row"><button id="rst">Borrar mi progreso</button></div></section>`]
@@ -4921,7 +4957,7 @@ const here=()=>cur==='ruta'?'capitulo-'+(cap+1):cur;
 const menu=()=>{$('nav').innerHTML=MENU.map(([t,i,o],k)=>`<button data-m="${k}" aria-expanded="${k===open}" aria-controls="mn" class="${o.some(x=>x[0]===here())?'cur':''}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg>${t}</button>`).join('');
 $('mn').hidden=open<0;$('mn').innerHTML=open<0?'':'<div>'+MENU[open][2].map(([u,t])=>`<a href="#${u}" ${u===here()?'aria-current="page"':''}>${esc(t)}</a>`).join('')+'</div>'};
 const sub=()=>$('sub').textContent='Capítulo '+(curCap()+1)+' · '+nf(pct())+' % completado';
-const draw=()=>{live.length=0;$v.innerHTML=VI[cur][1]();menu();sub();cur==='mapa'&&(mini(),pinta());cur==='ficha'&&ficha&&cargaMapa().then(g=>{const e=$('fmap');if(e&&g.B[ficha[0].id])e.hidden=false},()=>{})};
+const draw=()=>{live.length=0;$v.innerHTML=VI[cur][1]();menu();sub();cur==='mapa'&&(mini(),pinta());cur==='ficha'&&ficha&&cargaMapa().then(g=>{const e=$('fmap'),i=ficha[0].id,b=g.B[i],v=g.V[i],k=b||v&&v.p;if(e&&k){e.hidden=false;const n=k.length;e.firstChild.textContent=(!b&&v.q?'Ver los sitios posibles':'Ver en el mapa')+(n>1?` (${n})`:'')}},()=>{})};
 /* repinta sin perder los grupos abiertos ni la posición */
 const redraw=()=>{const o=[...$v.querySelectorAll('details')].map(d=>d.open),y=scrollY;draw();$v.querySelectorAll('details').forEach((d,i)=>d.open=!!o[i]);scrollTo(0,y)};
 const top=()=>scrollTo(0,document.querySelector('header').offsetHeight);
@@ -4932,7 +4968,7 @@ const TILE='https://gta6.fbritoferreira.com/tiles/day/',TILES=[];
 for(const [z,x0,x1,y0,y1] of [[0,0,2,0,3],[1,1,4,1,6],[2,2,9,3,12]])for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)TILES.push({u:TILE+z+'/'+z+','+y+','+x+'.webp'});
 let GM=null,gmp;
 const cargaMapa=()=>gmp||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='mapa-datos.js';s.onload=()=>{const g=window.GMAPA,K=g.k.map(([key,n,c,e,gr,cu])=>({key,n,c,e,gr,cu,p:[]})),P=g.p.split('\n').map(l=>{const [id,k,ty,x,y,n,d,lk,f]=l.split('|'),o={id:'m-'+id.toLowerCase(),k:K[k],ty:g.t[ty],x:x/10,y:y/10,n,d,it:lk?lk.split(',').map(i=>IDX[i]).filter(Boolean).map(a=>a[0]):[],lej:f&2};
-o.cont=o.it.length&&o.it[0].max>1;o.k.p.push(o);return o});const B={};P.forEach(o=>o.it.forEach(i=>(B[i.id]=B[i.id]||[]).push(o)));GM={K,P,B,Z:g.z.map(([n,x,y])=>({n,x:x/10,y:y/10,z:ZS.find(z=>z.n===n)})),D:g.d};ok(GM)};s.onerror=()=>{gmp=null;no()};document.head.append(s)});
+o.cont=o.it.length&&o.it[0].max>1;o.k.p.push(o);return o});const B={};P.forEach(o=>o.it.forEach(i=>(B[i.id]=B[i.id]||[]).push(o)));const PI={};P.forEach(o=>PI[o.id]=o);const V={};for(const k in g.v||{}){const q=k[0]==='?';V[q?k.slice(1):k]={q,p:g.v[k].split(',').map(x=>PI['m-'+x]).filter(Boolean)}}GM={K,P,B,V,Z:g.z.map(([n,x,y])=>({n,x:x/10,y:y/10,z:ZS.find(z=>z.n===n)})),D:g.d};ok(GM)};s.onerror=()=>{gmp=null;no()};document.head.append(s)});
 const phe=o=>o.it.length&&!o.cont?o.it.every(i=>on(i.id)):on(o.id);
 const pmarca=(o,v)=>{if(o.it.length&&!o.cont)o.it.forEach(i=>set(i.id,v?1:0));else{if(o.cont)set(o.it[0].id,Math.max(0,Math.min(o.it[0].max,get(o.it[0].id)+(v?1:-1))));set(o.id,v?1:0)}sub()};
 const pnom=o=>o.it.length?o.it[0].n:o.n;
@@ -4967,7 +5003,7 @@ const mfil=()=>{mvis=GM.P.filter(o=>capas.has(o.k.key)&&(!MV.falta||!phe(o)));co
 const mcapas=()=>{const e=$('mcl');if(!e)return;const G=[...new Set(GM.K.map(k=>k.gr))];e.innerHTML=G.map(n=>`<h3>${n}</h3><ul class="l">${GM.K.filter(k=>k.gr===n&&k.p.length).map(k=>`<li><input type="checkbox" id="mk-${k.key}" data-mk="${k.key}" ${capas.has(k.key)?'checked':''}><label for="mk-${k.key}"><b>${k.e} ${esc(k.n)}</b><small>${nf(k.p.filter(phe).length)} de ${nf(k.p.length)}</small></label><button data-ms="${k.key}">Solo</button></li>`).join('')}</ul>`).join('')};
 const mpan=()=>{const e=$('mpi'),o=MV.sel;if(!e)return;e.hidden=!o;if(!o){e.innerHTML='';return}const i=o.it[0],h=phe(o),rx=CAN2[o.k.key];let ca='';
 if(!o.it.length&&rx){const zs=cerca(o),a=[...new Set(zs.flatMap(z=>z.i.map(x=>x[0])))].filter(x=>rx.test((IDX[x.id]||[,''])[1])&&!GM.B[x.id]);a.sort((p,q)=>on(p.id)-on(q.id));if(a.length)ca=`<details class="ps" style="margin:8px 0 0"><summary>¿Cuál es en tu guía? (${a.length})</summary><p>El mapa no dice cuál de estas es. Búscala por la descripción y márcala también aquí.</p><ul class="l">${a.slice(0,30).map(x=>x.max?cli(x):li(x)).join('')}</ul></details>`}
-e.innerHTML=`<div class="mph"><b>${esc(pnom(o))}</b><button id="mpx" aria-label="Cerrar">✕</button></div><p class="src" style="margin:0">${esc(o.ty)}</p>${o.it.map(i=>i.d?`<p>${esc(i.d)}</p>`:'').slice(0,1).join('')}${o.d?`<p>${esc(o.d)}</p>`:''}${o.lej?'<p class="pdt">La guía y el mapa dan sitios distintos. Prueba los dos.</p>':''}<div class="row"><button id="mpm" aria-pressed="${h}">${h?'Hecho ✓':'Marcar como hecho'}</button>${i?`<a class="bt" href="#ficha-${i.id}">Ver ficha</a>`:''}</div>${ca}`;e.scrollTop=0};
+e.innerHTML=`<div class="mph"><b>${esc(pnom(o))}</b><button id="mpx" aria-label="Cerrar">✕</button></div><p class="src" style="margin:0">${esc(o.ty)}</p>${o.it.map(i=>i.d?`<p>${esc(i.d)}</p>`:'').slice(0,1).join('')}${o.d?`<p>${esc(o.d)}</p>`:''}${o.lej?`<p class="pdt">${o.k.key==='card'&&i&&!/\(/.test(i.n)?'Este cromo sale al azar en cajas amarillas: puede estar aquí o en el sitio de la guía.':'La guía y el mapa dan sitios distintos. Prueba los dos.'}</p>`:''}<div class="row"><button id="mpm" aria-pressed="${h}">${h?'Hecho ✓':'Marcar como hecho'}</button>${i?`<a class="bt" href="#ficha-${i.id}">Ver ficha</a>`:''}</div>${MV.gr&&MV.gr.a.includes(o)?`<p class="pdt">${MV.gr.q?'Posible sitio':'Sitio'} ${MV.gr.a.indexOf(o)+1} de ${MV.gr.a.length} de «${esc(MV.gr.n)}». <button id="mgs">Siguiente</button></p>`:''}${ca}`;e.scrollTop=0};
 /* centra un punto dejando sitio a su cuadro */
 const cen=(o,s)=>{const c=$('mcv');MV.s=s;MV.x=o.x;MV.y=o.y+(c?c.clientHeight:500)*.27/s};
 const msel=(o,ir)=>{MV.sel=o;MV.sel&&ir&&cen(o,Math.max(MV.s,12));mpan();mpinta()};
@@ -4977,7 +5013,7 @@ const mruta=()=>{const c=$('mcv'),W=c.clientWidth/2/MV.s,H=c.clientHeight/2/MV.s
 MV.ruta=R.length>1?R:null;$('mrt').textContent=R.length>1?`Ruta con ${R.length} puntos${n>40?' de los '+nf(n)+' que hay a la vista: acerca el mapa para verlos todos':''}. Va en línea recta de uno al más cercano.`:'No hay bastantes puntos pendientes a la vista. Mueve el mapa o cambia las capas.';mpinta()};
 const mini=async()=>{const c=$('mcv');if(!c)return;try{await cargaMapa()}catch(_){$('mct').textContent='No se han podido cargar los puntos. Comprueba que mapa-datos.js está junto a la app.';return}
 if(!capas.size&&!mlez)GM.K.forEach(k=>k.cu&&capas.add(k.key));mlez=true;
-const v=MV.ir;MV.ir=null;if(v){if(v.p){const o=(GM.B[v.p]||[])[0];if(o){capas.add(o.k.key);cen(o,14);MV.sel=o}}else{const z=GM.Z.find(z=>z.z&&z.z.id===v.z);if(z){MV.x=z.x;MV.y=z.y;MV.s=9;MV.sel=null}}}
+const v=MV.ir;MV.ir=null;if(v){if(v.p){const w=GM.V[v.p],a=GM.B[v.p]||w&&w.p||[],o=a[0];if(o){a.forEach(o=>capas.add(o.k.key));cen(o,14);MV.sel=o;MV.gr=a.length>1?{a,n:(IDX[v.p]||[{}])[0].n,q:!GM.B[v.p]&&w.q}:null}}else{const z=GM.Z.find(z=>z.z&&z.z.id===v.z);if(z){MV.x=z.x;MV.y=z.y;MV.s=9;MV.sel=null}}}
 $('mca').hidden=false;$('msf').hidden=!sinFondo;$('mfa').setAttribute('aria-pressed',MV.falta);$('mq').value=MV.q;mcapas();mfil();mpan();mbus();
 const T=new Map;let mov=0,d0=0;const pos=e=>{const b=c.getBoundingClientRect();return {x:e.clientX-b.left,y:e.clientY-b.top}},zoom=(f,q)=>{const W=c.clientWidth/2,H=c.clientHeight/2,s=MV.s,n=Math.max(.5,Math.min(48,s*f));MV.x+=(q.x-W)/s-(q.x-W)/n;MV.y+=(q.y-H)/s-(q.y-H)/n;MV.s=n;mpinta()};
 c.onpointerdown=e=>{try{c.setPointerCapture(e.pointerId)}catch(_){}T.set(e.pointerId,pos(e));if(T.size===1)mov=0;else{mov=99;const [a,b]=[...T.values()];d0=Math.hypot(a.x-b.x,a.y-b.y)}};
@@ -4991,6 +5027,7 @@ const b=e.target.closest('button');if(!b||cur!=='mapa'||!GM)return;const d=b.dat
 if('mz' in d){if(d.mz==='0'){MV.x=405;MV.y=497;MV.s=0;mpinta()}else MV.zoom(+d.mz)}
 else if(b.id==='mfa'){MV.falta=!MV.falta;b.setAttribute('aria-pressed',MV.falta);mfil()}
 else if(b.id==='mru'){if(MV.ruta){MV.ruta=null;b.textContent='Trazar ruta';$('mrt').textContent='';mpinta()}else{mruta();if(MV.ruta)b.textContent='Quitar ruta'}}
+else if(b.id==='mgs'){const G=MV.gr.a;msel(G[(G.indexOf(MV.sel)+1)%G.length],1)}
 else if(b.id==='mpx')msel(null);
 else if(b.id==='mpm'){pmarca(MV.sel,!phe(MV.sel));mpan();mfil();mcapas()}
 else if(d.ms){capas=new Set([d.ms]);MV.sel=null;mpan();gcap();mcapas();mfil();$('mcv').scrollIntoView({block:'center'})}
@@ -5584,7 +5621,7 @@ $v.addEventListener('change',async e=>{if(e.target.id==='up'&&e.target.files[0])
 const st=document.getElementById('st'),red=()=>st.textContent='Progreso guardado en este dispositivo'+(navigator.onLine?'':' (sin conexión)');
 red();addEventListener('online',red);addEventListener('offline',red);
 navigator.storage?.persist?.().catch(()=>{});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.35.1, lista para usar sin conexión.'}).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{document.getElementById('ver').textContent='Versión 1.36.0, lista para usar sin conexión.'}).catch(()=>{});
 }
 </script>
 </body></html>

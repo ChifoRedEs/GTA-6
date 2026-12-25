@@ -1,5 +1,5 @@
 // Guía GTA 6: service worker. Cambia VERSION en cada actualización.
-const VERSION='1.35.1',PRE='guia-gta6-',APP=PRE+VERSION,MAPAS=PRE+'mapas';
+const VERSION='1.36.0',PRE='guia-gta6-',APP=PRE+VERSION,MAPAS=PRE+'mapas';
 const BASE=['./','index.html','mapa-datos.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-180.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(APP).then(c=>c.addAll(BASE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 // Solo borra las cachés de esta guía: en github.io el dominio se comparte con otras apps

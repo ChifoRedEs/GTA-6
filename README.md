@@ -2,9 +2,29 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.35.1** (25/12/2026)
+**Versión actual: 1.36.0** (25/12/2026)
 
 ## Historial de versiones
+
+### 1.36.0 · 25/12/2026
+Archivos: `index.html`, `mapa-datos.js`, `sw.js`, `README.md`
+
+Revisión de toda la guía contra los 11.158 puntos del mapa interactivo.
+
+**Añadido**
+- 870 fichas más quedan unidas a su punto del mapa (cromos, flamencos, canastas, relojes, armas únicas, revistas, tiendas, laboratorios, bancos, drones, secretos…). En total son 2.212: al marcar en un sitio se marca en el otro.
+- «Ver en el mapa» en otras 407 fichas (encuentros, vehículos, armas, animales, cámaras acorazadas…), solo para consultar. Si hay varios sitios, un botón pasa al siguiente. Si no se sabe cuál es, pone «sitios posibles».
+- 5 laboratorios de Tyrone que faltaban: son 20 y con 15 basta.
+- 13 secretos: la asesina de Waning Sands con sus pasos, el fármaco que sube la salud para siempre, la carretera musical y otros.
+- 17 códigos y contraseñas.
+- Segundo sitio para 11 coches de la lista de Randy.
+
+**Corregido**
+- Piano con música de otros GTA: ya tiene sitio, en las islas de Rialto.
+- Búnker de Frampton y caseta de Stone Hills: ya se sabe para qué sirven.
+- Ballena varada: está en la costa de Gellhorn, al norte de Capri.
+- Doom y el búnker presidencial también mejoran al personaje para siempre.
+- Reloj del jugador de realidad virtual y reloj del perro: todos los sitios donde pueden salir.
 
 ### 1.35.1 · 25/12/2026
 Archivos: `index.html`, `mapa-datos.js`, `sw.js`, `README.md`
