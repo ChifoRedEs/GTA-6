@@ -2,9 +2,18 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.51.0** (27/12/2026)
+**Versión actual: 1.52.0** (27/12/2026)
 
 ## Historial de versiones
+
+### 1.52.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-armas.js` (nuevo) y 196 fotos en la carpeta nueva `img/armas`. Hace falta tener antes la 1.51.0. En total son 757 fotos.
+
+**Añadido**
+- Foto propia en las fichas de las armas: 66 normales y 130 únicas. En las únicas sale debajo la del modelo de serie.
+- Las fotos de las armas también se guardan para verlas sin conexión.
+
+**Falta la foto de una:** el bate de Los Santos Corkers.
 
 ### 1.51.0 · 27/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js` y una foto en `img/vehiculos`: `uni-la-fortuna-de-la-parca.webp`. Hace falta tener antes la 1.50.0. En total son 561 fotos.
