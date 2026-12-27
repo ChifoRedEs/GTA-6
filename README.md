@@ -2,9 +2,22 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.49.0** (27/12/2026)
+**Versión actual: 1.50.0** (27/12/2026)
 
 ## Historial de versiones
+
+### 1.50.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js` y 4 fotos en `img/vehiculos`: `67-transgressor-3.webp`, `72-deviant-3.webp`, `stv-lacewing-maverick.webp` y `uni-impaler-de-felipe.webp`. Hace falta tener antes la 1.49.0. En total son 560 fotos.
+
+**Añadido**
+- Foto propia del Lacewing Maverick y del Impaler de Felipe.
+
+**Cambiado**
+- '72 Deviant y '67 Transgressor ya enseñan el coche de serie y no uno personalizado.
+
+**Falta la foto propia de uno:** La Fortuna de la Parca.
+
+**Se pueden borrar** de `img/vehiculos` (ya no se usan): `67-transgressor-2.webp` y `72-deviant-2.webp`.
 
 ### 1.49.0 · 27/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js`, `js/vistas/fichas.js` y 298 fotos nuevas en `img/vehiculos`. En total son 558 fotos.

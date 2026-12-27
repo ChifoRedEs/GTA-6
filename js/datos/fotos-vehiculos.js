@@ -20,7 +20,7 @@ const FOV=Object.fromEntries(`015a
 65-chino
 65-dominator
 67-dominator-buggy
-67-transgressor=67-transgressor-2*
+67-transgressor=67-transgressor-3
 67-yosemite
 68-stallion
 69-gauntlet-custom
@@ -28,7 +28,7 @@ const FOV=Object.fromEntries(`015a
 70-riata
 700-gt
 71-parkland=71-parkland-2
-72-deviant=72-deviant-2*
+72-deviant=72-deviant-3
 72-picador=72-picador-2
 72-tulip
 73-injection=73-injection-2
@@ -537,6 +537,7 @@ uni-hustler-de-halifax
 uni-hustler-de-traccion-dura
 uni-kamacho-de-la-polilla-negra
 uni-kamacho-traficante-de-armas
+uni-impaler-de-felipe
 uni-manana-cereza
 uni-manana-teniente
 uni-phoenix-masacre
@@ -552,6 +553,7 @@ uni-windsor-bourbon
 uni-youga-circles-of-hell
 uni-zombie-bobber-fuego
 uni-zombie-bobber-malibu
+stv-lacewing-maverick
 wym-coche-de-kit-reynolds
 wym-deviant-1972
 wym-mamba-gt-1964
