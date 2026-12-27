@@ -538,6 +538,7 @@ uni-hustler-de-traccion-dura
 uni-kamacho-de-la-polilla-negra
 uni-kamacho-traficante-de-armas
 uni-impaler-de-felipe
+uni-la-fortuna-de-la-parca
 uni-manana-cereza
 uni-manana-teniente
 uni-phoenix-masacre

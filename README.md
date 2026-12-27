@@ -2,9 +2,15 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.50.0** (27/12/2026)
+**Versión actual: 1.51.0** (27/12/2026)
 
 ## Historial de versiones
+
+### 1.51.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js` y una foto en `img/vehiculos`: `uni-la-fortuna-de-la-parca.webp`. Hace falta tener antes la 1.50.0. En total son 561 fotos.
+
+**Añadido**
+- Foto propia de La Fortuna de la Parca. Ya no falta la foto de ningún vehículo.
 
 ### 1.50.0 · 27/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js` y 4 fotos en `img/vehiculos`: `67-transgressor-3.webp`, `72-deviant-3.webp`, `stv-lacewing-maverick.webp` y `uni-impaler-de-felipe.webp`. Hace falta tener antes la 1.49.0. En total son 560 fotos.
