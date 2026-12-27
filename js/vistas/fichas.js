@@ -60,7 +60,39 @@ let ficha=null;
 const ARB=[[/Nipper/,'scorpio-nipper-38'],[/K17 MCD/,'klose-k17-mcd'],[/K17/,'klose-k17'],[/ES9/,'girardi-es9'],[/ES18/,'girardi-es18'],[/\b1922\b/,'duke-1922'],[/\.357|Mustang/,'duke-arms-mustang-357'],[/\.50|Kalinga/,'fairview-kalinga-50'],[/Morgan/,'hawk-little-morgan'],[/\.38/,'hawk-little-38'],[/DRX/,'schlamm-drx'],[/WCR1/,'wortham-wcr1'],[/Akulus/,'scorpio-akulus'],[/PD-90/,'adb-pd-90'],[/Vatra/,'bzi-vatra'],[/DSG/,'deever-tech-dsg'],[/DW-9/,'schlamm-dw-9'],[/VF5C/,'vom-feuer-vf5c'],[/VF5/,'vom-feuer-vf5'],[/W-10/,'wortham-w-10'],[/Type 9/,'zhang-wu-type-9'],[/Moreland|\b850\b/,'fortune-son-moreland-850'],[/Gorse|\b425\b/,'fortune-son-gorse-425'],[/AZ1200/,'girardi-az1200'],[/Super400/,'girardi-super400'],[/Verro/,'girardi-verro'],[/Comshot/,'goodwin-comshot-12'],[/KVGA/,'kozlov-kvga-12'],[/Longshot/,'mason-keen-longshot'],[/Shortstraw/,'mason-keen-shortstraw'],[/Drifter/,'shrewsbury-drifter'],[/Hobo/,'shrewsbury-hobo'],[/Mediator/,'hawk-little-mediator'],[/W-14/,'wortham-w-14'],[/\b556\b/,'duke-arms-556'],[/FRA\b/,'adb-fra'],[/Heathen/,'hillinger-heathen'],[/Hind/,'kozlov-hind'],[/KZ-59/,'kozlov-kz-59'],[/VF-G1/,'vom-feuer-vf-g1'],[/M306 TMR/,'hillinger-m306-tmr'],[/M306/,'hillinger-m306'],[/M350/,'adb-m350'],[/LMG 6/,'goodwin-lmg-6'],[/Laird/,'fortune-son-laird-350'],[/W-22/,'wortham-w-22'],[/SM-69/,'shrewsbury-sm-69'],[/SMS-01/,'shrewsbury-sms-01'],[/FF-SR/,'fairview-ff-sr'],[/FF-50/,'fairview-ff-50'],[/Boomer/,'hillinger-boomer'],[/GLR40/,'deever-tech-glr40'],[/H-AT/,'hauners-h-at']];
 const ALI={Airboat:'airboat-09',Sovereign:'sovereign-107',Cavalcade:'cavalcade-xl',RSX:'itali-rsx',CB69:'calder',Alvino:'alvino-v1',FCR:'fcr-1000',Vigero:'vigero-zx-convertible',Supervolito:'supervolito',Zorusso:'zorrusso','Baller-STD':'baller-st-d',Windsor:'windsor-drop'};
 const VEB=VEH.flatMap(v=>v[1]).map(i=>[i.n.replace(/^'\d\d /,''),i]).filter(([n])=>n.length>3&&!['Como','Dump','Taxi'].includes(n)).sort((a,b)=>b[0].length-a[0].length);
-const base=(i,t)=>{if(/^Arma única/.test(t)){const a=ARB.find(([r])=>r.test(i.n));return a&&IDX['std-'+a[1]]?.[0]}
+/* los que tienen varias generaciones con el mismo nombre se indican a mano */
+const BSE=Object.fromEntries(`uni-youga-circles-of-hell stv-acid-youga stv-elven-queen-youga stv-tropic-dawn-youga stv-driveshaft-youga=79-youga-xl
+stv-blue-drake-penumbra=97-penumbra-ff
+stv-pink-gin-tulip=78-tulip-m-100
+stv-gentrifier-comet=comet-s2
+stv-gator-shack-bison=95-bison-900
+stv-beer-nuts-yosemite=yosemite-1500
+uni-sanchez-bandolero=sanchez
+uni-gauntlet-soga-del-diablo stv-copperheads-gauntlet=gauntlet-hellfire
+stv-driveshaft-gauntlet stv-bullion-gauntlet stv-revenant-gauntlet=69-gauntlet-custom
+uni-dominator-piromania=dominator
+stv-anarchist-dominator=65-dominator
+stv-darkling-dominator stv-kinetic-dominator stv-murica-dominator=dominator-asp
+uni-sandking-cultivo=sandking-xt
+uni-sandking-de-audacity=sandking-xl
+uni-caracara-contrabandista uni-caracara-justicia-y-verdad stv-jackals-caracara stv-old-glory-caracara=caracara-4x4
+uni-chavos-diy=chavos-xs
+uni-coquette-telarana stv-oubliette-coquette stv-raul-s-coquette-classic=64-coquette
+stv-enforcer-coquette stv-vice-vinyl-coquette=coquette-d10
+uni-la-fortuna-de-la-parca=fortune
+uni-impaler-de-felipe=80-impaler
+wym-coche-de-kit-reynolds=kit-car
+stv-applesauce-bobcat stv-broken-oak-bobcat=55-bobcat-500
+stv-beach-candy-bobcat stv-flamingo-bobcat=84-bobcat-xl
+stv-nightlight-schafter stv-lagoon-schafter=schafter-s
+stv-camo-caddy stv-donk-caddy stv-glamor-caddy stv-lowrider-caddy stv-partytime-caddy stv-pink-champagne-caddy stv-punk-putter-caddy stv-swampy-sal-s-caddy stv-sweet-land-caddy stv-tactical-caddy stv-cellerica-caddy=caddy
+stv-celebration-caddy=82-caddy
+stv-millionaire-bmx stv-immortal-bmx=bmx
+stv-rudolph-tao=tao
+stv-phantom-1776=81-phantom-custom
+stv-peppermint-stanier=stanier-g2
+stv-finns-reclaimer=70-reclaimer`.split('\n').flatMap(l=>{const [a,b]=l.split('=');return a.split(' ').map(x=>[x,'veh-'+b])}));
+const base=(i,t)=>{if(BSE[i.id])return IDX[BSE[i.id]]?.[0];if(/^Arma única/.test(t)){const a=ARB.find(([r])=>r.test(i.n));return a&&IDX['std-'+a[1]]?.[0]}
 if(/^(Vehículo único|Coche especial|Coche de Randy|Clásico)/.test(t)){const s=' '+i.n+' ',m=VEB.filter(([n])=>s.includes(' '+n+' '));if(!m.length){const k=Object.keys(ALI).find(k=>s.includes(' '+k+' '));return k?IDX['veh-'+ALI[k]]?.[0]:null}const eq=m.filter(([n])=>n===m[0][0]),y=(i.n+' '+(i.d||'')).match(/\b(?:19|20)(\d\d)\b/);return eq.length===1?eq[0][1]:y&&eq.find(([,v])=>v.n.startsWith("'"+y[1]))?.[1]}return null};
 /* explicación por tipo, para lo que no tiene una propia */
 const QES=L(`Vuelos bajo|Es uno de los puentes que tienes que cruzar volando por debajo, sin tocarlo.
@@ -115,8 +147,8 @@ u=i.u||(co&&co[1]?V+co[1]:''),rel=i.u?Object.values(IDX).filter(([j,s])=>j!==i&&
 enF=true;const cab=i.max?cc([i]):ck([i]);enF=false;
 const d=[i.d,...(i.k||[])].filter(Boolean);
 const bs=base(i,t),ds=DSC[i.id]||(QES.find(q=>t.startsWith(q[0]))||[])[1],ci=/^(Cap|Se pierde|Antes)/.test(t)?[]:citas(i);
-return `<p><button id="volver">Volver</button></p><h2>${esc(i.n)}</h2><p><span class="tag o" style="margin:0">${esc(t)}</span>${i.miss?'<span class="tag">Se pierde</span>':''}</p>${cab}
-${ds?`<section><h3>${/^Consejo: /.test(ds)?'Consejo':'Qué es'}</h3><p>${esc(ds.replace(/^Consejo: ./,m=>m.slice(-1).toUpperCase()))}</p></section>`:''}${bs?`<section><h3>Modelo de serie</h3><p>${esc((DSC[bs.id]||'').replace(/ Se ha visto en .*/,''))}</p><p><a class="bt" href="#ficha-${bs.id}">${esc(bs.n)}</a></p></section>`:''}${vda(i.id)}
+return `<p><button id="volver">Volver</button></p><h2>${esc(i.n)}</h2><p><span class="tag o" style="margin:0">${esc(t)}</span>${i.miss?'<span class="tag">Se pierde</span>':''}</p>${foto(i)}${cab}
+${ds?`<section><h3>${/^Consejo: /.test(ds)?'Consejo':'Qué es'}</h3><p>${esc(ds.replace(/^Consejo: ./,m=>m.slice(-1).toUpperCase()))}</p></section>`:''}${bs?`<section><h3>Modelo de serie</h3>${foto(bs,bs.n+', modelo de serie')}<p>${esc((DSC[bs.id]||'').replace(/ Se ha visto en .*/,''))}</p><p><a class="bt" href="#ficha-${bs.id}">${esc(bs.n)}</a></p></section>`:''}${vda(i.id)}
 ${PAS[i.id]?`<section><h3>Paso a paso</h3><ol class="fp">${PAS[i.id].map(p=>`<li>${esc(p)}</li>`).join('')}</ol></section>`:''}
 ${imgs(i).length?`<p><button data-img="${i.id}">Ver imagen</button></p>`:''}
 <p id="fmap" hidden><a class="bt" href="#mapa" data-mp="${i.id}">Ver en el mapa</a></p><section id="fnota" hidden><h3>Más detalles</h3><p></p></section>

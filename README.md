@@ -2,9 +2,78 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.42.0** (25/12/2026)
+**Versión actual: 1.49.0** (27/12/2026)
 
 ## Historial de versiones
+
+### 1.49.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js`, `js/vistas/fichas.js` y 298 fotos nuevas en `img/vehiculos`. En total son 558 fotos.
+
+**Añadido**
+- Foto propia para los vehículos de diseño propio: 241 especiales, 35 únicos y los 5 clásicos de Wyman. Debajo sale la del modelo de serie, para compararlas.
+- Si la app se abre antes de subir todas las fotos, guarda sola las que falten la próxima vez que se abra.
+
+**Cambiado**
+- 17 fotos de modelos de serie por otras mejores: '73 Injection, 300-H, '82 Caddy, Buzzard, Caddy, Carbon RS, Chavos XS, Cretacean, Fortune, Lifta, Mammatus, Maverick, Paragon, Rhode, Schafter S, Schafter V12 y Seacab.
+
+**Corregido**
+- El modelo de serie de 60 vehículos: unos no lo enseñaban y otros enseñaban el de otra generación (Youga, Comet, Penumbra, Bison, Tulip y Yosemite).
+
+**Falta la foto propia de tres:** Lacewing Maverick, La Fortuna de la Parca e Impaler de Felipe.
+
+### 1.48.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js` y 61 fotos nuevas en `img/vehiculos` (las acabadas en `-2`). Hace falta tener antes la 1.47.0.
+
+**Cambiado**
+- 61 fotos de vehículos oscuras, borrosas o cortadas, cambiadas por otras mejores.
+- Revisadas las 277: todas son de GTA 6. No puede haber ninguna de GTA 5 ni de otras entregas.
+
+**Se pueden borrar** de `img/vehiculos` (ya no se usan): `07-buffalo.webp`, `55-stanier.webp`, `59-devanity.webp`, `61-sungrazer.webp`, `71-parkland.webp`, `72-picador.webp`, `74-vamos.webp`, `82-ruiner.webp`, `85-blista.webp`, `85-sentinel.webp`, `86-rancher.webp`, `88-comet.webp`, `90-elegy.webp`, `97-penumbra-ff.webp`, `aerobike.webp`, `alvino-v1.webp`, `aphid.webp`, `avarus.webp`, `b3000-excavator.webp`, `baller.webp`, `bmx.webp`, `boomazoom.webp`, `cliffhanger.webp`, `comet-s2.webp`, `como.webp`, `coquette.webp`, `cr5013.webp`, `cruiser.webp`, `dominator-asp.webp`, `double-t.webp`, `enduro.webp`, `erode.webp`, `esskey.webp`, `fan-e.webp`, `gauntlet-hellfire.webp`, `greta.webp`, `intruder.webp`, `jugular.webp`, `lombike.webp`, `manchez.webp`, `marquis.webp`, `maverick.webp`, `mesa.webp`, `montagne.webp`, `nightblade.webp`, `nimbe.webp`, `ragno.webp`, `reclaimer.webp`, `rhode.webp`, `sanchez.webp`, `scorcher.webp`, `sfb-1000.webp`, `sojourn.webp`, `sovereign-107.webp`, `squalo.webp`, `street-blazer.webp`, `taco-van.webp`, `thrax.webp`, `v-str.webp`, `verus.webp`, `zombie-bobber.webp`.
+
+### 1.47.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js`, `js/datos/descripciones.js` y 50 fotos nuevas en `img/vehiculos`. Hace falta tener antes la 1.46.0. Se pueden borrar de `img/vehiculos`: `72-deviant.webp`, `67-transgressor.webp` y `85-woodland.webp`.
+
+**Añadido**
+- Quinta tanda de fotos de vehículos: 11 camiones, 9 de servicio, 7 de emergencias, 8 militares, 6 de obra y campo y 6 de transporte. Los 277 vehículos de serie ya tienen foto.
+
+**Cambiado**
+- Fotos mejores de '72 Deviant, '67 Transgressor y '85 Woodland.
+
+**Corregido**
+- Ridgway es un blindado con cañón, no un camión de transporte.
+- CR5013 es una grúa sobre cadenas.
+- Parecido real de la ambulancia Interstate y del taxi.
+
+### 1.46.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js`, `js/datos/descripciones.js`, `js/datos/enciclopedia.js` y 73 fotos nuevas en `img/vehiculos`. Hace falta tener antes la 1.45.0.
+
+**Añadido**
+- Cuarta tanda de fotos de vehículos: las 29 motos, bicis y quads, los 28 barcos y motos de agua y los 16 aviones y helicópteros. Ya hay 230.
+
+**Corregido**
+- El velero Marquis es de la marca Calder, no Dinka.
+- Textos de las fichas de Supervolito y Swift, que mezclaban la marca con la zona donde se han visto.
+
+### 1.45.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js` y 62 fotos nuevas en `img/vehiculos`. Hace falta tener antes la 1.44.0.
+
+**Añadido**
+- Tercera tanda de fotos de vehículos: los 8 todoterreno, las 17 camionetas, los 23 SUV y las 14 furgonetas. Ya hay 157, con lo que todos los coches de serie tienen la suya.
+
+### 1.44.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js` y 64 fotos nuevas en `img/vehiculos`. Hace falta tener antes la 1.43.0.
+
+**Añadido**
+- Segunda tanda de fotos de vehículos: los 26 muscle, los 9 superdeportivos y los 29 sedanes. Ya hay 95.
+- Aviso en la ficha cuando la foto es de una versión personalizada: '72 Deviant y '67 Transgressor.
+
+### 1.43.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/vistas/fichas.js` y nuevos: `js/datos/fotos-vehiculos.js` y la carpeta `img/vehiculos` con 31 fotos. Hace falta tener antes la 1.42.0.
+
+**Añadido**
+- Primera tanda de fotos de vehículos: los 18 cupés y los 13 deportivos tienen la suya en su ficha.
+- Las variantes de esos modelos enseñan la foto en el apartado «Modelo de serie».
+- Las fotos se guardan con la app y se ven sin conexión. En cada actualización solo se bajan las nuevas.
 
 ### 1.42.0 · 25/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/nucleo/progreso.js`, `js/vistas/fichas.js` y `js/vistas/secciones.js`. Hace falta tener antes la 1.41.1.

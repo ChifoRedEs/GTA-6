@@ -202,7 +202,7 @@ veh-hydroblast|Moto de agua grande de la marca Seashark. En la vida real se pare
 veh-kayak|Se mueve a remo, sin motor. Silencioso y lento. Marca Crest. En la vida real se parece a: Kayak de paseo. Se ha visto en Bahía Gambit y pantano de Buckskin.
 veh-l20s|Barca pequeña y ligera de la gama Lure Predator.
 veh-l35p|Lancha de pesca de la gama Lure Predator. En la vida real se parece a: Contender 25T.
-veh-marquis|Velero grande, un clásico de la saga. Marca Dinka. En la vida real se parece a: Velero de crucero.
+veh-marquis|Velero grande, un clásico de la saga. Marca Calder. En la vida real se parece a: Velero de crucero.
 veh-nepa|Neumática deportiva grande de la marca Dingus. En la vida real se parece a: Highfield Sport 900.
 veh-pontoon|Plataforma flotante de la marca Hulls, muy pesada.
 veh-rhode|Lancha de pesca grande de la marca Rugger. En la vida real se parece a: Contender 39ST.
@@ -226,8 +226,8 @@ veh-nimbus|Avión privado a reacción de la marca Lapwing. En la vida real se pa
 veh-sea-sparrow|Helicóptero pequeño para dos, de la marca Nagasaki. En la vida real se parece a: Sikorsky S-300.
 veh-shamal|Avión privado a reacción, un clásico de la saga. Marca Buckingham. En la vida real se parece a: Learjet 45.
 veh-streamer-216-c|Avión de hélice con dos motores de la marca Lapwing. En la vida real se parece a: De Havilland Twin Otter.
-veh-supervolito|Helicóptero de lujo de la marca Buckingham de la marca Central T.H. En la vida real se parece a: Eurocopter EC145. Se ha visto en y Little Cuba.
-veh-swift|Helicóptero rápido de la marca Buckingham de la marca Ocean Beach. En la vida real se parece a: AgustaWestland AW109.
+veh-supervolito|Helicóptero de lujo de la marca Buckingham. En la vida real se parece a: Eurocopter EC145. Se ha visto en Central T.H. y Little Cuba.
+veh-swift|Helicóptero rápido de la marca Buckingham. En la vida real se parece a: AgustaWestland AW109. Se ha visto en Ocean Beach.
 veh-volatus|Helicóptero moderno y de lujo de la marca Buckingham. En la vida real se parece a: Airbus H160. Se ha visto en Lago Tallaloko y Bahía de Peacock.
 veh-97-benson|Camión de la marca Interstate. En la vida real se parece a: Camión de reparto International 4700.
 veh-biff|Camión pesado de obra de la marca Cartright. En la vida real se parece a: Kenworth T800.
@@ -250,7 +250,7 @@ veh-taco-van|Camión de comida mexicana de la marca Brute.
 veh-th42-telehandler|Elevadora de obra con brazo largo de la marca HVY. Se ha visto en Punta Wild Hog y río Nehrling.
 veh-80-yankee|Camión de servicio de la marca Interstate. En la vida real se parece a: International Serie S.
 veh-ambulance-90s|Ambulancia antigua. Búscala en hospitales o llama a emergencias. Marca Declasse.
-veh-ambulance|Ambulancia actual. Búscala en hospitales o llama a emergencias. Marca Interstate. En la vida real se parece a: Chevrolet Express 3500.
+veh-ambulance|Ambulancia actual. Búscala en hospitales o llama a emergencias. Marca Interstate. En la vida real se parece a: Ambulancia International MV.
 veh-brigade|Camión grande de emergencias de la marca Hauners.
 veh-garda|Lancha oficial de la marca Dingus. Búscala con la guardia costera. En la vida real se parece a: Lancha de la guardia costera RB-S.
 veh-police-riot|Blindado de las unidades especiales de la policía de la marca Brute. En la vida real se parece a: Lenco BearCat.
@@ -262,11 +262,11 @@ veh-cargobob|Helicóptero enorme de carga. En la vida real se parece a: Sikorsky
 veh-p-996-lazer|Caza de combate para una persona de la marca Hauners. En la vida real se parece a: F-16.
 veh-92-patriot|Todoterreno militar ancho de la marca Mammoth. En la vida real se parece a: Hummer H1.
 veh-rhino-tank|Tanque. Robar uno en Mile Zero da el trofeo «Challenging Tank». Marca Hauners. En la vida real se parece a: M1 Abrams y Leopard 2A5.
-veh-ridgway|Camión militar de transporte de la marca Hauners.
+veh-ridgway|Blindado de la Segunda Guerra Mundial con cañón y ametralladora, para dos personas. Marca Hauners. En la vida real se parece a: T17E1 Staghound.
 veh-valkyrie|Helicóptero militar de transporte. En la vida real se parece a: Bell UH-1Y, el heredero del Huey.
 veh-b3000-excavator|Excavadora de cadenas de la marca Brute. En la vida real se parece a: Liebherr R954.
 veh-bulldozer|Pala de cadenas de la marca HVY. En la vida real se parece a: Caterpillar 963.
-veh-cr5013|Máquina de obra de la marca MTL, una de las más lentas.
+veh-cr5013|Grúa de obra sobre cadenas de la marca MTL. El gancho puede levantar vehículos. Es de los vehículos más lentos. En la vida real se parece a: American 9299.
 veh-dump|Volquete gigante de cantera de la marca MTL. En la vida real se parece a: Caterpillar 789. Se ha visto en Frogswater y río Nehrling.
 veh-99-fieldmaster|Tractor de campo de la marca Jack Sheepe. En la vida real se parece a: John Deere 7810.
 veh-furrow-tc-2350|Tractor de campo de la marca Stanley.
@@ -275,7 +275,7 @@ veh-bus|Autobús urbano de la marca Whiffler. En la vida real se parece a: New F
 veh-dashound|Autocar de viajes largos de la marca Whiffler. En la vida real se parece a: Autocar MCI, como los de Greyhound.
 veh-rental-bus|Microbús de las empresas de alquiler de coches de la marca Declasse. En la vida real se parece a: Chevrolet Express.
 veh-seacab|Taxi acuático de la marca Hulls. En la vida real se parece a: Lanchas taxi de Miami.
-veh-taxi|Taxi de ciudad. Puedes pararlo por la calle o pedirlo con el móvil.
+veh-taxi|Taxi de ciudad. Puedes pararlo por la calle o pedirlo con el móvil. El más típico es un Vapid Stanier. En la vida real se parece a: Ford Crown Victoria.
 std-girardi-es9|Pistola militar equilibrada: se controla bien y acierta más que las otras baratas. Daño: 4,2 de 10. La vende Chuck's Tackle & Shot, la primera armería, en Cayo Lento. También las Ammu-Nation.
 std-klose-k17|Pistola de servicio muy manejable. Se apunta rápido, pero pierde a media distancia. Daño: 4,0 de 10. La vende Chuck's Tackle & Shot, la primera armería, en Cayo Lento. También las Ammu-Nation.
 std-hawk-little-morgan|Revólver de la Ultimate Edition. Pega fuerte y carga seis balas. Daño: 5,7 de 10. No se vende.

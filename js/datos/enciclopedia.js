@@ -214,7 +214,7 @@ Hydroblast|Seashark. Islas Saint Attaway y valle de Pelican
 Kayak|Crest. Bahía Gambit y pantano de Buckskin
 L20S|Lure
 L35P|Lure
-Marquis|Dinka
+Marquis|Calder
 Nepa|
 Pontoon|
 Rhode|
