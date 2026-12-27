@@ -561,3 +561,5 @@ wym-mamba-gt-1964
 wym-riata-1970
 wym-transgressor-1967`.split('\n').map(l=>{const v=l.endsWith('*'),[i,f]=l.replace('*','').split('=');return [/^(stv|uni|wym)-/.test(i)?i:'veh-'+i,{u:'img/vehiculos/'+(f||i)+'.webp',v}]}));
 const foto=(i,q)=>{const f=FOV[i.id];return f?`<img class="fov" src="${f.u}" width="720" height="321" alt="${esc(q||i.n)}">${f.v?'<p class="src">La foto es de una versión personalizada. De la de serie todavía no hay una buena.</p>':''}`:''};
+/* Retrato pequeño de la lista de personajes */
+const cara=i=>FOV[i]?`<img class="cara" src="${FOV[i].u}" width="84" height="84" alt="" loading="lazy">`:'';

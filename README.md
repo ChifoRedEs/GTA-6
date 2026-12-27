@@ -2,9 +2,24 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.52.0** (27/12/2026)
+**Versión actual: 1.53.0** (27/12/2026)
 
 ## Historial de versiones
+
+### 1.53.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-importantes.js` (nuevo), `js/datos/fotos-vehiculos.js`, `js/vistas/servicios.js`, `js/vistas/zonas.js` y 232 fotos en cinco carpetas nuevas: `img/misiones`, `img/personajes`, `img/zonas`, `img/huevos` e `img/animales`. Hace falta tener antes la 1.52.0. En total son 989 fotos.
+
+**Añadido**
+- Foto propia en las fichas de 92 misiones principales, 13 huevos de Pascua y los 11 animales únicos.
+- Retrato de 61 personajes en su lista.
+- Foto de 55 zonas al principio de cada una.
+- Todas se guardan también para verlas sin conexión.
+
+**Faltan por encontrar:**
+- Personajes: Vanessa y Eddie Acosta.
+- Zonas: Cayo Corsario, Mariana Norte, Bahía de Leónida, Frogswater, Pantano de Buckskin, Cañón de Manifest, Kelly Norte, Kelly Sur, Salton, Vice-Dale Sur, Vice-Dale Oeste, Parque Richard Barebone, Leonard Norte, Moreau, Bonanza y Lummox Suroeste.
+- Misión: «Ocaso».
+- Huevos de Pascua: la abducción alienígena, el bigfoot y Terminator.
 
 ### 1.52.0 · 27/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-armas.js` (nuevo) y 196 fotos en la carpeta nueva `img/armas`. Hace falta tener antes la 1.51.0. En total son 757 fotos.
