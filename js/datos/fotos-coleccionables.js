@@ -31,7 +31,7 @@ rev-el-vaquero-y-su-anhelo-por-morir-joven`);
 fotosEn('coleccionables','',`rel-millport-haute-grandeur-azul
 rel-vice-beach-haute-grandeur-rojo
 rel-cayo-lento-ark-royal-quantum
-rel-cayo-lento-laurent-alcazar
+rel-cayo-lento-laurent-alcazar=rel-cayo-lento-laurent-alcazar-2
 rel-watson-bay-ark-royal-quantum
 rel-cayo-lince-octane-elite
 rel-belpoint-ark-royal-ashore
@@ -45,7 +45,7 @@ rel-southside-laurent-argonaut
 rel-cayo-catalan-laurent-argonaut
 rel-washington-beach-ark-royal-ashore-chrono
 rel-little-cuba-haute-grandeur
-rel-little-cuba-ambassador
+rel-little-cuba-ambassador=rel-little-cuba-ambassador-2
 rel-rockridge-laurent-argonaut
 rel-balsero-submerge
 rel-balsero-ark-royal-ashore
@@ -84,7 +84,7 @@ wp-puesto-de-observacion-de-kalaga
 wp-mojones-de-grayson
 wp-observatorio-hoffman
 wp-dock-ring
-wp-iglesia-de-la-congregacion-grayson
+wp-iglesia-de-la-congregacion-grayson=wp-iglesia-de-la-congregacion-grayson-2
 wp-base-de-radares
 wp-la-gran-urbe-de-la-granja-howe-dairy
 wp-torre-de-i-d-de-badger
@@ -99,19 +99,19 @@ fotosEn('coleccionables','',`wc-aerodeslizador-estrellado
 wc-pecio-del-meerwunder
 wc-residencia-antiazucar
 wc-embarcacion-espia-abandonada
-wc-camp-moonflower
+wc-camp-moonflower=wc-camp-moonflower-2
 wc-tiburones-muertos
 wc-huellas-fosilizadas
 wc-fiesta-en-la-playa
 wc-zona-fantastica
-wc-sirena-expuesta
+wc-sirena-expuesta=wc-sirena-expuesta-2
 wc-ruinas-imperiales-espanolas
 wc-sustancia-misteriosa
 wc-casa-de-halloween
 wc-casa-de-navidad
 wc-dino-golf
 wc-casa-de-los-anticisterna
-wc-casa-abandonada
+wc-casa-abandonada=wc-casa-abandonada-2
 wc-mirador-de-los-enamorados
 wc-cementerio-de-mascotas
 wc-piano-de-la-isla-desierta
@@ -126,9 +126,9 @@ wc-fuselaje-del-c0-b8
 wc-gran-entrada
 wc-senal
 wc-casa-con-una-nave-espacial
-wc-estanque-colorido
+wc-estanque-colorido=wc-estanque-colorido-2
 wc-corral-para-fani
-wc-cenote-selkie
+wc-cenote-selkie=wc-cenote-selkie-2
 wc-plunge-masters-deep-sea-chalet`);
 /* WAiNK: esculturas */
 fotosEn('coleccionables','',`we-nieve-de-leonida
@@ -138,8 +138,8 @@ we-estatua-del-centro-de-visitantes-de-grassrivers
 we-tiranosaurio-del-desguace
 we-placa-de-fatal-incursion
 we-escultura-de-triangler
-we-en-carro-al-valhalla
-we-monumento-a-leonida
+we-en-carro-al-valhalla=we-en-carro-al-valhalla-2
+we-monumento-a-leonida=we-monumento-a-leonida-2
 we-madre-rushwood
 we-senuelo-grande
 we-jardin-de-catalan-boulevard
@@ -155,7 +155,7 @@ we-the-wonder-whale
 we-estatua-de-princess-robot-bubblegum
 we-monumento-a-la-supremacia-de-leonida`);
 /* WAiNK: vallas */
-fotosEn('coleccionables','',`wv-valla-de-lummox
+fotosEn('coleccionables','',`wv-valla-de-lummox=wv-valla-de-lummox-2
 wv-valla-de-mariana
 wv-valla-de-vice-dale
 wv-valla-de-leonard`);
@@ -176,7 +176,7 @@ wa-senal-13
 wa-senal-14
 wa-senal-15`);
 /* Murales */
-fotosEn('coleccionables','',`mur-arquitectura-lagunar
+fotosEn('coleccionables','',`mur-arquitectura-lagunar=mur-arquitectura-lagunar-2
 mur-teatro-de-cumplimiento
 mur-servicio-de-extraccion
 mur-dolores-privatizados-ganancias-socializadas
@@ -196,7 +196,7 @@ tat-escultura-del-monstruo-de-vice-city
 tat-even-death-can-t-part-us
 tat-punto-grafiteado
 tat-gnomo-de-bosque-de-fantasia
-tat-ciervo-zombi
+tat-ciervo-zombi=tat-ciervo-zombi-2
 tat-mercancia-varada
 tat-vaquero-y-vaquera-errantes`);
 /* Arte de Ahol */

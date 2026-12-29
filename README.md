@@ -2,9 +2,19 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.56.0** (29/12/2026)
+**Versión actual: 1.57.0** (29/12/2026)
 
 ## Historial de versiones
+
+### 1.57.0 · 29/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, los cinco archivos `js/datos/fotos-*.js` y 64 fotos en las carpetas de `img`. Hace falta tener antes la 1.56.0. En total son 1570 fotos.
+
+**Cambiado**
+- 64 fotos retocadas a mano con el editor de fotos: más luz, más nitidez y mejor encuadre. Llevan nombre nuevo (terminan en `-2` o `-3`) para que el móvil no siga enseñando la antigua.
+- Al actualizar, la app borra del móvil las fotos antiguas que ya no usa, para no ocupar sitio.
+
+**Revisado**
+- Las 1570 fotos, una por una: cada una está en su ficha, en su carpeta y con su nombre. No hay ninguna repetida, perdida ni sin usar.
 
 ### 1.56.0 · 29/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-armas.js`, `js/datos/fotos-coleccionables.js`, `js/datos/fotos-importantes.js` y 25 fotos en las carpetas de `img`. Hace falta tener antes la 1.55.0. En total son 1570 fotos.

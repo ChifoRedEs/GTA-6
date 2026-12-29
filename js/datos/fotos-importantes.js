@@ -6,7 +6,7 @@ m1-atencion-no-deseada
 m1-buckme
 m1-cielos-despejados
 m1-con-los-pies-en-la-tierra
-m1-construyendo-una-vida
+m1-construyendo-una-vida=m1-construyendo-una-vida-2
 m1-costes-de-laboratorio
 m1-de-vuelta-a-casa
 m1-dia-de-pesca
@@ -16,7 +16,7 @@ m1-equipate
 m1-es-solo-un-rasguno
 m1-feng-shui
 m1-fontaneria
-m1-hogar-dulce-hogar
+m1-hogar-dulce-hogar=m1-hogar-dulce-hogar-2
 m1-hora-del-alta
 m1-island-dreams
 m1-libertad-por-un-dia
@@ -28,7 +28,7 @@ m1-trampa-para-turistas
 m2-delicias-vespertinas
 m2-desayuno-turbulento
 m2-donde-las-dunk-las-toman
-m2-hora-de-salida
+m2-hora-de-salida=m2-hora-de-salida-2
 m2-moses
 m2-pausa-para-el-cafe
 m2-persiguiendo-ambulancias
@@ -54,13 +54,13 @@ m3-la-vivienda-en-leonida-sur
 m3-palabra-de-seguridad
 m3-pillados
 m3-primeras-impresiones
-m3-propiedad-de-la-empresa
+m3-propiedad-de-la-empresa=m3-propiedad-de-la-empresa-2
 m3-sabiduria-materna
-m3-servicio-de-vehiculos
+m3-servicio-de-vehiculos=m3-servicio-de-vehiculos-2
 m3-sinfrontera-national-bank
 m3-trabajos-de-joyerias-de-yasmani
 m3-trafico-en-crosstown
-m3-ven-gatito-gatito
+m3-ven-gatito-gatito=m3-ven-gatito-gatito-2
 m4-a-pedir-de-boca
 m4-asesoramiento-juridico
 m4-aventuras-de-canguro
@@ -82,7 +82,7 @@ m4-otra-vida
 m4-pesos-pesados
 m4-pruebas-dantescas
 m4-robo-en-el-aivc
-m4-sangre-sudor-y-ciclos
+m4-sangre-sudor-y-ciclos=m4-sangre-sudor-y-ciclos-2
 m4-se-va-notando
 m4-solo-amateurs
 m4-trabajo-sucio
@@ -98,19 +98,19 @@ m5-yo-naci-en-vc`);
 fotosEn('huevos','',`egg-abduccion-alienigena
 egg-el-bigfoot
 egg-terminator
-egg-bonnie-clyde
-egg-bunker-presidencial
-egg-coche-de-spider-man
-egg-coches-de-fast-furious
+egg-bonnie-clyde=egg-bonnie-clyde-2
+egg-bunker-presidencial=egg-bunker-presidencial-2
+egg-coche-de-spider-man=egg-coche-de-spider-man-2
+egg-coches-de-fast-furious=egg-coches-de-fast-furious-2
 egg-doom
 egg-hulk-rojo
 egg-jurassic-park
-egg-mascaras-de-luchador
+egg-mascaras-de-luchador=egg-mascaras-de-luchador-2
 egg-portal-vice-city-retro
-egg-saw
+egg-saw=egg-saw-2
 egg-sombrero-de-arthur-morgan
-egg-super-mario-bros
-egg-tony-montana`);
+egg-super-mario-bros=egg-super-mario-bros-2
+egg-tony-montana=egg-tony-montana-2`);
 /* Animales únicos */
 fotosEn('animales','',`ani-caiman-de-pantano-de-snapmatic
 ani-caiman-del-campo-de-golf
@@ -149,7 +149,7 @@ bayside
 belpoint
 belville
 capri
-cayo-abismo
+cayo-abismo=cayo-abismo-2
 cayo-catalan
 cayo-cimarron
 cayo-ganso
@@ -182,7 +182,7 @@ little-cuba
 millport
 monte-kalaga
 ocean-beach
-port-gellhorn
+port-gellhorn=port-gellhorn-2
 puerto-de-vice-city
 punta-wild-hog
 rockridge
@@ -214,7 +214,7 @@ cal-hampton
 cecilia-richardson
 cesar-navarro
 cisco-delgado
-dardan
+dardan=dardan-2
 donnie-carter
 dr-merle
 dre-quan-priest
@@ -229,7 +229,7 @@ karim
 kat-rosselli
 kenton-rees
 kirk
-kordell-grant
+kordell-grant=kordell-grant-2
 kyle-mckittrick
 linda
 lorena-caminos

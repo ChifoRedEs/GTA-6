@@ -56,14 +56,14 @@ deever-tech-glr40
 hauners-h-at
 puno-americano
 cuchillo-de-caza
-porra
+porra=std-porra-2
 cuchillo-de-monte
 cuchillo-de-bolsillo
 cuchillo-de-combate
 navaja-automatica
 cuchillo-de-buceo
 cuchillo-de-supervivencia
-molotov
+molotov=std-molotov-2
 granada-de-fragmentacion
 bomba-adhesiva
 granada-cegadora`);
