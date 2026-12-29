@@ -2,9 +2,18 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.53.0** (27/12/2026)
+**Versión actual: 1.54.0** (27/12/2026)
 
 ## Historial de versiones
+
+### 1.54.0 · 27/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-coleccionables.js` (nuevo) y 301 fotos en la carpeta nueva `img/coleccionables`. Hace falta tener antes la 1.53.0. En total son 1290 fotos.
+
+**Añadido**
+- Foto del sitio exacto en las fichas de 301 coleccionables: 27 revistas, 32 relojes, 108 ubicaciones de WAiNK, 5 murales, 17 tatuajes y las 112 obras de Ahol.
+- Todas se guardan también para verlas sin conexión.
+
+**Faltan por encontrar:** los relojes Haute Grandeur rojo (Vice Beach) y Haute Grandeur azul (Millport).
 
 ### 1.53.0 · 27/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `css/componentes.css`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-importantes.js` (nuevo), `js/datos/fotos-vehiculos.js`, `js/vistas/servicios.js`, `js/vistas/zonas.js` y 232 fotos en cinco carpetas nuevas: `img/misiones`, `img/personajes`, `img/zonas`, `img/huevos` e `img/animales`. Hace falta tener antes la 1.52.0. En total son 989 fotos.
