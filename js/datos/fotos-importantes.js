@@ -1,7 +1,8 @@
 /* Fotos de misiones, huevos de Pascua, animales únicos, zonas y personajes: ficha → img/CARPETA/NOMBRE.webp. Si una foto se cambia por otra, la nueva lleva otro nombre: m1-prologo=m1-prologo-2 */
 const fotosEn=(c,p,t)=>t.split('\n').forEach(l=>{const [i,f]=l.split('=');FOV[p+i]={u:'img/'+c+'/'+(f||i)+'.webp'}});
 /* Misiones principales */
-fotosEn('misiones','',`m1-atencion-no-deseada
+fotosEn('misiones','',`m4-ocaso
+m1-atencion-no-deseada
 m1-buckme
 m1-cielos-despejados
 m1-con-los-pies-en-la-tierra
@@ -94,7 +95,10 @@ m5-operacion-bestia-gloriosa
 m5-pajaro-en-mano
 m5-yo-naci-en-vc`);
 /* Huevos de Pascua */
-fotosEn('huevos','',`egg-bonnie-clyde
+fotosEn('huevos','',`egg-abduccion-alienigena
+egg-el-bigfoot
+egg-terminator
+egg-bonnie-clyde
 egg-bunker-presidencial
 egg-coche-de-spider-man
 egg-coches-de-fast-furious
@@ -120,7 +124,23 @@ ani-pantera-de-banda
 ani-pantera-de-snapmatic
 ani-zorro-blanco-de-snapmatic`);
 /* Zonas */
-fotosEn('zonas','zona-',`aeropuerto-de-vice-city
+fotosEn('zonas','zona-',`bahia-de-leonida
+bonanza
+canon-de-manifest
+cayo-corsario
+frogswater
+kelly-norte
+kelly-sur
+leonard-norte
+lummox-suroeste
+mariana-norte
+moreau
+pantano-de-buckskin
+parque-richard-barebone
+salton
+vice-dale-oeste
+vice-dale-sur
+aeropuerto-de-vice-city
 ambrosia
 bahia-de-peacock
 balsero
@@ -176,7 +196,9 @@ waning-sands
 washington-beach
 watson-bay`);
 /* Personajes */
-fotosEn('personajes','per-',`abe-gonzalez
+fotosEn('personajes','per-',`eddie-acosta
+vanessa
+abe-gonzalez
 aldo-mendez
 andrea
 andres-de-leon

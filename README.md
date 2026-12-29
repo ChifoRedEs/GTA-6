@@ -2,9 +2,17 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.55.0** (29/12/2026)
+**Versión actual: 1.56.0** (29/12/2026)
 
 ## Historial de versiones
+
+### 1.56.0 · 29/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-armas.js`, `js/datos/fotos-coleccionables.js`, `js/datos/fotos-importantes.js` y 25 fotos en las carpetas de `img`. Hace falta tener antes la 1.55.0. En total son 1570 fotos.
+
+**Añadido**
+- Las 25 fotos que faltaban: el Bate de Los Santos Corkers, los relojes Haute Grandeur azul (Millport) y rojo (Vice Beach), la misión «Ocaso», los retratos de Vanessa y Eddie Acosta, los huevos de Pascua Abducción alienígena, El bigfoot y Terminator, y 16 zonas.
+- Ya tienen foto todas las fichas de vehículos, armas, misiones principales, personajes, huevos de Pascua, animales, zonas con contenido, revistas, relojes, WAiNK, murales, tatuajes y obras de Ahol. Los cromos no llevan foto.
+- Todas se guardan también para verlas sin conexión.
 
 ### 1.55.0 · 29/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-animales.js` (nuevo) y 255 fotos en la carpeta `img/animales`. Hace falta tener antes la 1.54.0. En total son 1545 fotos.

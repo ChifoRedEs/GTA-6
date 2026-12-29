@@ -28,7 +28,9 @@ rev-traccion-dura-n-193
 rev-dotado-n-27
 rev-el-vaquero-y-su-anhelo-por-morir-joven`);
 /* Relojes */
-fotosEn('coleccionables','',`rel-cayo-lento-ark-royal-quantum
+fotosEn('coleccionables','',`rel-millport-haute-grandeur-azul
+rel-vice-beach-haute-grandeur-rojo
+rel-cayo-lento-ark-royal-quantum
 rel-cayo-lento-laurent-alcazar
 rel-watson-bay-ark-royal-quantum
 rel-cayo-lince-octane-elite

@@ -198,3 +198,4 @@ vice-city-heathen
 mossy-mediator
 fincredible-laird-350
 firebreak-sm-69`);
+fotosArmas('arm-',`bate-de-los-santos-corkers`);
