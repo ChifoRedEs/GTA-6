@@ -16,7 +16,7 @@ const o=GM.P.find(o=>o.id==='m-'+punto);if(!o)return '<p><button id="volver">Vol
 const a=o.k.p.filter(x=>!pfic(x).length),n=a.indexOf(o),f=pfic(o),d=x=>Math.hypot(x.x-o.x,x.y-o.y),z=cerca(o)[0],q=GM.P.filter(x=>x!==o&&pnom(x)!==pnom(o)).sort((x,y)=>d(x)-d(y)).slice(0,5);
 const go=x=>`<li><div class="x"><b>${x.k.e} ${esc(pnom(x))}</b><small>${esc(x.ty)}</small></div><a href="${phref(x)}">Ficha</a></li>`;
 return `<p><button id="volver">Volver</button></p><h2>${esc(o.n)}</h2><p><span class="tag o" style="margin:0">${esc(o.k.n)}</span></p>${ck([{id:o.id,n:o.n,d:o.ty}])}
-<section><h3>Qué es</h3><p>${esc(KDS[o.k.key]||'')}</p></section>
+<section><h3>Qué es</h3><p>${esc(KDS[o.k.base||o.k.key]||'')}</p></section>
 ${o.d?`<section><h3>Más detalles</h3><p>${esc(o.d)}</p></section>`:''}
 <p><a class="bt" href="#mapa" data-mpo="${o.id}">Ver en el mapa</a></p>
 ${z?`<section><h3>Zona más cercana</h3><p><a href="#zona-${z.id}">${esc(z.n)}</a></p></section>`:''}

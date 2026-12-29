@@ -2,9 +2,34 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.58.0** (29/12/2026)
+**Versión actual: 2.0.0** (29/12/2026)
 
 ## Historial de versiones
+
+### 2.0.0 · 29/12/2026
+Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/capitulos.js`, `js/datos/fotos-vehiculos.js`, `js/vistas/copiloto.js`, `js/vistas/cromos.js`, `js/vistas/piezas.js`, `js/vistas/puntos.js`, `js/vistas/secciones.js`, ``. Son nuevos `css/copiloto.css`, `js/datos/capitulos.js`, `js/vistas/copiloto.js` y `js/vistas/cromos.js`. Hace falta tener antes la 1.58.0. No cambian las fotos: siguen siendo 1570. El progreso guardado se conserva.
+
+**Diseño nuevo: Copiloto**
+- La pantalla de inicio se llama «Ahora». Enseña la misión que toca, con sus datos y sus pasos.
+- «¿Cuánto rato tienes?»: según elijas un rato, una hora o más, propone lo que está a punto de perderse, la historia y piezas cercanas a la misión pendiente. La zona se puede cambiar a mano.
+- Menú de cinco botones: Ahora, Ruta, Mapa, Colección y Más. En el móvil está abajo; en pantallas anchas, arriba.
+- Misma paleta, con cuatro tonos nuevos: menta (hecho o se conserva), coral (opcional o vuelve luego), lila (spoiler o solo ahora) y cielo (sitio cercano).
+
+**Añadido**
+- Cambio de capítulo: un informe por capítulo con lo que se pierde, lo que se conserva, lo que vuelve y lo que solo se consigue ahora. Dice cómo reconocer el momento, qué misiones van seguidas y cuándo guardar, con una casilla para la ranura aparte.
+- Todo lo que se pierde: una sola página, por capítulos, más los objetos con fecha límite.
+- «Voy por otro capítulo»: marca de golpe las misiones principales anteriores.
+- Marcar la misión como hecha desde Ahora, con «Deshacer».
+- Ruta guiada en el mapa, parada a parada: «Conseguido», «Al final» y «Quitar ruta». Se guarda aunque cierres la guía.
+- El mapa separa tiendas, comida y transporte en 26 capas: gasolineras, cajeros, ropa, bares, cafeterías, autobuses y demás.
+- Foto de cada misión en la Ruta cuando ya está hecha o con los spoilers a la vista.
+
+**Cambiado**
+- Los coleccionables se ven como cromos. Al tocar uno sale su foto, su sitio, sus pasos y sus enlaces. No se ha quitado ningún texto, y el botón «Lista» recupera la vista anterior.
+- Vehículos, armas y animales usan también los cromos y están dentro de Colección.
+- Los flamencos se agrupan por condado.
+- «Trazar ruta» admite hasta 100 puntos en lugar de 40.
+- Las secciones que estaban en el inicio están ahora en Colección y en Más. Las direcciones antiguas siguen funcionando.
 
 ### 1.58.0 · 29/12/2026
 Archivos: `README.md`, `index.html`, `sw.js`, `css/componentes.css`, `js/app/arranque.js`, `js/app/imagenes.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js`, `js/datos/misiones.js`, `js/vistas/fichas.js`, `js/vistas/piezas.js`, `js/vistas/secciones.js`, `js/vistas/servicios.js` y dos nuevos, `js/app/visor.js` y `js/nucleo/spoilers.js`. Hace falta tener antes la 1.57.0. No cambian las fotos: siguen siendo 1570.
