@@ -2,9 +2,24 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.57.0** (29/12/2026)
+**Versión actual: 1.58.0** (29/12/2026)
 
 ## Historial de versiones
+
+### 1.58.0 · 29/12/2026
+Archivos: `README.md`, `index.html`, `sw.js`, `css/componentes.css`, `js/app/arranque.js`, `js/app/imagenes.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/fotos-vehiculos.js`, `js/datos/misiones.js`, `js/vistas/fichas.js`, `js/vistas/piezas.js`, `js/vistas/secciones.js`, `js/vistas/servicios.js` y dos nuevos, `js/app/visor.js` y `js/nucleo/spoilers.js`. Hace falta tener antes la 1.57.0. No cambian las fotos: siguen siendo 1570.
+
+**Añadido**
+- Al tocar una foto se abre en grande, en una ventana que ocupa el 96 % del ancho. Se puede acercar con dos dedos, con dos toques o con los botones, arrastrar y girar. También en los retratos de los personajes.
+- Spoilers ocultos en la Ruta y en las fichas de misión: la foto, el paso a paso, lo que se pierde en cada capítulo y los datos que cuentan la historia. Cada uno tiene su botón para verlo, y «Mostrar spoilers» los enseña todos (en la Ruta y en Ajustes). Lo ya marcado como hecho se ve siempre.
+- Créditos en Ajustes.
+
+**Cambiado**
+- Explorar: «Mapa interactivo» pasa a llamarse «Mapas», y los mapas en imagen están ahora en un desplegable de esa página.
+- El mapa se abre sin puntos la primera vez y recuerda la categoría abierta y los puntos elegidos.
+- El título del mapa queda centrado en altura.
+- El texto del mapa explica solo cómo usarlo.
+- Las imágenes de mapas también ocupan casi toda la pantalla.
 
 ### 1.57.0 · 29/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, los cinco archivos `js/datos/fotos-*.js` y 64 fotos en las carpetas de `img`. Hace falta tener antes la 1.56.0. En total son 1570 fotos.
@@ -814,10 +829,10 @@ sw.js                   Uso sin conexión (tiene que estar en la raíz)
 README.md               Este documento
 css/                    Estilos: tipografías, base, cabecera y componentes
 js/
-  nucleo/               Funciones comunes y progreso guardado
+  nucleo/               Funciones comunes, progreso guardado y spoilers
   datos/                Contenido: misiones, coleccionables, armas, vehículos, puntos del mapa…
   vistas/               Pantallas y fichas
-  app/                  Menú, mapa, imágenes, arranque y uso sin conexión
+  app/                  Menú, mapa, imágenes, fotos en grande, arranque y uso sin conexión
 img/
   fondo-mapa/           Fondo del mapa interactivo
   iconos/               Iconos de la app

@@ -218,7 +218,7 @@ Freddie|Vive en un búnker al norte de Leonard
 Cecilia Richardson|Líder de la secta Cellerica
 Eddie Acosta|Da fiestas en su casa. Capítulo 4
 Scarlet Sun|Vidente de Grayson`)]];
-const cons=(a,p)=>`<ul class="l">${a.map(([n,d,x,q],k)=>`<li${p!=null?` id="ir-${p}-${q??k}"`:''}>${p!=null?cara('per-'+slug(n)):''}<div class="x"><b>${esc(n)}</b><small>${esc(d)}</small></div>${x||''}</li>`).join('')}</ul>`,
+const cons=(a,p)=>`<ul class="l">${a.map(([n,d,x,q],k)=>`<li${p!=null?` id="ir-${p}-${q??k}"`:''}>${p!=null?cara('per-'+slug(n),n):''}<div class="x"><b>${esc(n)}</b><small>${esc(d)}</small></div>${x||''}</li>`).join('')}</ul>`,
 zl=x=>x.s?`<a href="#zona-${x.s.id}">Zona</a>`:'';
 const falU=f=>{const [c,m,q,e,h]=f;return `<li id="ir-${FAL.indexOf(f)}"><div class="x"><b>${esc(m)}</b><small>${esc(q)}. <b>${esc(e)}.</b></small><small>${esc(h)}.</small></div></li>`};
 /* condado de un servicio: el de su zona o, si solo se sabe el condado, ese */

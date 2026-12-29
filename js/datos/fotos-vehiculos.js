@@ -560,6 +560,8 @@ wym-deviant-1972
 wym-mamba-gt-1964
 wym-riata-1970
 wym-transgressor-1967`.split('\n').map(l=>{const v=l.endsWith('*'),[i,f]=l.replace('*','').split('=');return [/^(stv|uni|wym)-/.test(i)?i:'veh-'+i,{u:'img/vehiculos/'+(f||i)+'.webp',v}]}));
-const foto=(i,q)=>{const f=FOV[i.id];return f?`<img class="fov" src="${f.u}" width="720" height="321" alt="${esc(q||i.n)}">${f.v?'<p class="src">La foto es de una versión personalizada. De la de serie todavía no hay una buena.</p>':''}`:''};
+const foto=(i,q)=>{const f=FOV[i.id];return f?`<button class="fb" data-fg="${i.id}" data-fn="${esc(q||i.n)}" aria-label="Ver en grande: ${esc(q||i.n)}"><img class="fov" src="${f.u}" width="720" height="321" alt=""></button>${f.v?'<p class="src">La foto es de una versión personalizada. De la de serie todavía no hay una buena.</p>':''}`:''};
 /* Retrato pequeño de la lista de personajes */
-const cara=i=>FOV[i]?`<img class="cara" src="${FOV[i].u}" width="84" height="84" alt="" loading="lazy">`:'';
+const cara=(i,n='')=>FOV[i]?`<button class="fb fc" data-fg="${i}" data-fn="${esc(n)}" aria-label="Ver en grande: ${esc(n)}"><img class="cara" src="${FOV[i].u}" width="84" height="84" alt="" loading="lazy"></button>`:'';
+/* Archivo que se abre al ampliar una foto */
+const grande=async i=>FOV[i].u;

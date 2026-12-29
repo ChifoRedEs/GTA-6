@@ -145,11 +145,10 @@ const citas=i=>{const s=nz([i.d,DSC[i.id],...(i.k||[])].filter(Boolean).join(' '
 VI.ficha=['Ficha',()=>{const [i,t]=ficha,a=ORD[t],n=a.indexOf(i),co=COMO.find(c=>t.startsWith(c[0])),z=ZS.filter(z=>z.i.some(x=>x[0].id===i.id)),f=falta(i,t),
 u=i.u||(co&&co[1]?V+co[1]:''),rel=i.u?Object.values(IDX).filter(([j,s])=>j!==i&&/^(Cap|Se pierde|Antes|Secund)/.test(s)&&pag(j.u)===pag(i.u)):[];
 enF=true;const cab=i.max?cc([i]):ck([i]);enF=false;
-const d=[i.d,...(i.k||[])].filter(Boolean);
 const bs=base(i,t),ds=DSC[i.id]||(QES.find(q=>t.startsWith(q[0]))||[])[1],ci=/^(Cap|Se pierde|Antes)/.test(t)?[]:citas(i);
-return `<p><button id="volver">Volver</button></p><h2>${esc(i.n)}</h2><p><span class="tag o" style="margin:0">${esc(t)}</span>${i.miss?'<span class="tag">Se pierde</span>':''}</p>${foto(i)}${cab}
+return `<p><button id="volver">Volver</button></p><h2>${esc(i.n)}</h2><p><span class="tag o" style="margin:0">${esc(t)}</span>${i.miss?'<span class="tag">Se pierde</span>':''}</p>${oculto(i.id)&&esMis(i.id)?'':foto(i)}${cab}${cajaSpo(i)}
 ${ds?`<section><h3>${/^Consejo: /.test(ds)?'Consejo':'Qué es'}</h3><p>${esc(ds.replace(/^Consejo: ./,m=>m.slice(-1).toUpperCase()))}</p></section>`:''}${bs?`<section><h3>Modelo de serie</h3>${foto(bs,bs.n+', modelo de serie')}<p>${esc((DSC[bs.id]||'').replace(/ Se ha visto en .*/,''))}</p><p><a class="bt" href="#ficha-${bs.id}">${esc(bs.n)}</a></p></section>`:''}${vda(i.id)}
-${PAS[i.id]?`<section><h3>Paso a paso</h3><ol class="fp">${PAS[i.id].map(p=>`<li>${esc(p)}</li>`).join('')}</ol></section>`:''}
+${PAS[i.id]&&!(oculto(i.id)&&esMis(i.id))?`<section><h3>Paso a paso</h3><ol class="fp">${PAS[i.id].map(p=>`<li>${esc(p)}</li>`).join('')}</ol></section>`:''}
 ${imgs(i).length?`<p><button data-img="${i.id}">Ver imagen</button></p>`:''}
 <p id="fmap" hidden><a class="bt" href="#mapa" data-mp="${i.id}">Ver en el mapa</a></p><section id="fnota" hidden><h3>Más detalles</h3><p></p></section>
 ${co?`<section><h3>Cómo se hace</h3><p>${esc(co[2])}</p></section>`:''}

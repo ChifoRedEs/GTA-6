@@ -369,4 +369,4 @@ const DAT={
 'm5-abe-el-honesto':['Dinero|Pagas 150.000 $ a Abe, sin prisa. Antes, haz un guardado manual','Vehículo|Grotti Cheetah en Pegassi Residences, solo con la Ultimate Edition'],
 'm5-el-final-del-camino':['Final|El mejor, según Vandal: escapar a nado con perfil profesional, relación al máximo y 2.000.000 $ ahorrados','Desbloquea|El progreso al 100 % en Estadísticas']};
 for(const c of CAPS)for(const m of c.m){m.mis=1;m.k=DAT[m.id];if(m.k)m.d=''}
-const fk=i=>i.k?.length?i.k.map(f=>{const p=f[0]==='!',[a,b]=f.slice(p?1:0).split('|');return `<span class="f${p?' p':''}"><em>${a}${p?' (se pierde)':''}:</em>${esc(b)}</span>`}).join(''):i.mis?`<small>${i.k?'Nada que recoger, según Vandal':'Datos por revisar'}</small>`:'';
+const fk=i=>i.k?.length?i.k.map((f,n)=>{const p=f[0]==='!',[a,b]=f.slice(p?1:0).split('|');if(nOcu(i)&&SPO[i.id].includes(''+n))return p?`<span class="f p"><em>${a} (se pierde):</em>detalle oculto</span>`:'';return `<span class="f${p?' p':''}"><em>${a}${p?' (se pierde)':''}:</em>${esc(b)}</span>`}).join(''):i.mis?`<small>${i.k?'Nada que recoger, según Vandal':'Datos por revisar'}</small>`:'';
