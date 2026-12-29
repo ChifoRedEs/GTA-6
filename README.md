@@ -2,9 +2,16 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 1.54.0** (27/12/2026)
+**Versión actual: 1.55.0** (29/12/2026)
 
 ## Historial de versiones
+
+### 1.55.0 · 29/12/2026
+Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-animales.js` (nuevo) y 255 fotos en la carpeta `img/animales`. Hace falta tener antes la 1.54.0. En total son 1545 fotos.
+
+**Añadido**
+- Foto propia en las fichas de los 255 animales del registro: 61 de caza, 35 de pesca, 18 mamíferos, 34 perros y gatos, 6 reptiles y anfibios, 60 aves, 18 acuáticos y 23 especiales.
+- Todas se guardan también para verlas sin conexión.
 
 ### 1.54.0 · 27/12/2026
 Archivos: `index.html`, `sw.js`, `README.md`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/fotos-coleccionables.js` (nuevo) y 301 fotos en la carpeta nueva `img/coleccionables`. Hace falta tener antes la 1.53.0. En total son 1290 fotos.
