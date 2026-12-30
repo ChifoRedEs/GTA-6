@@ -12,7 +12,7 @@ a.bt.per{background:var(--rosa);border-color:var(--rosa);color:var(--osc)}.pri{b
 @media(max-width:699px){html{scroll-padding-top:76px}body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
 .nv{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#0b3a42;padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -1px 0 #1d525a}.nv button{min-height:66px;border-bottom:0;color:#cfe3e4}.nv button.cur{color:var(--sun)}.nv button[aria-expanded=true]{color:var(--osc)}
 #mn{position:fixed;top:auto;bottom:calc(66px + env(safe-area-inset-bottom,0px));max-height:72dvh;overflow:auto;border-radius:20px 20px 0 0;box-shadow:0 -14px 30px #0008;z-index:6}}
-@media(min-width:700px){#mn div{flex-wrap:nowrap;gap:24px;align-items:flex-start}#mn section{flex:1}}
+@media(min-width:700px){#mn div{flex-wrap:nowrap;gap:24px;align-items:flex-start}#mn section,#mn details{flex:1}}
 /* aviso con «Deshacer» */
 #avi{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:7;max-width:560px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:6px 6px 6px 16px;border-radius:16px;background:var(--menta);color:var(--osc);font-weight:600;box-shadow:0 8px 24px #0006}#avi button{flex:none;background:var(--osc);border-color:var(--osc);color:#fff}
 @media(min-width:700px){#avi{bottom:20px}}
@@ -55,3 +55,14 @@ a.bt.per{background:var(--rosa);border-color:var(--rosa);color:var(--osc)}.pri{b
 .grp .row button,.row #glis,.row [data-ggu]{padding-inline:14px}
 @media(min-width:700px){.cabf{display:none}.cab.gr{border-radius:20px;margin-top:12px}}
 .pico{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.pico p{margin:0;padding:14px;border-radius:16px;background:var(--menta);color:var(--osc);font-size:15px}.pico p+p{background:var(--coral)}.pico b{display:block;font-size:17px;line-height:1.2;margin:6px 0 4px}.pico svg{display:block;width:66px;height:44px}
+/* menú «Más»: grupos en desplegables */
+#mn details{background:none;border-radius:0;margin:0;padding:0;border-bottom:1px solid #06252b2e}#mn details:last-child{border-bottom:0}#mn details[open]{padding-bottom:8px}
+#mn summary{font:400 23px/1.2 Righteous,sans-serif;color:#06252b;padding:14px;min-height:56px;display:flex;justify-content:space-between;align-items:center;list-style:none;border-radius:10px}#mn summary::-webkit-details-marker{display:none}#mn summary::after{content:"";width:10px;height:10px;margin:-4px 6px 0 0;border:solid #06252b;border-width:0 3px 3px 0;transform:rotate(45deg);flex:none}#mn details[open]>summary::after{transform:rotate(-135deg);margin-top:6px}
+@media(min-width:700px){#mn details{border-bottom:0}}
+/* vender lo robado */
+.vge{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:14px 0}.vge.tr{grid-template-columns:repeat(3,1fr)}.vge button{min-height:52px;padding:8px 6px}.vsu{margin:18px 0 0}
+.zon input{font:600 18px Figtree,sans-serif;min-height:44px;flex:1;min-width:0;width:100%;padding:8px 12px;border:2px solid var(--teal);border-radius:12px;background:var(--bg);color:var(--ink)}
+.vli{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}.vco{background:var(--card);border-radius:18px;padding:16px;min-width:0}.vco.here{outline:3px solid var(--coral)}
+.vca{display:flex;gap:14px;align-items:center}.vca h3{margin:0;font-size:24px}.vca p{margin:2px 0 0}.vni{display:flex;gap:5px;margin:14px 0 0}.vni i{flex:1;height:10px;border-radius:6px;background:var(--line)}.vni i.s{background:var(--menta)}.no .vni i.s{background:var(--soft,#89a)}.vpr{margin:8px 0 0}.vpr b{font-size:20px;margin-right:6px}
+.ves{margin:10px 0 0;font-weight:600}.vco .pun{margin:10px 0 0}.vco.top{border:3px solid var(--menta)}.vtp{margin:-16px -16px 14px;padding:8px 16px;background:var(--menta);color:var(--osc);font-weight:700;border-radius:14px 14px 0 0}
+.vco .zon{flex-direction:column;align-items:stretch;gap:4px}.zon:has(>input){max-width:480px}

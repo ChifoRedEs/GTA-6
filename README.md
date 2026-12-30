@@ -2,9 +2,25 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 2.0.1** (30/12/2026)
+**Versión actual: 2.1.0** (30/12/2026)
 
 ## Historial de versiones
+
+### 2.1.0 · 30/12/2026
+Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/vistas/cromos.js`, `js/vistas/fichas.js`, `js/vistas/secciones.js`, `js/vistas/servicios.js`, `js/vistas/vender.js`. Es nuevo `js/vistas/vender.js`. Hace falta tener antes la 2.0.1. No cambian las fotos.
+
+**Vender lo robado, rehecha**
+- Eliges qué llevas (drogas, joyas, billetes marcados, coches, tesoros y cromos, caza) y sale el mejor comprador para el capítulo por el que vas. Debajo, los demás, por lo que pagan.
+- En los coches, la respuesta cambia según el localizador.
+- Escribes el valor del botín y calcula, de forma orientativa, lo que pagaría cada uno.
+- Cada comprador tiene su foto, su zona, su punto en el mapa y sus condiciones. Dice con qué misión se abre o si ya no compra.
+- Los 19 Pay 'n' Spray y las 15 casas de empeño se ordenan por cercanía a tu misión o a la zona que elijas.
+- «Tus ventas» suma lo cobrado a los requisitos del 100 %, con «Deshacer».
+- «De dónde sale» enlaza con los sitios donde conseguir cada cosa y cuántos llevas.
+
+**Menú «Más»**
+- Cuatro secciones en desplegables y con el título más grande: Partida, Equipo, Retos y Ayuda. Las opciones van por importancia, con Ajustes al final.
+- «Coches especiales y garajes» pasa a llamarse «Vehículos especiales y garajes».
 
 ### 2.0.1 · 30/12/2026
 Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/capas.js`, `js/vistas/cromos.js`, `js/vistas/fichas.js`. Hace falta tener antes la 2.0.0. No cambian las fotos.
