@@ -2,12 +2,18 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 2.0.0** (29/12/2026)
+**Versión actual: 2.0.1** (30/12/2026)
 
 ## Historial de versiones
 
+### 2.0.1 · 30/12/2026
+Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/mapa.js`, `js/app/sin-conexion.js`, `js/datos/capas.js`, `js/vistas/cromos.js`, `js/vistas/fichas.js`. Hace falta tener antes la 2.0.0. No cambian las fotos.
+
+**Añadido**
+- Truco para reconocer los flamencos con cocaína: pico blanco con la punta negra. Los de pico amarillo o naranja son de adorno. Sale en la página de Flamencos, en cada ficha y en el mapa.
+
 ### 2.0.0 · 29/12/2026
-Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/capitulos.js`, `js/datos/fotos-vehiculos.js`, `js/vistas/copiloto.js`, `js/vistas/cromos.js`, `js/vistas/piezas.js`, `js/vistas/puntos.js`, `js/vistas/secciones.js`, ``. Son nuevos `css/copiloto.css`, `js/datos/capitulos.js`, `js/vistas/copiloto.js` y `js/vistas/cromos.js`. Hace falta tener antes la 1.58.0. No cambian las fotos: siguen siendo 1570. El progreso guardado se conserva.
+Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/capitulos.js`, `js/datos/fotos-vehiculos.js`, `js/vistas/copiloto.js`, `js/vistas/cromos.js`, `js/vistas/piezas.js`, `js/vistas/puntos.js`, `js/vistas/secciones.js`. Son nuevos `css/copiloto.css`, `js/datos/capitulos.js`, `js/vistas/copiloto.js` y `js/vistas/cromos.js`. Hace falta tener antes la 1.58.0. No cambian las fotos: siguen siendo 1570. El progreso guardado se conserva.
 
 **Diseño nuevo: Copiloto**
 - La pantalla de inicio se llama «Ahora». Enseña la misión que toca, con sus datos y sus pasos.

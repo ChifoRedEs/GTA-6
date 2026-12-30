@@ -1,5 +1,5 @@
 /* Qué es cada capa del mapa interactivo: capa|explicación. Sale en la ficha de los puntos que no tienen una propia en la guía */
-const KDS={};L(`flamingo|Flamenco de plástico con cocaína dentro. Rómpelo para llevártela.
+const KDS={};L(`flamingo|Flamenco de plástico con cocaína dentro. Tiene el pico blanco con la punta negra; los de pico amarillo o naranja no cuentan. Rómpelo para llevártela.
 card|Cromo coleccionable. Acércate y cógelo.
 scoop|Contenedor cerrado con objetos de valor. Se abre con la radial, desde «De cena con los Heder», capítulo 3.
 waink|Cartel, código o curiosidad que se escanea con la aplicación WAiNK del móvil.

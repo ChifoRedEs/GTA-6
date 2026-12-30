@@ -48,7 +48,7 @@ Carreras|carreras|Ve al punto de salida y corre. Necesitas 30 de 40.
 Tiro|galerias-de-tiro|La entrada cuesta 5 $. Hacen falta los 42 oros. Practicar sube la concentración.
 Canastas|canastas-de-baloncesto|Coge el balón de la pista y encesta. Necesitas 90 de 100.
 Drones|drones-top-fun|Cada participación cuesta 250 $. En las dos primeras de cada sitio bate el tiempo; en la tercera basta con terminar. Hacen falta los 42.
-Flamencos|flamencos-con-cocaina|Es un flamenco de jardín: rómpelo. Con 50 desbloqueas un truco y con 100 cumples el 100 %.
+Flamencos|flamencos-con-cocaina|Es un flamenco de jardín con el pico blanco y la punta negra: rómpelo. Los de pico amarillo o naranja son de adorno. Si el paquete no sale al momento, espera un poco. Con 50 desbloqueas un truco y con 100 cumples el 100 %.
 Colección|relojes-de-lujo|Todavía no se ha publicado dónde están.`);
 const IDX={},ORD={};
 [...ALL,...CNT].forEach(([i,t])=>{if(IDX[i.id])return;t=String(t);IDX[i.id]=[i,t];(ORD[t]=ORD[t]||[]).push(i)});
@@ -116,7 +116,7 @@ Encuentro|Es un suceso al azar: sale mientras te mueves por la zona. Si no apare
 Secreto|Es una curiosidad escondida. Ve al sitio y mírala de cerca.
 Meditación|Es un punto tranquilo donde el personaje puede sentarse a meditar.
 Botella|Es una botella con un mensaje dentro.
-Flamencos|Es uno de los flamencos de plástico que esconden cocaína.
+Flamencos|Es uno de los flamencos de plástico que esconden cocaína. Se reconoce por el pico blanco con la punta negra; los de pico amarillo o naranja no llevan nada.
 Canastas|Es una canasta donde tienes que encestar al menos una vez.
 Arte de Ahol|Es un objeto tirado en la calle que el artista Ahol ha pintado.
 Estilo|Es un peinado o un aspecto que se desbloquea al escanear su foto.

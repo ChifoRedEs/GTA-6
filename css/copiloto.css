@@ -54,3 +54,4 @@ a.bt.per{background:var(--rosa);border-color:var(--rosa);color:var(--osc)}.pri{b
 .next .dat{background:#0a2a3014;margin-top:8px;padding:0 14px}.next .dat summary{font-size:16px;min-height:44px;padding:11px 0}.next .dat[open]{padding-bottom:12px}.next .dat li{padding:4px 0}
 .grp .row button,.row #glis,.row [data-ggu]{padding-inline:14px}
 @media(min-width:700px){.cabf{display:none}.cab.gr{border-radius:20px;margin-top:12px}}
+.pico{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.pico p{margin:0;padding:14px;border-radius:16px;background:var(--menta);color:var(--osc);font-size:15px}.pico p+p{background:var(--coral)}.pico b{display:block;font-size:17px;line-height:1.2;margin:6px 0 4px}.pico svg{display:block;width:66px;height:44px}

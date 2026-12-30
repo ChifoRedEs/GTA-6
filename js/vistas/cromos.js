@@ -3,6 +3,8 @@
 const sola=(a,n='')=>[[n,a,()=>has(a),a.length]];
 /* flamencos por condado: hasta qué número llega cada uno */
 const CON=[['Condado de Mariana',37],['Condado de Vice-Dale',76],['Condado de Kelly',95],['Condado de Leonard',108],['Condado de Lummox',125]],FLT=FLA.flatMap(c=>SB[c.id]).sort((a,b)=>parseInt(a.n)-parseInt(b.n));
+/* truco que se ve siempre en la página del grupo */
+const TRUCO={flamencos:`<div class="pico"><p><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M4 14Q22 2 42 12Q56 20 50 36Q44 26 30 26Q14 26 4 24Z" fill="#fff" stroke="#0a2a30" stroke-width="2"/><path d="M42 12Q56 20 50 36Q46 29 38 27Z" fill="#0a2a30"/></svg><b>Pico blanco: rómpelo</b>Lleva un paquete dentro. A veces tarda un poco en salir.</p><p><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M4 14Q22 2 42 12Q56 20 50 36Q44 26 30 26Q14 26 4 24Z" fill="#ffa51f" stroke="#0a2a30" stroke-width="2"/><path d="M42 12Q56 20 50 36Q46 29 38 27Z" fill="#0a2a30"/></svg><b>Pico naranja o amarillo: déjalo</b>Es de adorno. No lleva nada y no cuenta.</p></div>`};
 const GRP=[
 ['cromos','Cromos','zona-ocean-beach',croT,480,'Para el 100 % necesitas 15 de las 18 colecciones.',V+'cromos-coleccionables',CRO.filter(c=>CS[c.id]).map(c=>[c.n,CS[c.id],()=>croN(c),c.max,'',c.u])],
 ['waink','WAiNK','wp-base-de-radares',waiN,108,'Se escanean con la app WAiNK del móvil. Necesitas 100.',V+'ubicaciones-de-waink',WK.map(([t,s,a])=>[t,a,()=>has(a),a.length,WKN[s]||'',V+s])],
@@ -40,7 +42,7 @@ const parte=()=>{const P=gsel[7],k=gpar[gsel[0]];if(P[k])return k;const n=P.find
 const rot=i=>{const m=i.n.match(/^(\d+)\. (.*)$/);return m?[m[1],m[2]]:['',i.n]};
 const cromo=i=>{const [k,n]=rot(i),f=FOV[i.id]&&!tapaD(i);return `<button class="cr${on(i.id)?' ya':''}${f?' fo':''}" data-cr="${i.id}" aria-label="${esc(i.n)}${on(i.id)?', conseguido':''}${i.miss?', se pierde':''}">${f?mini(i.id):k?`<b>${k}</b>`:''}<span>${esc(n)}</span>${i.miss?'<i class="mi" aria-hidden="true">!</i>':''}</button>`};
 VI.grupo=['Colección',()=>{const [id,t,fo,h,tot,intro,u,P]=gsel,k=parte(),p=P[k],a=p[1],cont=a[0]?.max;
-return `<p><a class="bt" href="#coleccion">Volver a Colección</a></p>${mini(fo,'cabf')}<div class="cab gr"><h2>${t}</h2><p><b data-gh>${nf(h())}</b> de ${nf(tot)}</p></div>${(x=>intro.length>110?`<details class="masd"><summary>Cómo se consiguen</summary>${x}</details>`:x)(`<p>${intro}${id==='armas-unicas'?' <a href="#atracos">Ir a Atracos</a>':''}</p>`)}
+return `<p><a class="bt" href="#coleccion">Volver a Colección</a></p>${mini(fo,'cabf')}<div class="cab gr"><h2>${t}</h2><p><b data-gh>${nf(h())}</b> de ${nf(tot)}</p></div>${TRUCO[id]||''}${(x=>intro.length>110?`<details class="masd"><summary>Cómo se consiguen</summary>${x}</details>`:x)(`<p>${intro}${id==='armas-unicas'?' <a href="#atracos">Ir a Atracos</a>':''}</p>`)}
 <div class="row">${cont?'':`<button id="glis" aria-pressed="${lista}">Lista</button>`}<button id="pend" aria-pressed="${document.body.classList.contains('pend')}">Solo pendientes</button>${cont?'':'<button data-ggu="1">Guiarme</button>'}</div>
 ${P.length>1?`<div class="par"><button data-gm="-1" aria-label="Parte anterior" ${k?'':'disabled'}>‹</button><select id="gsub" aria-label="Parte del grupo">${P.map((q,j)=>`<option value="${j}"${j===k?' selected':''}>${esc(q[0])}: ${nf(q[2]())} de ${nf(q[3])}</option>`).join('')}</select><button data-gm="1" aria-label="Parte siguiente" ${k<P.length-1?'':'disabled'}>›</button></div>${p[4]?`<p>${p[4]}</p>`:''}`:''}
 <div data-gb>${bar(p[2](),p[3])}</div>
