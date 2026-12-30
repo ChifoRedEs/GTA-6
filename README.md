@@ -2,9 +2,41 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 2.1.0** (30/12/2026)
+**Versión actual: 2.3.0** (30/12/2026)
 
 ## Historial de versiones
+
+### 2.3.0 · 30/12/2026
+Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/fotos-importantes.js`, `js/datos/misiones.js`, `js/datos/pasos.js`, `js/nucleo/progreso.js`, `js/nucleo/spoilers.js`, `js/vistas/cajas.js`, `js/vistas/copiloto.js`, `js/vistas/cromos.js`, `js/vistas/fichas.js`, `js/vistas/piezas.js` y `js/vistas/secciones.js`. Son nuevos `js/datos/textos-ruta.js`, `js/vistas/ruta.js` y la carpeta `img/ruta` con 110 fotos. Hace falta tener antes la 2.2.0. En total son 1680 fotos.
+
+**Ruta por cajas**
+- Ruta ya no es un menú: es una portada con el capítulo en marcha, los otros cuatro, «Todo lo que se pierde» y «Cambio de capítulo».
+- Cada capítulo tiene sus cajas: Historia, Secundarias, Hazlo antes de seguir, Cambio de capítulo, Si te atascas y Fallos conocidos. Arriba sale la misión que toca.
+- Las misiones son tarjetas numeradas. Al tocarlas se abre una ventana con foto, zona, pasos y el botón para marcarla, y se pasa a la siguiente sin cerrar.
+- «Todo lo que se pierde» lleva a la lista de cada capítulo, en lugar de repetirla.
+
+**Textos sin repetir**
+- En las 93 misiones principales, cada dato se dice una vez. Si lo cuenta un paso, ese paso lleva una etiqueta: Código, Arma, Dinero o «se pierde».
+- Las secundarias tienen un resumen corto que no adelanta los pasos.
+- Se han unido 16 tareas que estaban dos veces, como la chaqueta de Andy o la carrera contra Yago. Lo que ya estaba marcado pasa a la que queda.
+
+**Fotos**
+- 110 fotos nuevas para secundarias y tareas. Ninguna se repite dentro de Ruta.
+- Las fotos que cuentan algo de la historia salen borrosas hasta marcar la misión o activar «Mostrar spoilers». El resto se ve siempre.
+- Sin foto: el cromo de «Despliegue ofensivo», el de Ichiro Yamada, y el efectivo y el reloj de «A cara de perro».
+
+### 2.2.0 · 30/12/2026
+Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/vistas/cajas.js`, `js/vistas/cromos.js`, `js/vistas/secciones.js`, `js/vistas/vender.js`, `js/vistas/zonas.js`. Es nuevo `js/vistas/cajas.js`. Hace falta tener antes la 2.1.0. No cambian las fotos.
+
+**Páginas por cajas**
+- Requisitos del 100 %, Finales, Trofeos, Personajes, Vehículos especiales y garajes, Gasolineras, talleres y tiendas, Por zonas, Atracos, Actividades, Desafíos, Huevos de Pascua, Encuentros, Consejos, Trucos y códigos, Fallos y Todo lo que se pierde ya no usan listas de desplegables.
+- Cada apartado es una caja con foto y su progreso. Al tocarla se abre su propia página, con el botón «Volver» y los otros apartados al final.
+- Los apartados con partes (condados, bandas, tipos de salto) tienen una fila de fotos para elegir la parte.
+- Las piezas son tarjetas: con su foto, o con la de su zona si no tienen. El círculo las marca; al tocar la tarjeta sale el resto: pasos, enlaces, zona y mapa.
+- Los personajes se ven como retratos. Las 71 zonas tienen foto, y dentro de cada zona también hay cajas por tipo.
+- «Lista» recupera la vista de antes, y «Guiarme» crea una ruta con lo que falta. No se ha quitado ningún texto.
+- «Cómo atracar un banco» y «Cómo entrar en una cámara acorazada» son ahora dos cajas de Atracos.
+- Los enlaces de Requisitos del 100 % y de Vender lo robado llevan al apartado exacto.
 
 ### 2.1.0 · 30/12/2026
 Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/vistas/cromos.js`, `js/vistas/fichas.js`, `js/vistas/secciones.js`, `js/vistas/servicios.js`, `js/vistas/vender.js`. Es nuevo `js/vistas/vender.js`. Hace falta tener antes la 2.0.1. No cambian las fotos.
@@ -883,6 +915,7 @@ js/
 img/
   fondo-mapa/           Fondo del mapa interactivo
   iconos/               Iconos de la app
+  ruta/                 Fotos de las secundarias y tareas de la Ruta
 fuentes/                Tipografías Figtree y Righteous
 docs/                   Licencias y procedencia de los datos
 ```

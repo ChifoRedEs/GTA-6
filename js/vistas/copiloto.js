@@ -16,23 +16,8 @@ const nPer=c=>perd(c).filter(i=>!on(i.id)).length;
 const cerrado=c=>on(c.m.find(m=>m.n===c.stop).id);
 /* otras fichas con fecha límite que no están en las listas de los capítulos */
 const otrPer=()=>{const g={};for(const k in IDX){const [i,t]=IDX[k];if(i.miss&&!/^[mspq]\d-/.test(k))(g[t.split(',')[0]]=g[t.split(',')[0]]||[]).push(i)}return Object.entries(g)};
-VI.perdibles=['Lo que se pierde',()=>{const ci=curCap();return `<h2>Todo lo que se pierde</h2><p>Lo que tiene fecha límite, capítulo a capítulo. Casi nada de esto bloquea el 100 %, pero después no se puede volver a por ello.</p>${tog()}
-${CAPS.map((c,k)=>{const a=perd(c),n=nPer(c),x=cerrado(c);return `<details${k===ci?' open':''}><summary>${c.n}. ${esc(c.t)}<span>${x?(n?'Cerrado':'Hecho'):n||'Listo'}</span></summary>${x?`<p>Este capítulo ya está cerrado.${n?` ${n===1?'Quedó 1 cosa':'Quedaron '+n+' cosas'} sin marcar y ya no se ${n===1?'puede':'pueden'} conseguir en esta partida.`:''}</p>`:`<p><a class="bt" href="#cambio-${c.n}">Qué pasa al acabar el capítulo</a></p>`}${ck(a)}</details>`}).join('')}
-<section><h2>Objetos con fecha límite</h2><p>Están también en su sección. Lo que marques aquí queda marcado allí.</p>${otrPer().map(([t,a])=>det(({Cromo:'Cromos',Revista:'Revistas y libros',Reloj:'Relojes',WAiNK:'Vallas de Peewees',Trofeo:'Trofeos',Secreto:'Secretos',Encuentro:'Encuentros',Garaje:'Garajes','Mural de 1010':'Murales de 1010','Arma única':'Armas únicas','Vehículo único':'Vehículos únicos','Coche especial':'Coches especiales'})[t]||t,()=>has(a),a.length,ck(a))).join('')}</section>`}];
 /* ---------- cambio de capítulo ---------- */
 let camb=1,cbl=0;
-VI.cambio=['Cambio de capítulo',()=>{const c=CAPS[camb-1],T=TRA[camb],ci=curCap()+1,fin=camb===5,tit=fin?'Antes del final':'Antes de pasar al capítulo '+(camb+1);
-const pest=`<div class="chs" role="group" aria-label="Capítulo">${CAPS.map(x=>`<a class="chip" href="#cambio-${x.n}"${x.n===camb?' aria-current="page"':''}>${x.n<5?x.n+' → '+(x.n+1):'Final'}</a>`).join('')}</div>`;
-if(camb>ci&&!verSpo&&!vistos.has('cam-'+camb))return `${pest}<h2>${tit}</h2><p>Todavía no has llegado a este capítulo. Aquí se cuenta cómo acaba.</p>${btSpo('cam-'+camb,'Verlo de todas formas (spoiler)')}`;
-const fila=a=>`<ul class="l">${a.map(([n,d])=>`<li><div class="x"><b>${esc(n)}</b>${d?`<small>${esc(d)}</small>`:''}</div></li>`).join('')}</ul>`,solo=[...new Map([...(c.mid||[]),...c.s.filter(i=>i.miss)].map(i=>[i.id,i])).values()],gid='gua-'+camb;
-const B=[['Se pierde','per',fila(L(T.pie))],['Se conserva','con',fila(L(T.con))],['Vuelve luego','vue',fila(L(T.vue))],['Solo ahora','aho',solo.length?ck(solo):'<p>Nada más, aparte de la lista de abajo.</p>']];
-return `${pest}<div class="cab per"><p>${cerrado(c)?'Ya hecho':'Capítulo '+camb}</p><h2>${tit}</h2><p>«${esc(c.stop)}» es el punto sin retorno. ${esc(c.lose)}</p></div>
-<div class="gua${on(gid)?' ya':''}"><input type="checkbox" id="${gid}" data-id="${gid}" ${on(gid)?'checked':''}><label for="${gid}"><b>He guardado en otra ranura</b><small>${esc(T.gua)} Hay 15 ranuras y las misiones no se pueden repetir.</small></label></div>
-<div class="two"><div><h3>Cómo reconocerlo</h3><ul class="pun">${T.sen.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Van seguidas</h3><p>${esc(T.cad)}.</p></div></div>
-<div class="blo" role="group" aria-label="Qué pasa con tus cosas">${B.map((b,k)=>`<button class="${b[1]}" data-blo="${k}" aria-pressed="${k===cbl}">${b[0]}</button>`).join('')}</div>${B[cbl][2]}
-${T.nota?`<p class="pdt">${esc(T.nota)}</p>`:''}
-<section><h3>Hazlo antes</h3><p>${nPer(c)?`Te ${nPer(c)===1?'queda 1 cosa':'quedan '+nPer(c)+' cosas'} de este capítulo, contando las de «Solo ahora».`:'Lo tienes todo.'}</p>${ck(c.pre)}</section>
-<p><a class="bt" href="#capitulo-${camb}">Ver el capítulo ${camb}</a></p>`}];
 document.addEventListener('click',e=>{const b=e.target.closest('[data-blo]');if(b){cbl=+b.dataset.blo;redraw();document.querySelector(`[data-blo="${cbl}"]`)?.focus({preventScroll:true})}});
 $m.addEventListener('change',e=>{if(/^gua-/.test(e.target.id))e.target.parentNode.classList.toggle('ya',e.target.checked)});
 /* ---------- plan ---------- */
@@ -49,10 +34,10 @@ const RAT=[['Un rato',1,0,4],['Una hora',2,1,8],['Más',5,2,16]];
 const plan=()=>{const ci=curCap(),c=CAPS[ci],n=c.m.find(m=>!on(m.id)),[,p,m,k]=RAT[COP.t],i=c.m.indexOf(n),seg=!!n&&SEG.has(n.id);
 return {c,n,seg,z:zcop(n),per:seg||cerrado(c)?[]:perd(c).filter(x=>!on(x.id)).slice(0,p),mis:n?c.m.slice(i,i+Math.max(m,seg?1:0)).filter(x=>!on(x.id)):[],sec:!seg&&COP.t===2?c.s.filter(x=>!x.miss&&!on(x.id)).slice(0,1):[],cer:seg?[]:cercanas(zcop(n),k)}};
 let pcap=0;
-VI.inicio=['Ahora',()=>{const P=plan(),{c,n,seg,z}=P,isStop=n&&n.n===c.stop,left=nPer(c),pc=pct(),hm=has(MIS),fot=n&&!oculto(n.id)&&FOV[n.id]?n.id:'zona-'+(zid(n?mzon(n):CZ[5])||{}).id;
+VI.inicio=['Ahora',()=>{const P=plan(),{c,n,seg,z}=P,isStop=n&&n.n===c.stop,left=nPer(c),pc=pct(),hm=has(MIS),fot=n&&!tapF(n.id)&&fR(n.id)?n.id:'zona-'+(zid(n?mzon(n):CZ[5])||{}).id;
 const fila=(cl,t,a,tag)=>a.length?`<h3 class="gt ${cl}">${t}</h3><ul class="l">${a.map(i=>li(i,tag)).join('')}</ul>`:'';
-return `<div class="hero">${mini(fot)}<a class="cn" href="#ruta">Capítulo ${c.n} de 5</a>${n&&left&&!cerrado(c)?`<a class="cp" href="#cambio-${c.n}">${left===1?'1 cosa se pierde':left+' cosas se pierden'}</a>`:''}</div>
-<div class="next">${n?`<p>Lo que toca ahora</p><h2>${esc(n.n)}</h2>${seg?'<p>Empieza sola: aquí no hay juego libre.</p>':`<p>Zona: <a href="#zona-${zid(mzon(n)).id}">${esc(mzon(n))}</a></p>`}${n.k?.length?`<details class="dat"><summary>Qué recoger y datos${n.k.some(f=>f[0]==='!')?': hay algo que se pierde':''}</summary>${fk(n)}${vso(n)}</details>`:''}${PAS[n.id]?`<details class="dat"><summary>Pasos${oculto(n.id)?' (con spoilers)':''}</summary><ol class="fp">${PAS[n.id].map(p=>`<li>${esc(p)}</li>`).join('')}</ol></details>`:''}${isStop&&left?`<p><b>Al empezarla se cierra el capítulo y te ${left===1?'queda 1 cosa':'quedan '+left+' cosas'} por hacer.</b> <a href="#cambio-${c.n}">Míralo antes</a></p>`:''}
+return `<div class="hero">${mini(fot)}<a class="cn" href="#capitulo-${c.n}">Capítulo ${c.n} de 5</a>${n&&left&&!cerrado(c)?`<a class="cp" href="#cambio-${c.n}">${left===1?'1 cosa se pierde':left+' cosas se pierden'}</a>`:''}</div>
+<div class="next">${n?`<p>Lo que toca ahora</p><h2>${esc(n.n)}</h2>${seg?'<p>Empieza sola: aquí no hay juego libre.</p>':`<p>Zona: <a href="#zona-${zid(mzon(n)).id}">${esc(mzon(n))}</a></p>`}${(f=>f?`<details class="dat"><summary>Qué recoger y datos${oculto(n.id)&&n.k.some(f=>f[0]==='!')?': hay algo que se pierde':''}</summary>${f}${vso(n)}</details>`:'')(fk(n))}${PAS[n.id]?`<details class="dat"><summary>Pasos${oculto(n.id)?' (con spoilers)':''}</summary>${pasos(n.id,'fp')}</details>`:''}${isStop&&left?`<p><b>Al empezarla se cierra el capítulo y te ${left===1?'queda 1 cosa':'quedan '+left+' cosas'} por hacer.</b> <a href="#cambio-${c.n}">Míralo antes</a></p>`:''}
 <div class="acc"><button data-hecha="${n.id}">Hecha</button><a class="bt" href="#ficha-${n.id}">Cómo se hace</a></div>`:'<h2>Historia completada</h2><p><a href="#cien">Mira qué te falta para el 100 %</a></p>'}</div>
 ${RUG&&RUG.i<RUG.p.length?`<a class="seg" href="#mapa"><b>Sigue tu ruta</b><span>Parada ${RUG.i+1} de ${RUG.p.length}</span></a>`:''}
 <section><h2>¿Cuánto rato tienes?</h2><div class="rat" role="group" aria-label="Rato para jugar">${RAT.map((r,k)=>`<button data-rato="${k}" aria-pressed="${k===COP.t}">${r[0]}</button>`).join('')}</div>

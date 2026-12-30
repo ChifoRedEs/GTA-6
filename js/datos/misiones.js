@@ -29,40 +29,37 @@ Hora del alta||hora-del-alta`),stop:'Trampa para turistas',
 lose:'Pierdes el efectivo, la cuenta corriente, la ropa, el ganado y la casa de Cayo Lento. Conservas las armas, los tatuajes y el ahorro familiar.',
 pre:mk('p1',`
 Gasta o mueve el dinero|El ahorro familiar admite hasta 5.000 $ en este capítulo|que-pierdes-al-final-del-capitulo-1
-Termina los encargos de Shirley|Son las secundarias que se pierden de verdad|atencion-no-deseada
 Lee las 5 publicaciones de la casa de Jason|Salón, dormitorio, cobertizo y porche. Están en Coleccionables|revistas-libros-y-comics
 Comprueba que llevas el revólver de Donnie|Del maletero, en «Don Desaparecido»|variantes
 Medita en casa con Lucía|Cuando ella lo proponga. Es de este capítulo; no cuenta entre los 18 puntos ni para el trofeo|meditaciones
-Vende las drogas perdidas|Las del lago Cottonmouth y las de Donnie, en Cayo Corsario|con-los-pies-en-la-tierra`),
+`),
 mid:mk('q1',`
 Puros de Mandy|En su casa, en «Fontanería», después de que Jason la rechace. Dan una pequeña mejora|${VX1}
-Collar grabado de Tomás|Encárgalo antes de que llegue Lucía|${VX1}
-Camiseta y gorra del Rusty Anchor|Cuando Brian te llame para ir a su puerto deportivo, desvíate al bar donde está Cal y toca la campana|${VX1}
 Gafas de sol para Lucía|En la fiesta del yate de Mattia, habla con una pareja|${VX1}
 Gafas de aviador de Donnie|En su caravana, sobre el retrete|${VX1}
-Chaqueta de Andy para Lucía|Llega a su coche sin que te vean ni una vez|${VX1}`),
+`),
 s:mk('s1',`
-Arregla la casa de Jason|Antes de que llegue Lucía. Pared del dormitorio, escalones, tejado y barandilla|https://sandboxcodex.com/gta-6/lucia-homecoming-checklist|!
-Haz la compra|Recado de «De vuelta a casa». Unos 50 $. Sube la relación|de-vuelta-a-casa|!
-Compra flores para Lucía|Recado de «De vuelta a casa». De 5 a 25 $. Sube la relación|de-vuelta-a-casa|!
-Compra un collar para Lucía|Recado de «De vuelta a casa». 475 $. Sube la relación|de-vuelta-a-casa|!
-Pasa por la peluquería|Recado de «De vuelta a casa». De 30 a 60 $. Sube la relación|de-vuelta-a-casa|!
-Recoge la ropa de Lucía|Recado de «De vuelta a casa». Llama Andy. Sube la relación|de-vuelta-a-casa|!
-Consigue el ron de Shirley|Encargo de Shirley. Aparece con «Atención no deseada» y mejora la barra de concentración|atencion-no-deseada#consigue-el-ron-de-shirley|!
-Roba la scooter|Encargo de Shirley. Aparece con «Atención no deseada»|atencion-no-deseada#roba-la-scooter|!
-Encuentra las drogas perdidas||con-los-pies-en-la-tierra
-Ingresa dinero en BuckMe||con-los-pies-en-la-tierra
-Fin de jornada||libertad-por-un-dia
-Las drogas perdidas de Donnie||terreno-pantanoso
-Monomofetonomía básica|Kirk. Lee el panfleto del bar Skeeter's, en Hamlet, y llámalo de noche con un solo personaje. 500 $|kirk
-Busca tres efigies|Kirk. Te escribe un rato después|kirk
-La cisterna final|Dr. Merle. Escanea el póster «No Flush» en los baños del parque de caravanas de Watson Bay y responde VERDAD. Mejora la resistencia para siempre|misiones-del-dr-merle
-Tesoros para Kenton|Kenton. Ocho zonas de buceo|misiones-de-kenton
-Visita a Kenton en su tienda|Tras las primeras zonas de buceo. Es una escena y abre más zonas|https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/
-Disputas marítimas|Final de Kenton, solo con Jason. Tras vender los tesoros de las seis primeras zonas. Da un barco|misiones-de-kenton
-Pon a prueba las defensas de Freddie|Búnker al noroeste de Leonard: empuja el contenedor naranja con el bulldozer. 5.000 $, un pijama y un Dubsta|misiones-de-freddie
-Toca la campana|Cal te escribe tras «Libertad por un día», de camino al puerto de Brian. Da la camiseta y la gorra del Rusty Anchor|https://thegameswiki.com/gta6/wiki/optional-missions|!
-Pesca un pez grande|Cal. Da un trofeo. Con Jason, un pez loro de 2 libras o más, y hazle una foto. Mejora la concentración. En el capítulo 2 no está, pero vuelve|misiones-de-cal`)},
+Arregla la casa de Jason|Reparaciones para la vuelta de Lucía|https://sandboxcodex.com/gta-6/lucia-homecoming-checklist|!
+Haz la compra|Recado de «De vuelta a casa». Sube la relación|de-vuelta-a-casa|!
+Compra flores para Lucía|Recado de «De vuelta a casa». Sube la relación|de-vuelta-a-casa|!
+Compra un collar para Lucía|Recado de «De vuelta a casa». Sube la relación|de-vuelta-a-casa|!
+Pasa por la peluquería|Recado de «De vuelta a casa». Sube la relación|de-vuelta-a-casa|!
+Recoge la ropa de Lucía|Recado de «De vuelta a casa». Sube la relación|de-vuelta-a-casa|!
+Consigue el ron de Shirley|Primer encargo de Shirley. Mejora la barra de concentración|atencion-no-deseada#consigue-el-ron-de-shirley|!
+Roba la scooter|Segundo encargo de Shirley|atencion-no-deseada#roba-la-scooter|!
+Encuentra las drogas perdidas|Los fardos del aviso de Cal|con-los-pies-en-la-tierra
+Ingresa dinero en BuckMe|Para no perder el efectivo|con-los-pies-en-la-tierra
+Fin de jornada|Un rato con Lucía después del trabajo|libertad-por-un-dia
+Las drogas perdidas de Donnie|Búsqueda submarina|terreno-pantanoso
+Monomofetonomía básica|Primer encargo de Kirk, tras el Sr. Matorral|kirk
+Busca tres efigies|Segundo encargo de Kirk|kirk
+La cisterna final|Encargo del Dr. Merle|misiones-del-dr-merle
+Tesoros para Kenton|Búsqueda submarina en ocho pecios|misiones-de-kenton
+Visita a Kenton en su tienda|Una escena corta entre inmersiones|https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/
+Disputas marítimas|Cierra los encargos de Kenton. Da un barco|misiones-de-kenton
+Pon a prueba las defensas de Freddie|Asalto a su terreno|misiones-de-freddie
+Toca la campana|Una copa con Cal. Da una camiseta y una gorra|https://thegameswiki.com/gta6/wiki/optional-missions|!
+Pesca un pez grande|Encargo de Cal|misiones-de-cal`)},
 {n:2,t:'El paraíso perdido',m:mk('m2',`
 ¿Qué hay en la bolsa?||que-hay-en-la-bolsa
 Viaje de chicas||viaje-de-chicas
@@ -84,29 +81,28 @@ Recoge el Dominator y el garaje Paradise|Solo con la Ultimate Edition|desbloquea
 Ayuda a Wyman con su furgoneta|Está junto al motel. Es un minijuego|${VX2}
 Vuelve al club de Vicki y juega al billar|Después de «Delicias vespertinas». Abre una secundaria más adelante|${VX2}
 Mira el baile exclusivo de Vicki|Solo está entre dos misiones; Vidaextra no dice cuáles|${VX2}
-Haz «Hazte con un arma»|Lucía consigue una pistola nueva|${VX2}
-Recupera el coche confiscado|Parece estar en el depósito de Gellhorn. Vandal cree que no compensa por el riesgo|${VX2}`),
+`),
 mid:mk('q2',`
 Jugando a las enfermeras|Actividad con Jason en el motel. Caduca al avanzar la historia|que-hay-en-la-bolsa
 Busca en Snapmatic la publicación de Mr. Enigma|Sale tras «Paletos sobre ruedas». Abre las vallas de Peewees, que cuentan para el 100 %|vallas-publicitarias-de-peewees`),
 s:mk('s2',`
-Hazte con un arma||viaje-de-chicas|!
-Aplicación aérea||persiguiendo-ambulancias
-Materiales peligrosos||preparate-para-vice-city
-Paletos sobre ruedas||preparate-para-vice-city
-Atraca empeños Avery||preparate-para-vice-city
-Atraca la bolera Kingpin|Dentro hay una escopeta única|preparate-para-vice-city
-Acelera, ataca y atraca||preparate-para-vice-city
-Recupera el coche de Lucía||preparate-para-vice-city|!
-Monomofetonomía avanzada|Kirk. De noche, en el lago Cottonmouth. 5.000 $ si disparas al Sr. Matorral; el Laird 350 único te lo llevas igual|kirk
-Vehículo de diario|Moses, un día después de conocerlo. Un Canis Crawler al norte de Port Gellhorn. Abre un garaje|misiones-de-moses
-Roba vehículos para Moses|Son seis: Yosemite 500, Futo, Hellion, Bandito, Vamos y Nightblade. Con dos se abre la app de garajes y con todos te da su Sultan|misiones-de-moses
-Recoge el regalo de Moses|Moses, tras entregarle los seis coches. Es su Sultan|misiones-de-moses
-Soplos sobre atracos de Dunk|No son misiones, sino sitios con droga en Kelly. Icono de pastilla|misiones-de-dunk
-¿Colega...?|Kyle. Unos 8.000 $ en botín, una escopeta y una moto únicas|misiones-de-kyle
-Turistas desaparecidos|Lee el cartel junto al 24/7 de Port Gellhorn. Lago en forma de U al noroeste, desguace junto al Pay 'n' Spray y caravanas del límite norte. Avisa de cada uno a la línea de denuncias|misiones-de-alvan
-Persona desaparecida|Al acabar la anterior, en la sala de trofeos. Ve con un solo personaje: con los dos se ve menos|misiones-de-alvan
-Cazado por veteranos|Bret Vogel escribe a Jason. Cabaña en Lummox. Da el SM-69 único|misiones-de-bret-vogel`)},
+Hazte con un arma|Pistola nueva para Lucía|viaje-de-chicas|!
+Aplicación aérea|Primer encargo de Kyle|persiguiendo-ambulancias
+Materiales peligrosos|Segundo encargo de Kyle|preparate-para-vice-city
+Paletos sobre ruedas|Primer encargo de Billy|preparate-para-vice-city
+Atraca empeños Avery|Primer atraco a una casa de empeños|preparate-para-vice-city
+Atraca la bolera Kingpin|Tiroteo con arma y reloj únicos de premio|preparate-para-vice-city
+Acelera, ataca y atraca|Segundo encargo de Billy|preparate-para-vice-city
+Recupera el coche de Lucía|Opcional y con poco premio|preparate-para-vice-city|!
+Monomofetonomía avanzada|Kirk vuelve a por el Sr. Matorral|kirk
+Vehículo de diario|Primer encargo de Moses, un día después de conocerlo|misiones-de-moses
+Roba vehículos para Moses|Seis coches. Con los dos primeros se abre la app de garajes|misiones-de-moses
+Recoge el regalo de Moses|Un coche único|misiones-de-moses
+Soplos sobre atracos de Dunk|No cuentan como misiones|misiones-de-dunk
+¿Colega...?|Cierra los encargos de Kyle|misiones-de-kyle
+Turistas desaparecidos|Una investigación que empieza en un cartel|misiones-de-alvan
+Persona desaparecida|Continúa «Turistas desaparecidos»|misiones-de-alvan
+Cazado por veteranos|Primera misión de Bret Vogel|misiones-de-bret-vogel`)},
 {n:3,t:'Bienvenidos a Vice City',m:mk('m3',`
 Bienvenidos a Vice City||bienvenidos-a-vice-city
 A elección del repartidor||a-eleccion-del-repartidor
@@ -137,68 +133,61 @@ El golpe del cártel||el-golpe-del-cartel`),stop:'El golpe del cártel',
 lose:'Es el capítulo con más cosas que se pierden. Te quedas sin el apartamento de Bayside, pero conservas dinero y vehículos.',
 pre:mk('p3',`
 Consigue el coche de Spider-Man|Vandal se contradice sobre si se bloquea después. Por si acaso, hazlo ya|coche-de-spiderman
-Usa el portátil del apartamento|Contraseña: Muffins + Reina + 15|contrasena-del-portatil-del-apartamento
-Abre el garaje de Del Rio Boulevard|En La Perle, código 92665|desbloquear-garajes
 Lee los 2 libros del apartamento|Baño y salón|revistas-libros-y-comics
 Mira las publicaciones de Snapmatic|Abre las de 1010 (GROTTI) y Mr. Enigma. Si no, desaparecen los murales y las vallas de Peewees|murales-de-1010
 Cierra «De dudosa procedencia»|Llama a Halifax|de-dudosa-procedencia
 Comprueba las dos pistolas únicas|La de Gil y la de Monty|variantes
 Recoge el Vapid Stanier y Shore Court|Solo con contenido de edición especial. Está frente al hotel Ocean View|desbloquear-garajes
-Recoge el deportivo rosa|Está dentro del garaje de Del Rio Boulevard|${J3}
-Gana la carrera contra Yago|El primer puesto paga 3.800 $|${J3}
 Completa el ahorro familiar|Al 100 % da un 20 % de descuento en garajes. Con 500.000 $ recibes otros 100.000 $ en el capítulo 4|${J3}
 Consigue la pistola ganzúa|Abre cerraduras sin que salte la alarma. La da Yasmani por los atracos a joyerías|trabajos-de-joyerias-de-yasmani
-Termina 15 laboratorios y «Spin On This»|Las de Tyrone. Vandal dice que «Spin On This» solo está en este capítulo|misiones-de-tyrone
-Avanza las misiones de Yago y Papa AudaCity|Las dos cadenas se pierden, según Vandal. Con las de Yago se van 9 carreras|misiones-de-yago
-Completa las 4 misiones de Dodos Rising|Vandal pide hacerlas en el capítulo 3: si no, tardan mucho en volver|misiones-de-dodos-rising
 Practica la cámara con Nicole|En el escondite de Raúl, tras «Palabra de seguridad». Hasta que salga limpia varias veces seguidas|palabra-de-seguridad
 Haz un guardado manual y no lo sobrescribas|Te permite repetir el golpe si no sale perfecto|el-golpe-del-cartel`),
 mid:mk('q3',`
 Salva las tres cajas de armas|En «Propiedad de la empresa». Guarda antes y repite si pierdes alguna: sin las tres no puedes hacer el golpe perfecto|propiedad-de-la-empresa
 Coge la bolsa roja|En «Fardo a fardo», al final de la mesa de la primera sala. Sin ella no cobras|${J3}`),
 s:mk('s3',`
-Explorad Capri juntos||de-dudosa-procedencia
-Consigue un coche|Tras «A elección del repartidor». Sale en la lista de misiones, sin marca en el mapa|https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/
-Hit 'n' Run VC|Mensaje de Dre'Quan. Hasta 3.000 $ si ganas. Abre las 9 carreras urbanas|misiones-de-yago|!
-Rutina de gimnasio||de-dudosa-procedencia
-Envía dinero a Lorena||sabiduria-materna
-Trabajos de cajeros de Yasmani|Yasmani. Tras las joyerías y «Comprobación de crédito». Solo dura un día de juego|especialista-en-seguridad|!
-Préstamos rápidos de Yasmani|Pagas 1.000 $ por el soplo. Unos 12.000 $ por caja|https://gtaplaybook.com/gta6/answers/yasmani/
-Roba el Blammer dorado|Yasmani. Un collar en una de cuatro tiendas de Rockridge. 15.000 $|https://www.wikigtavi.com/side-missions/steal-the-gold-blammer|!
-Entre motores|Yago escribe a Jason. Ve a mediodía: por la hora puede estar bloqueada. 500 $|misiones-de-yago|!
-Compite contra Yago|Habla con Santiago y elige «Carrera en la autopista». Vandal la da por totalmente perdible|misiones-de-yago|!
-Entre hermanos|Solo con Jason. Quédate el Annis Elegy de Yago al final|misiones-de-yago|!
-Limpia la arena de gato|Hay 20 laboratorios y bastan 15. Tienes la lista en Atracos|misiones-de-tyrone
-Spin On This|Tyrone llama tras los 15 laboratorios. Motel en Lummox, solo con Jason. 10.000 $|misiones-de-tyrone|!
-Recoge el regalo de Tyrone|Tras «Spin On This». Su W-10 único, en la pared de su apartamento|misiones-de-tyrone
-Soplos sobre atracos de Tyrone|Tras recoger su regalo. Dos sitios con droga: Little Cuba y los apartamentos Ocala Court|https://www.gtabase.com/gta-6/strangers/tyrones-robbery-tips
-El acróbata desconocido|Aviso en el tablón del apartamento de Bayside. Sigue toda la cadena con el mismo personaje|misiones-de-papa-audacity|!
-Prueba de neumáticos|Mensaje un tiempo después. Circuitos de moto en La Perle|misiones-de-papa-audacity|!
-Deja tu trabajo, vende tu casa|Sur de Vice City, en la azotea. Da un Vapid Sandking único|misiones-de-papa-audacity|!
-Acrobacias de AudaCity|Cinco saltos marcados en el mapa|misiones-de-papa-audacity|!
-Acrobacias de AudaCity: AIVC|Habla con el ingeniero junto al cartel de Vice City|misiones-de-papa-audacity|!
-Acrobacias de AudaCity: Centro|En paracaídas. Basta con caer en la zona|misiones-de-papa-audacity|!
-Ballena a la vista|Aeródromo de Sundown, con un solo personaje|misiones-de-papa-audacity|!
-AudaCity|Vende las criptomonedas desde el móvil durante la misión, sobre los 20.000 $. Luego llama a Papa|misiones-de-papa-audacity|!
-Roba el Coquette D10|Isla Waxman: entra por el noroeste y sigue el muelle. Repáralo en la gasolinera antes de entregarlo|misiones-de-randy
-Lista de deseos de Randy|Randy. Coches en la sección Vehículos|lista-de-deseos-de-randy
-La última milla: Pasar el testigo|Pete llama a Jason. Vuela bajo. 12.000 $ y el KZ-59 de Pete, en su despacho|misiones-de-pete-el-piloto
-La última milla: El clásico copiloto|Aeródromo de Wild Hog. Hasta 20.000 $, con extra si llegas antes de medianoche|misiones-de-pete-el-piloto
-La última milla: Cambio y corto|Aeródromo de Sundown, con tiempo límite. 20.000 $|misiones-de-pete-el-piloto
-Entregas de Pete|Dos encargos con plazo: Southpoint y Avery Allen & Co. 20.000 $ cada uno|misiones-de-pete-el-piloto
-Ratas de centro comercial|Billy te escribe. Joyería en Ocean Beach, con un solo personaje. 12.000 $|misiones-de-billy
-El Impaler|Billy avisa a través de Wyman. Depósito de Ambrosía: entra por el oeste y sal disparando al candado|misiones-de-billy
-Héroes de la ciudad|Club del barro. 10.000 $. Lo que pasa en ella no se puede evitar|misiones-de-billy
-Avanzando por la Cellericadena|Andy cita a Lucía. Tres entregas en coche. Da una gorra|misiones-de-andy
-Paga la cuota de Cellerica|Cuesta 5.000 $ por BuckMe|misiones-de-andy
-¡Cuqui!|En el campus de Cellerica|misiones-de-andy
-Lee la letra pequeña|Recupera una furgoneta con dos vigilantes. 1.800 $|misiones-de-andy
-Calladita y lo pasas|Cecilia manda el marcador. Cierra la cadena. 10.000 $|misiones-de-andy
-Chimpancé a la fuga|Acércate a los manifestantes al noroeste de Hamlet, con un solo personaje|misiones-de-dodos-rising|!
-Hermanas del mar|En el Oceanario: habla con los manifestantes y nombra a Noah|misiones-de-dodos-rising|!
-Llamas gemelas|Protesta antifracking: habla con Tyler, con el mismo personaje de antes|misiones-de-dodos-rising|!
-¡Arriba, Dodo!|Emerald Springs. Lleva máscara. 5.000 $|misiones-de-dodos-rising|!
-Recupera las pertenencias de Vanessa|Misión secreta: empieza en el portátil del apartamento. Da un Growler y un garaje, código 92665|misiones-de-vanessa|!`)},
+Explorad Capri juntos|Día libre con Jason y Lucía|de-dudosa-procedencia
+Consigue un coche|Sale en la lista de misiones, sin marca en el mapa|https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/
+Hit 'n' Run VC|Hasta 3.000 $ si ganas. Abre las 9 carreras urbanas|misiones-de-yago|!
+Rutina de gimnasio|Mejora salud y resistencia|de-dudosa-procedencia
+Envía dinero a Lorena|Pagos a la familia de Lucía|sabiduria-materna
+Trabajos de cajeros de Yasmani|Tras las joyerías y «Comprobación de crédito»|especialista-en-seguridad|!
+Préstamos rápidos de Yasmani|Unos 12.000 $ por caja|https://gtaplaybook.com/gta6/answers/yasmani/
+Roba el Blammer dorado|Encargo de Yasmani: un collar escondido|https://www.wikigtavi.com/side-missions/steal-the-gold-blammer|!
+Entre motores|Primer encargo de Yago|misiones-de-yago|!
+Compite contra Yago|Segundo encargo de Yago. El primer puesto paga 3.800 $. Vandal la da por totalmente perdible|misiones-de-yago|!
+Entre hermanos|Cierra los encargos de Yago|misiones-de-yago|!
+Limpia la arena de gato|Encargo de Tyrone. Hay 20 laboratorios y bastan 15|misiones-de-tyrone
+Spin On This|Final de los laboratorios de Tyrone|misiones-de-tyrone|!
+Recoge el regalo de Tyrone|Un arma única|misiones-de-tyrone
+Soplos sobre atracos de Tyrone|Sitios con droga que vaciar|https://www.gtabase.com/gta-6/strangers/tyrones-robbery-tips
+El acróbata desconocido|Primer encargo de Papa AudaCity|misiones-de-papa-audacity|!
+Prueba de neumáticos|Papa AudaCity. Un tiempo después de la primera|misiones-de-papa-audacity|!
+Deja tu trabajo, vende tu casa|Papa AudaCity. Da un coche único|misiones-de-papa-audacity|!
+Acrobacias de AudaCity|Papa AudaCity. Saltos en moto|misiones-de-papa-audacity|!
+Acrobacias de AudaCity: AIVC|Papa AudaCity. En el aeropuerto|misiones-de-papa-audacity|!
+Acrobacias de AudaCity: Centro|Papa AudaCity. Un salto desde lo alto|misiones-de-papa-audacity|!
+Ballena a la vista|Papa AudaCity, esta vez por el aire|misiones-de-papa-audacity|!
+AudaCity|Cierra los encargos de Papa AudaCity|misiones-de-papa-audacity|!
+Roba el Coquette D10|Encargo de Randy|misiones-de-randy
+Lista de deseos de Randy|Coches robados por encargo|lista-de-deseos-de-randy
+La última milla: Pasar el testigo|Primer vuelo para Pete|misiones-de-pete-el-piloto
+La última milla: El clásico copiloto|Segundo vuelo para Pete|misiones-de-pete-el-piloto
+La última milla: Cambio y corto|Tercer vuelo para Pete|misiones-de-pete-el-piloto
+Entregas de Pete|Vuelos sueltos para Pete|misiones-de-pete-el-piloto
+Ratas de centro comercial|Tercer encargo de Billy|misiones-de-billy
+El Impaler|Cuarto encargo de Billy. Avisa a través de Wyman|misiones-de-billy
+Héroes de la ciudad|Cierra los encargos de Billy|misiones-de-billy
+Avanzando por la Cellericadena|Primer encargo de Andy|misiones-de-andy
+Paga la cuota de Cellerica|Segundo paso con Andy|misiones-de-andy
+¡Cuqui!|Tercer paso con Andy|misiones-de-andy
+Lee la letra pequeña|Cuarto encargo de Cellerica|misiones-de-andy
+Calladita y lo pasas|Cierra la cadena de Cellerica|misiones-de-andy
+Chimpancé a la fuga|Primera de Dodos Rising|misiones-de-dodos-rising|!
+Hermanas del mar|Segunda de Dodos Rising|misiones-de-dodos-rising|!
+Llamas gemelas|Tercera de Dodos Rising|misiones-de-dodos-rising|!
+¡Arriba, Dodo!|Cuarta y última de Dodos Rising|misiones-de-dodos-rising|!
+Recupera las pertenencias de Vanessa|Misión secreta. Da un coche y un garaje|misiones-de-vanessa|!`)},
 {n:4,t:'Vice City, nena',m:mk('m4',`
 Ocean Beach||ocean-beach
 Otra vida||otra-vida
@@ -229,31 +218,28 @@ Empezar de cero||empezar-de-cero`),stop:'Ocaso',stopt:'No te acerques a la recep
 lose:'Pierdes el piso franco. Según Vandal, nada más, pero hay varias cosas que solo salen en su misión.',
 pre:mk('p4',`
 Haz un guardado manual|En una ranura aparte, antes de coger la nota|robo-en-el-aivc
-Decide qué haces con la llamada de Shayna|Ayudarla mueve unos 10.000 $ en mercancía|robo-en-el-aivc
-Haz el furgón blindado de Yasmani|Sale en una cafetería cercana|robo-en-el-aivc
 Aprovecha el tiempo libre|¡Dale Mamba!, el Thrax, Día de entrega, el Tempesta y la caza de Bret Vogel|robo-en-el-aivc`),
 mid:mk('q4',`
-Acepta la invitación de Eddie Acosta|En «Otra vida», al ir a por bebidas. Sin ella no hay fiesta más adelante|otra-vida
 LMG 6 de Francisco|Ametralladora única. En «Robo en el AIVC», si lo abates|robo-en-el-aivc
 Pistola de DWNPLY|K17 única. En «Cabezas de cartel», al acabar la pelea|cabezas-de-cartel
 Los dos 556 de Raúl|Fusiles únicos. En el armario de armas de su yate, en «Ocaso»|ocaso
 Cromo de «Despliegue ofensivo»|Última planta, junto a la puerta de la escalera. No consta que puedas volver|despliegue-ofensivo`),
 s:mk('s4',`
-Día de piscina|Parte de «Otra vida»|otra-vida
-Acepta la invitación de Eddie Acosta|En «Otra vida». Sin ella no hay fiesta|otra-vida|!
-¡De cita!|Paseo de Jason y Lucía, sin recompensa|pesos-pesados
-¡Mal conductor!|Solo si Nicole no se salvó al final del capítulo 3|pesos-pesados
-Recoge el regalo de Felipe|Solo si lo perdonas en «¡Mal conductor!». Su Impaler del 80|pesos-pesados|!
-Recoge el regalo de Dre'Quan|Tras «Dispara a la cámara». La moto SFB 1000 de KD|https://thegameswiki.com/gta6/wiki/optional-missions
-Asiste a la fiesta de Eddie Acosta|Solo si aceptaste su invitación|pruebas-dantescas
-Esta es una llamada gratuita de...|Shayna. Solo con Lucía|robo-en-el-aivc|!
-Ahí es donde está el dinero...|Yasmani|robo-en-el-aivc
-Bancos pequeños de Yasmani|Desde el capítulo 4. Pagas 3.000 $ por el soplo. Unos 20.000 $ por caja|https://gtaplaybook.com/gta6/answers/yasmani/|!
-Sigue el furgón de seguridad|Yasmani. Pagas 10.000 $ por el soplo. Unos 100.000 $ por cámara|https://gtaplaybook.com/gta6/answers/yasmani/
-¡Dale Mamba!|Mansión de Leaf Links: trepa por el seto suroeste y entra por el tejado|misiones-de-randy
-Thrax de la mansión|Club de la isla Dalton. Llega en ferry desde la isla Waxman|misiones-de-randy
-Día de entrega|Al completar la lista de Randy. 40.000 $|misiones-de-randy
-Recoge el Tempesta|Regalo de Randy tras «Día de entrega», con un garaje|misiones-de-randy`),wait:'Según varias guías, en este capítulo solo hay tres personajes nuevos: Eddie Acosta, Shayna y Pete el piloto. Las de Pete están en el capítulo 3, donde las pone Vandal; otras guías dicen que salen aquí, tras el día de piscina.'},
+Día de piscina|Un baño en el hotel Y|otra-vida
+Acepta la invitación de Eddie Acosta|Abre su fiesta, más adelante|otra-vida|!
+¡De cita!|Un paseo opcional|pesos-pesados
+¡Mal conductor!|Ajuste de cuentas con Felipe|pesos-pesados
+Recoge el regalo de Felipe|Un coche único|pesos-pesados|!
+Recoge el regalo de Dre'Quan|Una moto única: la SFB 1000 de KD|https://thegameswiki.com/gta6/wiki/optional-missions
+Asiste a la fiesta de Eddie Acosta|Fiesta en una azotea|pruebas-dantescas
+Esta es una llamada gratuita de...|Encargo de Shayna|robo-en-el-aivc|!
+Ahí es donde está el dinero...|Primer atraco de Yasmani a una cámara acorazada|robo-en-el-aivc
+Bancos pequeños de Yasmani|Unos 20.000 $ por caja|https://gtaplaybook.com/gta6/answers/yasmani/|!
+Sigue el furgón de seguridad|Unos 100.000 $ por cámara|https://gtaplaybook.com/gta6/answers/yasmani/
+¡Dale Mamba!|Penúltimo coche de Randy|misiones-de-randy
+Thrax de la mansión|Último coche de Randy|misiones-de-randy
+Día de entrega|Cierra los encargos de Randy|misiones-de-randy
+Recoge el Tempesta|Premio de Randy|misiones-de-randy`),wait:'Según varias guías, en este capítulo solo hay tres personajes nuevos: Eddie Acosta, Shayna y Pete el piloto. Las de Pete están en el capítulo 3, donde las pone Vandal; otras guías dicen que salen aquí, tras el día de piscina.'},
 {n:5,t:'El final',m:mk('m5',`
 Pájaro en mano||pajaro-en-mano
 Demasiadas libertades||demasiadas-libertades
@@ -291,10 +277,10 @@ const DAT={
 'm1-island-dreams':['Dinero|10 doblones, a 200 $ cada uno','Desbloquea|Los tesoros submarinos de Kenton'],
 'm1-de-vuelta-a-casa':['!Objeto|Encarga el collar grabado antes de que llegue Lucía'],
 'm1-entrega-de-donnie':['Consejo|Localiza el paquete con concentración','Vehículo|Hidrodeslizador detrás de la choza para escapar','Perfil|No mates a nadie'],
-'m1-con-los-pies-en-la-tierra':['Dinero|Drogas perdidas en el lago Cottonmouth, al noroeste de casa: de 200 a 600 $ por punto. Véndelas a Brian o a Donnie','Consejo|Sigue la baliza sonora. Si no está el hidroavión, usa la lancha del embarcadero'],
+'m1-con-los-pies-en-la-tierra':['Secundaria|Los fardos de los que habla Cal se recogen en «Encuentra las drogas perdidas»','Consejo|Sigue la baliza sonora. Si no está el hidroavión, usa la lancha del embarcadero'],
 'm1-construyendo-una-vida':[],
 'm1-libertad-por-un-dia':['!Ropa|Gafas de sol para Lucía: habla con una pareja en el yate','Explora|Entra en todas las habitaciones del pasillo con Lucía','Relación|Al terminar no sigas con Brian. Espera la llamada de Lucía y recógela antes de las 16:00'],
-'m1-terreno-pantanoso':['Perfil|Sin matar a nadie consigues «No letal»','Dinero|Drogas de Donnie en Cayo Corsario: barco hundido, una de las tres taquillas. Ve con el barco de Kenton'],
+'m1-terreno-pantanoso':['Perfil|Sin matar a nadie consigues «No letal»','Secundaria|Después se abre «Las drogas perdidas de Donnie»'],
 'm1-don-desaparecido':['!Arma|H&L .38 de Donnie: fuerza el maletero de su coche antes de entrar','!Ropa|Gafas de aviador, sobre el retrete','Consejo|Usa concentración para los objetos: cajón, foto, libreta, armario, nevera y estantería','Dinero|Registra a los que te atacan al salir','Vehículo|Tira el coche al mar: sin explosión ni policía'],
 'm1-recalibracion':[],
 'm1-trampa-para-turistas':['Dinero|Ingresa antes 5.000 $ en el ahorro familiar y gasta el resto en armas','Perfil|Dispara a piernas o manos. Tu pareja sí puede matar'],
@@ -329,7 +315,7 @@ const DAT={
 'm3-cooties':['Arma|Bate de Bae-Luxe'],
 'm3-costes-explosivos':['Clave|Necesitas las tres cajas de «Propiedad de la empresa» para poner todas las cargas','Consejo|No robes el helicóptero: lleva localizador','Objeto|Paracaídas en la esquina de la última azotea'],
 'm3-la-vivienda-en-leonida-sur':['Consejo|A cámara lenta, dispara a Viper en la mano de la pistola. En otro sitio, repites'],
-'m3-el-golpe-del-cartel':['!Dinero|Golpe perfecto: saca los 10 bloques centrales, de un millón cada uno. No muere nadie y cobras 150.000 $','Decisión|Si no sacas todo, muere Nicole, cobras entre 100.000 y 130.000 $ y en el capítulo 4 se abre «¡Mal conductor!», que puede darte un Impaler único','Consejo|Tienes 11 minutos. En la cámara no toques los pernos ni el cable','Consejo|Dispara a la mano de quien saque un arma'],
+'m3-el-golpe-del-cartel':['!Dinero|Golpe perfecto: no muere nadie y cobras 150.000 $','Decisión|Si no sacas todo, muere Nicole, cobras entre 100.000 y 130.000 $ y en el capítulo 4 se abre «¡Mal conductor!», que puede darte un Impaler único','Consejo|Tienes 11 minutos. En la cámara no toques los pernos ni el cable','Consejo|Dispara a la mano de quien saque un arma'],
 'm3-clonando-llaves-haciendome-de-oro':['Vehículo|Granforma Zorusso, primero de la lista de Randy'],
 'm3-palabra-de-seguridad':['!Arma|Kalinga .50 de Gil, en la caja fuerte de prácticas','Consejo|La práctica se repite en el escondite de Raúl'],
 'm3-el-eslabon-perdido':['!Arma|1922 de Monty: cógela al dejarlo inconsciente'],
@@ -369,4 +355,7 @@ const DAT={
 'm5-abe-el-honesto':['Dinero|Pagas 150.000 $ a Abe, sin prisa. Antes, haz un guardado manual','Vehículo|Grotti Cheetah en Pegassi Residences, solo con la Ultimate Edition'],
 'm5-el-final-del-camino':['Final|El mejor, según Vandal: escapar a nado con perfil profesional, relación al máximo y 2.000.000 $ ahorrados','Desbloquea|El progreso al 100 % en Estadísticas']};
 for(const c of CAPS)for(const m of c.m){m.mis=1;m.k=DAT[m.id];if(m.k)m.d=''}
-const fk=i=>i.k?.length?i.k.map((f,n)=>{const p=f[0]==='!',[a,b]=f.slice(p?1:0).split('|');if(nOcu(i)&&SPO[i.id].includes(''+n))return p?`<span class="f p"><em>${a} (se pierde):</em>detalle oculto</span>`:'';return `<span class="f${p?' p':''}"><em>${a}${p?' (se pierde)':''}:</em>${esc(b)}</span>`}).join(''):i.mis?`<small>${i.k?'Nada que recoger, según Vandal':'Datos por revisar'}</small>`:'';
+/* datos de una misión que no cuentan ya sus pasos (textos-ruta.js) */
+const fk=i=>{if(!i.k?.length)return i.mis?`<small>${i.k?'Nada que recoger, según Vandal':'Datos por revisar'}</small>`:'';return kvis(i).map(({p,a,b,n})=>{if(nOcu(i)&&SPO[i.id].includes(''+n))return p?`<span class="f p"><em>${a} (se pierde):</em>detalle oculto</span>`:'';return `<span class="f${p?' p':''}"><em>${a}${p?' (se pierde)':''}:</em>${esc(b)}</span>`}).join('')};
+/* secundarias que además conviene acabar antes de cerrar el capítulo */
+[['s1-encuentra-las-drogas-perdidas','s1-las-drogas-perdidas-de-donnie'],[],['s3-limpia-la-arena-de-gato'],['s4-ahi-es-donde-esta-el-dinero'],[]].forEach((a,k)=>CAPS[k].pre.push(...a.map(i=>CAPS[k].s.find(x=>x.id===i))));

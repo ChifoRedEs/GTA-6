@@ -56,13 +56,7 @@ q3-salva-las-tres-cajas-de-armas d
 q4-lmg-6-de-francisco d
 q4-pistola-de-dwnply d
 q4-los-dos-556-de-raul d
-p5-ten-2-000-000-en-el-ahorro-familiar d
-s2-monomofetonomia-avanzada d
-s2-persona-desaparecida d
-s3-entre-hermanos d
-s3-heroes-de-la-ciudad d
-s4-mal-conductor d
-s4-recoge-el-regalo-de-felipe d`.split('\n').map(l=>{const [i,...n]=l.split(' ');return [i,n]}));
+p5-ten-2-000-000-en-el-ahorro-familiar d`.split('\n').map(l=>{const [i,...n]=l.split(' ');return [i,n]}));
 let verSpo=false;try{verSpo=localStorage.getItem('guia-gta6-spoilers')==='1'}catch{}
 const vistos=new Set;
 /* ¿hay que tapar lo de esta misión? No, si se han pedido los spoilers, si ya está hecha o si se ha destapado */
@@ -73,10 +67,10 @@ const nOcu=i=>oculto(i.id)?(SPO[i.id]||[]).length:0;
 const btSpo=(id,t)=>`<button class="spo" data-spo="${id}">${t}</button>`;
 const vso=i=>{const n=nOcu(i);return n?btSpo(i.id,tapaD(i)?'Ver el detalle (spoiler)':n===1?'Ver 1 dato oculto (spoiler)':`Ver ${n} datos ocultos (spoilers)`):''};
 /* cuadro que sale en la ficha de una misión en lugar de lo que se tapa */
-const cajaSpo=i=>{if(!oculto(i.id))return '';const a=[],n=nOcu(i);if(FOV[i.id]&&esMis(i.id))a.push('la foto');if(PAS[i.id]&&esMis(i.id))a.push('el paso a paso');if(n)a.push(tapaD(i)?'el detalle':n===1?'un dato':n+' datos');
+const cajaSpo=i=>{if(!oculto(i.id))return '';const a=[],n=nOcu(i);if(tapF(i.id)&&fR(i.id))a.push('la foto');if(PAS[i.id]&&esMis(i.id))a.push('el paso a paso');if(n)a.push(tapaD(i)?'el detalle':n===1?'un dato':n+' datos');
 return a.length?`<section class="pdt" style="margin-top:12px"><h3>Contenido oculto</h3><p>Aquí hay spoilers: ${a.length>1?a.slice(0,-1).join(', ')+' y '+a.at(-1):a[0]}.</p>${btSpo(i.id,'Ver el contenido oculto')}</section>`:''};
 const togSpo=()=>`<button id="tspo" aria-pressed="${verSpo}">Mostrar spoilers</button>`;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-spo],#tspo');if(!b)return;e.preventDefault();
 if(b.id==='tspo'){verSpo=!verSpo;if(!verSpo)vistos.clear();try{localStorage.setItem('guia-gta6-spoilers',verSpo?'1':'0')}catch{}}else vistos.add(b.dataset.spo);
-if($('res').hidden)redraw();else find($('q').value);
+const w=$('crd'),ab=w?.open&&w.dataset.id;if($('res').hidden){redraw();if(ab)abrirCr(ab)}else find($('q').value);
 (b.id==='tspo'?$('tspo'):$(b.dataset.spo))?.focus({preventScroll:true})});
