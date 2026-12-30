@@ -2,10 +2,7 @@
  Las vistas siguen escribiendo desplegables; aquí se convierten al pintar, y así no se pierde ningún texto */
 const CAJ=['cien','trofeos','finales','personajes','vehiculos','servicios','zonas','atracos','actividades','desafios','secretos','encuentros','consejos','codigos','fallos','perdibles'];
 /* foto de cada caja: título del grupo → ficha con foto. Con «vista/» delante, solo en esa pantalla */
-const FCJ=Object.fromEntries(`perdibles/cromos p2-coge-los-3-cromos-del-motel
-perdibles/trofeos zona-bahia-de-peacock
-perdibles/garajes zona-crosstown
-historia-y-tareas m1-prologo
+const FCJ=Object.fromEntries(`historia-y-tareas m1-prologo
 atracos-y-operaciones m3-el-golpe-del-cartel
 ventas m3-trabajos-de-joyerias-de-yasmani
 coleccionables wp-periscopio-del-centro
@@ -173,10 +170,10 @@ const caja=(d,h)=>{const t=tcj(d),r=ccj(d),a=document.createElement('a');a.class
 const zpi=id=>ZS.find(z=>z.i.some(x=>x[0].id===id));
 const eti=l=>l.querySelector('label>.tag.o')?.textContent||'';
 /* tarjeta de una pieza sin foto propia: la de su zona, nombre, resumen y botón para marcarla */
-const tarj=(i,e)=>{const z=zpi(i.id),x=on(i.id),r=deRut(i.id),f=r?1:FOV[i.id]&&!tapaD(i)?i.id:z?'zona-'+z.id:'';return `<div class="fic${x?' ya':''}" data-fi="${i.id}"><button class="fib" data-cr="${i.id}">${r?miR(i.id):f?mini(f):''}<span class="fit"><b>${esc(i.n)}</b>${i.miss?'<span class="tag">Se pierde</span>':''}${i.d?`<small>${tapaD(i)?'Detalle oculto: cuenta algo de la historia.':esc(i.d)}</small>`:''}${(a=>a.length?`<em>${esc(a.join(' · '))}</em>`:'')([e,z&&!(i.d||'').startsWith(z.n)&&z.n].filter(Boolean))}</span></button><button class="mk" data-mk="${i.id}" aria-pressed="${x}" aria-label="Marcar ${esc(i.n)}"></button></div>`};
+const tarj=(i,e)=>{const z=zpi(i.id),x=on(i.id),f=FOV[i.id]&&!tapaD(i)?i.id:z?'zona-'+z.id:'';return `<div class="fic${x?' ya':''}" data-fi="${i.id}"><button class="fib" data-cr="${i.id}">${f?mini(f):''}<span class="fit"><b>${esc(i.n)}</b>${i.miss?'<span class="tag">Se pierde</span>':''}${i.d?`<small>${tapaD(i)?'Detalle oculto: cuenta algo de la historia.':esc(i.d)}</small>`:''}${(a=>a.length?`<em>${esc(a.join(' · '))}</em>`:'')([e,z&&!(i.d||'').startsWith(z.n)&&z.n].filter(Boolean))}</span></button><button class="mk" data-mk="${i.id}" aria-pressed="${x}" aria-label="Marcar ${esc(i.n)}"></button></div>`};
 /* convierte una lista de las de siempre */
 const lisC=u=>{const l=[...u.children],p=l.map(x=>x.querySelector(':scope>input[type=checkbox]')?.dataset.id);
-if(l.length&&p.every(Boolean)){const I=l.map((x,k)=>{const i=IDX[p[k]][0];return {i,e:eti(x),h:x.outerHTML}});CJI.push(...I.map(x=>({...x.i,_e:x.e,_h:x.h})));if(lista)return;const f=I.filter(x=>FOV[x.i.id]&&!tapaD(x.i)).length,d=document.createElement('div');if(f>I.length/2){d.className='crs gde';d.innerHTML=I.map(x=>cromo(x.i)).join('')}else{d.className='fis';d.innerHTML=I.map(x=>tarj(x.i,x.e)).join('');if(cur==='perdibles'){const v=new Set;d.querySelectorAll('.fib>.mini img').forEach(m=>{const u=m.getAttribute('src');v.has(u)?m.parentNode.remove():v.add(u)})}}u.replaceWith(d);return}
+if(l.length&&p.every(Boolean)){const I=l.map((x,k)=>{const i=IDX[p[k]][0];return {i,e:eti(x),h:x.outerHTML}});CJI.push(...I.map(x=>({...x.i,_e:x.e,_h:x.h})));if(lista)return;const f=I.filter(x=>FOV[x.i.id]&&!tapaD(x.i)).length,d=document.createElement('div');if(f>I.length/2){d.className='crs gde';d.innerHTML=I.map(x=>cromo(x.i)).join('')}else{d.className='fis';d.innerHTML=I.map(x=>tarj(x.i,x.e)).join('')}u.replaceWith(d);return}
 if(l.length&&l.every(x=>x.querySelector(':scope>.fc'))){const d=document.createElement('div');d.className='crs ret';d.innerHTML=l.map(x=>{const id=x.querySelector('.fc').dataset.fg,n=x.querySelector('.x b').textContent;CJI.push({id,n,d:x.querySelector('.x small').textContent,_p:1});return `<button class="cr fo" id="${x.id}" data-cr="${id}" aria-label="${esc(n)}">${mini(id)}<span>${esc(n)}</span></button>`}).join('');u.replaceWith(d);return}
 u.classList.add('tar');l.forEach(x=>{const a=x.querySelector(':scope>a[href^="#zona-"]');if(a){const m=document.createElement('template');m.innerHTML=mini(a.getAttribute('href').slice(1));x.prepend(m.content)}})};
 /* partes de una caja: desplegables de dentro o trozos con título propio */
