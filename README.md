@@ -2,9 +2,14 @@
 
 Guía personal, no oficial, para completar GTA 6 al 100 %. Funciona sin conexión una vez instalada y guarda el progreso en cada dispositivo.
 
-**Versión actual: 2.3.0** (30/12/2026)
+**Versión actual: 2.3.1** (30/12/2026)
 
 ## Historial de versiones
+
+### 2.3.1 · 30/12/2026
+Archivos: `README.md`, `index.html`, `sw.js`, `css/componentes.css`, `js/app/mapa.js`, `js/app/navegacion.js` y `js/app/sin-conexion.js`. Hace falta tener antes la 2.3.0. No cambian las fotos.
+
+- El texto del pie de página (progreso guardado, fuentes y versión) ya solo sale en Ajustes, debajo de los créditos.
 
 ### 2.3.0 · 30/12/2026
 Archivos: `README.md`, `index.html`, `sw.js`, `css/copiloto.css`, `js/app/arranque.js`, `js/app/mapa.js`, `js/app/navegacion.js`, `js/app/sin-conexion.js`, `js/datos/fotos-importantes.js`, `js/datos/misiones.js`, `js/datos/pasos.js`, `js/nucleo/progreso.js`, `js/nucleo/spoilers.js`, `js/vistas/cajas.js`, `js/vistas/copiloto.js`, `js/vistas/cromos.js`, `js/vistas/fichas.js`, `js/vistas/piezas.js` y `js/vistas/secciones.js`. Son nuevos `js/datos/textos-ruta.js`, `js/vistas/ruta.js` y la carpeta `img/ruta` con 110 fotos. Hace falta tener antes la 2.2.0. En total son 1680 fotos.
@@ -894,10 +899,10 @@ Archivos: todos
 ## Cómo actualizar la app
 
 1. Sube a la raíz del repositorio lo que trae el ZIP, con sus carpetas, y sustituye lo que haya.
-2. Abre la app con conexión. El pie de página debe mostrar la versión nueva.
+2. Abre la app con conexión. En Más → Ayuda → Ajustes, debajo de los créditos, debe salir la versión nueva.
 3. Si sigue saliendo la anterior, cierra la app y vuelve a abrirla.
 
-El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de vez en cuando en Inicio → Ajustes.
+El progreso no se pierde al actualizar. Aun así, conviene guardar una copia de vez en cuando en Más → Ayuda → Ajustes.
 
 ## Archivos
 
